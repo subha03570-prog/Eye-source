@@ -1,0 +1,90 @@
+[
+  [
+    [
+      "How can a heat change be found when a direct route is unavailable? Suppose A → B has ΔH = −40 kJ/mol and A → C has ΔH = −65 kJ/mol.",
+      "We want B → C. Reverse the first path to travel B → A, changing its enthalpy sign to +40 kJ/mol. Then travel A → C. The intermediate A cancels. Hess’s law gives +40 − 65 = −25 kJ/mol for B → C. Following the original A → B with this new step recovers −65 kJ/mol."
+    ],
+    [
+      "A gas returns to its original state after a complete cycle. It absorbed 500 J and released 320 J during the cycle. Where did the difference go?",
+      "Energy stored in the gas is a state function, so the final and initial internal energies agree. The net heat into the gas is 500 − 320 = 180 J. In 0 = q + w the work on the gas must be −180 J. The gas delivered 180 J of net work to its surroundings, even though its own energy change was zero."
+    ],
+    [
+      "For A(g) → 3B(g) at 300 K, ΔU is +10.0 kJ per mole of A. Estimate ΔH using ideal gases and R = 8.314 J/(mol K).",
+      "Enthalpy includes PV. At the same temperature at both ends, the ideal gas law gives Δ(PV) = Δn RT. Gas amount rises by 3 − 1 = 2 mol per mole reacted. Thus the added term is 2 × 8.314 × 300 = 4,988.4 J/mol of reaction. Convert to kJ before adding. ΔH is approximately +15.0 kJ/mol."
+    ],
+    [
+      "A model changes from four equally likely microscopic arrangements to twelve. By what amount does its entropy change in units of Boltzmann’s constant k?",
+      "For Ω equally likely arrangements the entropy is k ln Ω. Subtract the initial value to obtain ΔS/k = ln 12 − ln 4 = ln(12/4) = ln 3 ≈ 1.099. The ratio of the counts matters. Doubling both counts would leave this entropy difference unchanged."
+    ],
+    [
+      "A proposed change at 300 K and fixed pressure has ΔG = +1.5 kJ/mol. Can linking it one-to-one to a change with ΔG = −4.0 kJ/mol favour their combined direction?",
+      "Write the two changes at the same conditions and add their actual Gibbs energy changes per linked event. The combined value is 1.5 − 4.0 = −2.5 kJ/mol of linked events. The linked direction can lower Gibbs energy. Simply placing two unrelated reactions side by side would not force the first to follow the second. A mechanism has to couple their progress."
+    ]
+  ],
+  [
+    [
+      "If A ⇌ B has K₁ = 6 and B ⇌ C has K₂ = 0.25 at the same temperature, why is K for A ⇌ C greater than one?",
+      "The two steps use consistent standard states. Write K₁ = a(B)/a(A) and K₂ = a(C)/a(B) at equilibrium. Multiplication cancels the shared intermediate B, leaving a(C)/a(A). The overall K is 6 × 0.25 = 1.5. A second step with K below one need not make the whole sequence unfavourable under standard conditions."
+    ],
+    [
+      "At fixed temperature an ideal gas mixture is at equilibrium in a rigid container. An inert gas raises the total pressure. Do the reacting gases have to readjust?",
+      "For each reacting gas i, its partial pressure is nᵢRT/V. The added gas changes none of those mole numbers, the temperature or the volume. All reacting partial pressures therefore stay fixed. The quotient still equals K, even though the sum of the partial pressures has increased. A movable boundary could give a different result."
+    ],
+    [
+      "Two equal-temperature solutions have the same solute standard state. Its activity is 0.40 in one and 0.10 in the other. Find the chemical-potential difference at 298 K.",
+      "Subtract μ = μ° + RT ln a for the two solutions. The common reference μ° cancels. For the more active solution minus the less active one, Δμ = 8.314 × 298 × ln(0.40/0.10) J/mol. This is about +3.43 kJ/mol. A fourfold increase in activity adds a logarithmic term to the chemical potential."
+    ],
+    [
+      "At a particular composition μ(A) = 8, μ(B) = 3 and μ(C) = 10 kJ/mol. Find the instantaneous reaction Gibbs energy for 2A + B → C.",
+      "A tiny advance consumes twice as much A as B and produces one equivalent of C. Weight each chemical potential by its signed coefficient. This gives ΔᵣG = 10 − 2 × 8 − 3 = −9 kJ/mol of reaction. For a very small advance of 0.001 mol, G falls by about 9 J. Recalculate if composition changes appreciably."
+    ],
+    [
+      "In a nonideal solution A ⇌ B, a student finds equal concentrations but different activity coefficients, 0.50 for A and 0.80 for B. Is the reaction at equilibrium when K = 1?",
+      "An activity coefficient corrects a concentration ratio to the standard concentration. Thus a(A) = 0.50c(A)/c° and a(B) = 0.80c(B)/c°. For equal positive concentrations the quotient is 0.80/0.50 = 1.60. This exceeds K, so a small reverse change lowers Gibbs energy. Equal concentrations alone do not establish equilibrium."
+    ]
+  ],
+  [
+    [
+      "A phase diagram shows a triple pressure of 5 kPa. At constant pressure 2 kPa, a solid is heated from its stable region to the gas region. Will a stable liquid appear on an ordinary one-triple-point diagram?",
+      "Trace a line of constant pressure below the triple point. It reaches the solid–gas boundary before any liquid region can be reached. The change there is sublimation, a direct transition from solid to gas. The common solid–liquid–gas sequence requires a pressure at which a liquid region exists."
+    ],
+    [
+      "Two pure liquid components do not mix. A drawing shows twelve droplets of liquid A dispersed in one layer of liquid B with no vapour present. How many liquid phases are there?",
+      "All droplets share the same composition and state. They represent one phase of A, even when separated in space. The liquid B is a second phase. Ignoring surface effects, merging all twelve droplets into one larger drop would change interfacial area without changing the phase count. Counting regions in the picture gives the wrong answer."
+    ],
+    [
+      "In a nonreacting mixture of two components, three phases coexist at a specified pressure. Can temperature be chosen freely while preserving all three phases?",
+      "Before fixing pressure the phase rule allows F = 2 − 3 + 2 = 1 independent intensive variable. If pressure is the variable chosen on this coexistence line, no independent freedom remains. Temperature must match that pressure. The amounts in the phases may still differ between samples."
+    ],
+    [
+      "At a chosen temperature and pressure two liquid layers contain 20% and 80% component B by mass. A 150 g sample contains 40% B overall. How much of the richer layer is present?",
+      "Let m grams be in the richer layer. The total mass of B is 0.40 × 150 = 60 g. Balance it between layers using 0.80m + 0.20(150 − m) = 60. This gives 0.60m = 30, or m = 50 g. The other 100 g contributes 20 g of B, confirming the total of 60 g."
+    ],
+    [
+      "A diagram shows a liquid boiling at 340 K at 60 kPa and 360 K at 100 kPa. At 350 K, what does increasing pressure from 60 to 100 kPa favour?",
+      "At 60 kPa the chosen temperature lies above the boiling point, in the vapour region. At 100 kPa it lies below the boiling point, in the liquid region, assuming neither a solid boundary nor a critical point intervenes. Increasing pressure crosses the coexistence line and favours condensation. The two points alone do not give an exact intermediate pressure."
+    ]
+  ],
+  [
+    [
+      "A reactant has concentrations 0.50, 0.25 and about 0.167 mol/L at 0, 10 and 20 s. Which simple order fits the readings best?",
+      "Over equal times, the concentration losses are unequal and the fractions remaining differ. Check the reciprocal values instead. They are 2, 4 and about 6 L/mol, equally spaced within rounding. This suggests second-order decay with slope (6 − 2)/20 = 0.20 L/(mol s). More readings would be needed to establish the law reliably."
+    ],
+    [
+      "Two proposed routes have the same starting and ending energies, 10 and −20 kJ/mol. Their highest points are at 90 and 55 kJ/mol on the same scale. Which changes when the lower route becomes available?",
+      "Measure each rise from the starting level. The forward barriers are 80 and 45 kJ/mol. Measured from the product side, the reverse barriers are 110 and 75 kJ/mol. Each falls by 35 kJ/mol, while the endpoint difference stays −30 kJ/mol. Lowering the peak can ease passage in both directions."
+    ],
+    [
+      "For the elementary steps X + A → I and I + B → X + C, identify a catalyst and an intermediate.",
+      "Add the steps and cancel species on both sides to obtain A + B → C. X is consumed first and regenerated later, so it can act as a catalyst. I is made in the first step and spent in the next, so it is an intermediate. Both cancel, but the order in which they appear distinguishes their roles."
+    ],
+    [
+      "An observed rate follows r = k[A]/(1 + b[A]) with b positive and b[A] dimensionless. Can its apparent order change with concentration?",
+      "When b[A] is much smaller than one, the denominator is nearly one and r is approximately k[A]. Doubling a very small concentration nearly doubles the rate. When b[A] is much larger than one, the denominator is approximately b[A], giving r ≈ k/b. The rate approaches a plateau. The low and high limits look first order and zero order respectively."
+    ],
+    [
+      "A first-order reaction has two parallel routes A → B and A → C with constants 0.03 and 0.01 s⁻¹. What fraction of the disappearing A initially forms B?",
+      "Both routes use the same concentration of A. Their rates are 0.03[A] and 0.01[A] in concentration per second. Add them for a total loss rate of 0.04[A]. The share entering B is 0.03[A]/(0.04[A]) = 0.75. Thus 75% follows that branch if there are no other routes and each event produces one product molecule."
+    ]
+  ]
+]

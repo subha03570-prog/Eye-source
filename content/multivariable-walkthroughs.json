@@ -1,0 +1,90 @@
+[
+  [
+    [
+      "Why does input order matter in a formula with three readings?",
+      "Let S(p,q,t) = (p − q)/t measure a drop in pressure per second. If p = 120 kPa, q = 114 kPa and t = 3 s, then S = 2 kPa/s. Reversing the pressure readings makes S = −2 kPa/s. The minus sign now describes a rise. Time must be positive for this experiment."
+    ],
+    [
+      "Which points survive both domain tests?",
+      "For f(x,y) = √(y − x²)/(y − 1), the square root allows y ≥ x², including its boundary. Division then excludes the whole line y = 1. Thus (2, 4) is allowed with value 0, but (1, 1) is excluded even though its numerator also vanishes."
+    ],
+    [
+      "How can one level give two disconnected curves?",
+      "Set z = xy equal to 6. Rearranging gives y = 6/x, so x cannot be zero. When x is positive y is positive, and when x is negative y is negative. The points (2, 3) and (−2, −3) lie on separate branches. The zero level instead consists of both axes."
+    ],
+    [
+      "Can both partial derivatives exist while the two-sided derivative along the path (t,t) fails at t = 0?",
+      "Set g(x,y) = √|xy|. At the origin g(h,0) and g(0,h) are always zero, so both coordinate difference quotients give zero. Along the line (t,t), g becomes |t|, with left slope −1 and right slope +1. Thus two coordinate checks alone do not establish differentiability."
+    ],
+    [
+      "What changes when the base and exponent are independent inputs?",
+      "A scale model uses the dimensionless response R(a,b) = aᵇ for a > 0. Rewrite it as exp(b ln a). Holding a fixed gives ∂R/∂b = aᵇ ln a, so at (2, 3) the result is 8 ln 2. Holding b fixed gives ∂R/∂a = baᵇ⁻¹ = 12. The two inputs play different roles."
+    ]
+  ],
+  [
+    [
+      "Can a first-order estimate miss a real change?",
+      "For a flat bowl z = x² + 2y² at (0, 0), both partial derivatives vanish. A step (0.1, −0.2) gives dz = 0, but the exact increase is 0.01 + 0.08 = 0.09. The linear part disappears here, leaving only quadratic terms."
+    ],
+    [
+      "Which measurement uncertainty should be halved first?",
+      "For a speed v = L/t measured at 100 m over 5 s, ∂v/∂L = 1/5 and ∂v/∂t = −100/25. A 0.1 m length uncertainty contributes about 0.02 m/s. A 0.02 s timing uncertainty contributes about 0.08 m/s. Improving timing offers the larger reduction if both uncertainties can be halved at the same cost."
+    ],
+    [
+      "Why can a difference be very sensitive to errors?",
+      "The result D = A − B is 0.2 V when A = 10.1 V and B = 9.9 V. With each bounded within 0.05 V, the largest absolute change is 0.1 V if their errors oppose each other. Relative to 0.2 V that is 50%. An identical additive offset in both readings cancels exactly."
+    ],
+    [
+      "How fast does a separation change?",
+      "Two moving points have coordinate differences x = 3 m and y = 4 m. At that instant x increases at 2 m/s while y decreases at 1 m/s. Differentiate d² = x² + y² to get d d′ = xx′ + yy′. With d = 5 m this gives d′ = (6 − 4)/5 = 0.4 m/s."
+    ],
+    [
+      "How do you keep track of two routes through the chain rule?",
+      "Let H = sin u + v² with u = st and v = s − t. Change s while t stays fixed. Through u the contribution is t cos(st). Through v it is 2(s − t). At s = 0, t = 3, the sum is 3 − 6 = −3. Omitting either route changes the answer."
+    ]
+  ],
+  [
+    [
+      "Does scaling one input reveal a homogeneity degree?",
+      "Take f(x,y) = x² + y². Doubling x alone at (1, 2) changes 5 to 8. Doubling both gives 20. In general f(tx,ty) = t²f(x,y). Only the common scaling test identifies degree two."
+    ],
+    [
+      "Can a non-polynomial law have degree one?",
+      "For x > 0 let F = x exp(y/x). Replace x and y by tx and ty with t > 0. The exponent stays y/x while the outside factor picks up t. So F has degree one. Check by differentiation. Fₓ = exp(y/x)(1 − y/x), Fᵧ = exp(y/x), and xFₓ + yFᵧ = F."
+    ],
+    [
+      "How can dimensional scaling check a model?",
+      "A cube model has surface coating cost proportional to side length squared and filling cost proportional to its cube. In chosen units the total is C(s) = 2s² + s³. Doubling s from 1 to 2 multiplies cost by 16/3. From 2 to 4 it multiplies cost by 96/16 = 6. A single degree would require a constant ratio."
+    ],
+    [
+      "What happens if scaling changes the domain?",
+      "The function f(x,y) = √x + √y has real domain x,y ≥ 0. For t > 0 its output scales by √t. At (4, 9), scaling by 4 changes 5 to 10. A scale of −1 leaves the domain. Euler’s derivative formula applies in the positive interior, since the partial derivative of √x fails at x = 0."
+    ],
+    [
+      "What can a rate measurement on a ray reveal?",
+      "Suppose a differentiable homogeneous function has unknown degree k. A scan along (2t, t) reads g(1) = 6 and g′(1) = −9. Since g(t) = tᵏg(1) for t > 0, differentiation at 1 gives −9 = 6k. Hence k = −3/2. One scan can identify the degree under the assumption, but cannot establish homogeneity everywhere."
+    ]
+  ],
+  [
+    [
+      "Can a whole line be optimal?",
+      "For f(x,y) = (x − 2y)², the partial derivatives are 2(x − 2y) and −4(x − 2y). Both vanish on x = 2y. Since the square is never negative, every point of that line is a global minimum with value zero. No point on the line is a strict minimum."
+    ],
+    [
+      "Can the best point on a disk lie away from its centre?",
+      "Maximise f = 4x − x² − y² on x² + y² ≤ 1. Completing the square gives 4 − (x − 2)² − y². The unconstrained best point (2, 0) is outside the disk. Inside it, x ≤ 1, so (x − 2)² ≥ 1. Equality with y = 0 occurs at (1, 0), giving the maximum 3. The centre gives only 0."
+    ],
+    [
+      "How does a constraint turn a saddle into a minimum?",
+      "The expression 2x² − y² changes sign near the origin along the coordinate axes. Restrict movement to y = x. Substitution gives x², which is positive away from zero. The origin is now a strict minimum along the line. The constraint removed the directions that made the value negative."
+    ],
+    [
+      "Can a multiplier equation find a maximum on an unbounded curve?",
+      "On y = x², maximise f = 2x − y. With g = y − x², solve (2, −1) = λ(−2x, 1). The second component gives λ = −1, then x = 1 and y = 1. Substitution checks that 2x − x² = 1 − (x − 1)² never exceeds 1. There is no minimum."
+    ],
+    [
+      "How do you read a multiplier as a sensitivity?",
+      "Let the budget x + y = b be divided between two nonnegative quantities, with b > 0. Minimise cost x² + 2y². The equations 2x = λ and 4y = λ imply x = 2y, giving x = 2b/3 and y = b/3. Substitution gives a convex quadratic and minimum cost 2b²/3. Its derivative 4b/3 equals the multiplier."
+    ]
+  ]
+]

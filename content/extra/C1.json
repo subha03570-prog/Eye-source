@@ -1,0 +1,90 @@
+[
+  [
+    [
+      "A fictional element contains only isotopes of masses 24 u and 26 u. Its average atomic mass is 24.6 u. Which isotope is more abundant?",
+      "Let x be the fraction of atoms of mass 26 u. The other fraction is 1 − x. Their weighted mean is 24(1 − x) + 26x = 24 + 2x. Setting this equal to 24.6 gives x = 0.30. The lighter isotope makes up 70% of the atoms. An average closer to 24 u is a useful check."
+    ],
+    [
+      "Why can 0.020 mol of Al₂(SO₄)₃ supply more than 0.020 mol of sulfate ions in an ideal dissociation model?",
+      "Read the 3 outside the brackets as three whole sulfate groups per formula unit. The sample gives 3 × 0.020 = 0.060 mol of sulfate and 2 × 0.020 = 0.040 mol of aluminium ions. Their charges balance because 0.060 × 2 = 0.040 × 3. The oxygen subscript counts atoms inside an ion, not separate ions."
+    ],
+    [
+      "An unknown ion X²⁻ and a neutral neon atom both have the configuration 1s² 2s² 2p⁶. Find X and explain how the same configuration is possible.",
+      "The superscripts give 2 + 2 + 6 = 10 electrons. An ion with two negative charges has two more electrons than protons, so X has 10 − 2 = 8 protons. Atomic number 8 identifies oxygen. The oxide ion and neon share an electron count and a configuration, so they are called isoelectronic. They remain different elements because their nuclear charges differ."
+    ],
+    [
+      "A sketch puts three 2p electrons into the three boxes as ↑↓, ↑, empty. What should be changed for the lowest-energy arrangement of a free atom?",
+      "Each box represents one spatial orbital. The three 2p orbitals in this model have equal energy. Hund’s rule favours filling them singly with parallel spins before pairing. Move one electron from the pair to the empty box and draw ↑, ↑, ↑. The total remains three, but the number of unpaired electrons goes from one to three."
+    ],
+    [
+      "A one-dimensional electron-density histogram has adjacent bins of widths 0.20, 0.60 and 0.20 nm. Their average probability densities are 1.8, 0.90 and 0.50 nm⁻¹. Is the tallest bar the most likely interval?",
+      "Probability is the area of each bar. Multiply its height by its width. The areas are 1.8 × 0.20 = 0.36, 0.90 × 0.60 = 0.54 and 0.50 × 0.20 = 0.10. They sum to one. The first bin has the greatest average density, but the wider middle bin has the greatest probability, 54%. The reciprocal length and length units cancel."
+    ]
+  ],
+  [
+    [
+      "How can the B–F bonds in a flat, symmetric BF₃ molecule be polar while the molecule has no net dipole?",
+      "Think of each bond dipole as an arrow pointing toward fluorine. The three equal arrows are 120° apart. Draw the first to the right. Each of the other two has half its length directed left, while their vertical parts cancel. The vector sum is zero. A single polar bond alone cannot decide the polarity of a molecule."
+    ],
+    [
+      "A carbonate ion, CO₃²⁻, is drawn with one C=O and two C–O links. Must one oxygen always have a shorter bond?",
+      "The double bond can be drawn to any of the three equivalent oxygens. These are resonance drawings of the same ion. For any chosen link the three drawings assign orders 2, 1 and 1. Their formal average is 4/3. In the free symmetric ion the three C–O bonds are equivalent, with electron density shared across the group."
+    ],
+    [
+      "Why can a linear molecule have one end with greater electron density than the other? Consider H–C≡N.",
+      "The central carbon has two bonding directions, so the H–C–N angle is about 180°. However, the ends contain different atoms. The H–C bond is polar toward carbon and the C–N bond toward nitrogen. Their contributions point along the same molecular direction toward the nitrogen end. Linearity alone does not enforce cancellation."
+    ],
+    [
+      "In an orbital diagram a photon moves one electron from a bonding orbital to an empty antibonding orbital. By how much does the bond order change?",
+      "Let B and A count bonding and antibonding electrons. Before excitation the order is (B − A)/2. Afterwards it is [(B − 1) − (A + 1)]/2. Subtracting the original value gives −1. Both the loss of bonding density and the added antibonding electron contribute to the decrease. The total electron count stays fixed."
+    ],
+    [
+      "Two equal-energy antibonding orbitals together contain two electrons. Can the bond-order calculation distinguish a paired arrangement from a parallel-spin arrangement?",
+      "Both drawings put two electrons in antibonding orbitals. With the bonding count unchanged, both subtract 2/2 = 1 from the order. The paired drawing has zero unpaired electrons in this set, whereas one parallel spin in each box gives two. Hund’s rule favours the second occupation in the elementary model. Bond order alone cannot specify their magnetic response."
+    ]
+  ],
+  [
+    [
+      "Which of CH₂=CH–CH=CH₂ and CH₂=CH–CH₂–CH=CH₂ has a continuous chain of p orbitals in a planar drawing?",
+      "In the first chain each carbon of the two double bonds supplies a p orbital, and the two middle atoms are neighbours. In the second chain the middle CH₂ forms four single bonds. In the usual sp³ picture it has no unused p orbital to bridge the two double bonds. The second chain has more atoms but two separate π regions."
+    ],
+    [
+      "A model of a planar three-carbon fragment gives three π levels called bonding, nonbonding and antibonding. Two, three or four π electrons are possible. Which count gives one unpaired electron?",
+      "Fill the bonding level first with a pair. Two electrons stop there. A third goes alone into the nonbonding level. A fourth pairs with it. Thus the three-electron fragment has one unpaired electron. The fourth electron need not weaken the π framework by entering the top antibonding level."
+    ],
+    [
+      "In a simple four-site π model two adjacent orbital lobes carry signs + and −. Is one carbon positively charged and the next negatively charged?",
+      "The signs label the phase of the wavefunction, not the charge of an atom. For equal amplitudes +a and −a the individual squared magnitudes both equal a². Where the lobes overlap with opposite phases they can cancel, giving a node. Changing every sign together would leave the same probability density."
+    ],
+    [
+      "A model crystal contains 1,000 atoms. Each contributes one spatial orbital and one electron to a single band. Why is the band only half full?",
+      "The 1,000 orbitals combine into 1,000 spatial states. Each can hold two electrons of opposite spin, so the capacity is 2,000 electrons. The crystal provides 1,000. In this independent-electron model there are nearby empty states within the same band. Capacity counts both spin choices."
+    ],
+    [
+      "A crystal diagram plots energy vertically and a wave label k horizontally. In crystal A the top of the filled band lies directly below the bottom of the empty band. In crystal B the two edges have different k values. Which gap is direct?",
+      "The label k tracks the electron’s wave pattern and is related to its crystal momentum. Light supplies energy but usually very little crystal momentum. A vertical arrow keeps k unchanged and connects the two edges in A, so its gap is direct. In B the smallest gap is indirect. A lattice vibration, called a phonon, can supply or take up the missing momentum in an indirect transition."
+    ]
+  ],
+  [
+    [
+      "How do the charge and coordination number differ in [Co(NH₃)₅Cl]²⁺?",
+      "Each of five ammonia ligands is neutral. The chloride ligand contributes −1. If cobalt has oxidation number x, the charge equation is x − 1 = +2, giving x = +3. All six ligands bind through one donor atom apiece, so the coordination number is 6. The ion has charge +2, the metal is +3 and there are six donor contacts."
+    ],
+    [
+      "An octahedral complex has exactly one unpaired d electron. Could that count alone distinguish d¹ from d⁹ in the elementary model?",
+      "For d¹ the only electron occupies one of the three lower orbitals and is alone. For d⁹ six electrons fill the lower orbitals. Three remain for the two upper orbitals, giving a pair in one and a single electron in the other. Both cases have one unpaired electron. Magnetic evidence of that count alone cannot identify the total d population."
+    ],
+    [
+      "Why do octahedral splitting diagrams sometimes put the lower levels at −0.4Δ and the upper ones at +0.6Δ?",
+      "Let the lower shift be a and the upper shift b relative to the original average. The separation is b − a = Δ. Conserving the average energy of the five orbitals gives 3a + 2b = 0. Insert b = a + Δ to get 5a = −2Δ. Thus a = −0.4Δ and b = +0.6Δ. The more numerous lower levels move a smaller distance."
+    ],
+    [
+      "An octahedral d² ion has Δ = 180 kJ/mol. What energy lowering comes just from placing its electrons in the split levels relative to their unsplit average?",
+      "Two electrons occupy different lower orbitals. Each contributes −0.4Δ relative to the average. The total shift is −0.8 × 180 = −144 kJ/mol of ions. The negative sign means a lowering of 144 kJ/mol. There is no extra pair in this example. The result describes the splitting contribution only, not the total energy of binding ligands."
+    ],
+    [
+      "A coloured ion has a completely filled d shell. Can its colour alone demonstrate an ordinary d-to-d excitation?",
+      "A d¹⁰ configuration fills all five d orbitals with two electrons each. Splitting these into two groups still leaves no empty place within the shell for the proposed promotion. Light might instead move electron density between metal and ligand, or excite the ligand itself. Colour records selective absorption, but assigning the transition requires more evidence."
+    ]
+  ]
+]

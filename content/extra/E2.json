@@ -1,0 +1,158 @@
+[
+  [
+    [
+      "Can a graph pass through the origin without representing one fixed resistance?",
+      "A branch in a model takes 1 mA at 2 V and 3 mA at 4 V. At the first point V/I is 2 kΩ. At the second it is 4/3 kΩ. A fixed resistor would keep this ratio constant and double the current when voltage doubled. Passing through the origin is only one check on a proposed straight-line law."
+    ],
+    [
+      "A 3 kΩ resistor is meant to carry 40% of a current shared with one parallel resistor. What is the second resistance?",
+      "Both branches see the same voltage. If 40 parts go through 3 kΩ, the other 60 parts see resistance R. Equal drops require 40 × 3 = 60 × R with R in kΩ. This gives R = 2 kΩ. The smaller resistance carries the larger share, consistent with current division."
+    ],
+    [
+      "A voltage-controlled source has output voltage −4 times its control voltage. How can its power sign change as the load changes?",
+      "At a control voltage of +0.5 V the labelled output voltage is −2 V. Use a reference current entering the labelled positive terminal. For +3 mA, absorbed power is −2 × 3 = −6 mW, meaning delivery. For −3 mA, the same calculation gives +6 mW absorbed. The control law fixes voltage. The rest of the network determines current."
+    ],
+    [
+      "A current sensor model converts input current to voltage and then back to current. What does the product of its gains mean?",
+      "The first stage has 500 Ω transresistance, so 2 mA produces 1 V. The second has transconductance 8 mS, meaning 0.008 A per volt. Its output is 8 mA. The product 500 Ω × 0.008 S = 4 is dimensionless because siemens is reciprocal ohms. It gives the output-to-input current ratio for these ideal stages."
+    ],
+    [
+      "Why would a solver reject a drawing with ideal 3 V and 5 V sources across exactly the same ordered pair of nodes?",
+      "Let V be the potential at A minus that at B. One branch demands V = 3 V while the other simultaneously demands V = 5 V. Subtraction gives the contradiction 0 = 2 V. There is no solution to the stated ideal model. Averaging the two voltages would satisfy neither equation. Real source models require their internal characteristics."
+    ],
+    [
+      "Two series resistors share 18 V and together absorb 9 W. Their voltage drops are in the ratio 1 to 2. Recover both resistances.",
+      "The common current is total power divided by total voltage, 9/18 = 0.5 A. Three equal voltage shares make 18 V, so the individual drops are 6 and 12 V. Dividing each by 0.5 A gives 12 and 24 Ω. Their powers are 3 and 6 W, which add to the observed 9 W."
+    ]
+  ],
+  [
+    [
+      "A node settles at 4 V. It connects to 10 V through 3 kΩ and to ground through an unknown resistor. A separate branch draws 0.5 mA out. Find the unknown.",
+      "The 10 V branch brings in (10 − 4)/3 = 2 mA. After the separate branch takes 0.5 mA, the ground resistor must carry 1.5 mA out. Its voltage is 4 V, so R = 4/1.5 kΩ ≈ 2.67 kΩ. Treating all 2 mA as resistor current would ignore a path at the junction."
+    ],
+    [
+      "A node A receives 5 mA and node B receives 1 mA. Each has 1 kΩ to ground and they share a 1 kΩ link. Can you solve by adding equations first?",
+      "With currents in mA, the outgoing equations reduce to 2A − B = 5 and 2B − A = 1, where A and B denote node volts. Add to remove the link current and obtain A + B = 6. Subtraction gives 3(A − B) = 4. Thus A = 11/3 V and B = 7/3 V. Their ground currents together are 6 mA."
+    ],
+    [
+      "An ideal source keeps two nodes 6 V apart, yet a simulation cannot find either absolute node voltage. What information is missing?",
+      "If neither node has a connection to the reference network, A − B = 6 determines only a difference. The pairs (6, 0) V and (9, 3) V both satisfy it. Adding a common number to the two potentials leaves the constraint unchanged. The isolated group needs its own reference convention before individual node values are unique."
+    ],
+    [
+      "Can a controlled current source reduce a node voltage even when another source keeps injecting the same current?",
+      "A node receives 6 mA. A 2 kΩ resistor removes V/2 mA, with V in volts. A controlled sink removes 1 mA per volt of that same node voltage. KCL gives V/2 + V = 6, so V = 4 V. The resistor carries 2 mA and the sink 4 mA. Without the sink the resistor alone would require 12 V to carry 6 mA."
+    ],
+    [
+      "A loop record lists Vab = 4 V, Vbc = −7 V and Vca = 2 V. Can all three readings have rounding errors below 0.1 V and still satisfy KVL?",
+      "Each symbol means the first node potential minus the second. Summing around the loop cancels the three node potentials exactly. Here 4 − 7 + 2 = −1 V. Even if all three rounding errors act together, their total magnitude is below 0.3 V. The 1 V discrepancy needs another explanation, such as a copied sign or unmatched records."
+    ],
+    [
+      "How can KCL around a supernode reveal the current through its internal voltage source afterwards?",
+      "An ideal source holds A 2 V above B. A receives 7 mA, A has 1 kΩ to ground and B has 2 kΩ to ground. For the pair, A + B/2 = 7 in V and mA units. Substitute A = B + 2 to get B = 10/3 V and A = 16/3 V. Only the source can feed the B resistor. Its current from A to B is therefore B/2 = 5/3 mA. At A, 16/3 + 5/3 = 7 mA."
+    ]
+  ],
+  [
+    [
+      "A diagram uses clockwise mesh current I₁ on the left and anticlockwise I₂ on the right. What sign belongs to the shared resistance?",
+      "On the common vertical branch both reference arrows point down. With I₁ = 2 A and I₂ = 0.5 A, the branch carries 2.5 A down. A 4 Ω shared resistor drops 10 V in that direction. Its term in the first loop is 4I₁ + 4I₂. The familiar minus sign assumes two clockwise references."
+    ],
+    [
+      "A source on the outer edge sets the first clockwise mesh current to 3 A. The second mesh contains a private 4 Ω resistor and shares 2 Ω with the first. With no other source, what is the second mesh current?",
+      "No separate voltage equation is needed to establish the first current. Apply KVL to the second loop. Its private drop is 4I₂ and its shared drop is 2(I₂ − 3). The sum is zero, so 6I₂ = 6 and I₂ = 1 A. The two drops are +4 V and −4 V. The source in the first mesh establishes the shared voltage. Following the second loop gives a rise across the shared resistor. Its actual current is 3 − 1 = 2 A, so it still dissipates 2² × 2 = 8 W."
+    ],
+    [
+      "Two proposed clockwise mesh equations have resistor coefficients [7, −3] and [−5, 9]. Could these describe a network of ordinary resistors and fixed voltage sources?",
+      "A resistor common to two meshes contributes the same resistance to each equation and the same negative coupling to the neighbour. The first row implies 3 Ω shared, while the second implies 5 Ω. In ordinary unscaled KVL equations these claims conflict. Check whether a row was multiplied by a constant or a controlled source was omitted before solving."
+    ],
+    [
+      "Three adjacent clockwise meshes form a row. Their equations are 3I₁ − I₂ = 5, −I₁ + 4I₂ − I₃ = 0 and 3I₃ − I₂ = 5. What symmetry simplifies the work?",
+      "The outer equations have the same right side and identical coupling to the middle. Subtract them to get I₁ = I₃. The middle equation now says 4I₂ = 2I₁. Substitute I₂ = I₁/2 into the first row. This gives 2.5I₁ = 5. Hence the outer currents are 2 A each and the middle is 1 A. The middle row checks as −2 + 4 − 2 = 0."
+    ],
+    [
+      "In a two-mesh model the shared current source points down and sets I₁ − I₂ = 1 A. The private resistors are 2 Ω left and 4 Ω right. A 12 V rise is on the left. What is the voltage across the shared source?",
+      "Follow the outside boundary to avoid the unknown source voltage. Then 2I₁ + 4I₂ = 12. Substituting I₁ = I₂ + 1 gives I₂ = 5/3 A and I₁ = 8/3 A. Return to the left mesh. The source drop from top to bottom is 12 − 2 × 8/3 = 20/3 V. The right resistor also drops 4 × 5/3 = 20/3 V."
+    ],
+    [
+      "An outer mesh contains a controlled voltage rise of 2I₂ volts, where I₂ is the neighbouring mesh current in amperes. How does that alter the equations?",
+      "Suppose the meshes each contain 3 Ω privately and share 1 Ω. The controlled rise is in the first loop and a fixed 6 V rise is in the second. Both arrows are clockwise. Write 4I₁ − I₂ = 2I₂ and 4I₂ − I₁ = 6. The first makes I₁ = 3I₂/4. The second gives I₂ = 24/13 A and I₁ = 18/13 A. The different coupling coefficients now have a physical reason."
+    ]
+  ],
+  [
+    [
+      "A triangle of three 6 Ω resistors has vertices A, B and C. From B a 4 Ω path leads to D and from C a 10 Ω path leads to D. What is the resistance seen between A and D?",
+      "The B–C edge prevents the obvious series additions. Convert the equal triangle into three 2 Ω star arms. From the centre to D the two routes now have lengths in resistance of 2 + 4 = 6 Ω and 2 + 10 = 12 Ω. Their parallel equivalent is 4 Ω. Add the 2 Ω A arm to obtain 6 Ω at the terminals."
+    ],
+    [
+      "If two terminals of a balanced 12 Ω delta are identified as one node on a circuit drawing, does the star model still agree?",
+      "Let B and C denote the same node. The BC edge has zero voltage. From A the AB and AC edges now appear in parallel, giving 6 Ω. Each equivalent star arm is 4 Ω. Its B and C arms are parallel, giving 2 Ω, in series with the A arm of 4 Ω. Both descriptions give 6 Ω under this boundary condition."
+    ],
+    [
+      "Can the terminal response stay unchanged while a particular internal resistor carries a different current?",
+      "A delta has three 6 Ω sides with A at 6 V, B at 0 V and C externally open. The direct AB edge carries 1 A. The two-edge route carries 6/12 = 0.5 A. In the equivalent 2 Ω star the A arm carries 6/(2 + 2) = 1.5 A. That equals the entire current entering terminal A. It need not equal the current in the old AB edge."
+    ],
+    [
+      "A star is claimed to represent open-third-terminal measurements AB = 3 Ω, BC = 4 Ω and CA = 9 Ω. Why is a passive star impossible?",
+      "If the three arms are a, b and c, the readings are a + b, b + c and c + a. Adding the first two and subtracting the third gives 2b = 3 + 4 − 9 = −2 Ω. Thus b would be −1 Ω. Ordinary passive resistors cannot realise this set. Check the measurement conditions and the terminal labels."
+    ],
+    [
+      "How does a long third star arm affect the equivalent edge between the other terminals?",
+      "Keep star arms A = 2 Ω and B = 4 Ω. The equivalent delta edge is 2 + 4 + 8/C ohms when C is expressed in ohms. At C = 8 Ω the edge is 7 Ω. At C = 80 Ω it is 6.1 Ω. As C grows without bound the added term tends to zero, leaving the 6 Ω series path expected when the third arm disappears."
+    ],
+    [
+      "Three terminals at 9, 3 and 0 V feed equal 3 Ω star arms. How can the corresponding delta predict the current into the 3 V terminal?",
+      "The unloaded centre must satisfy (M − 9) + (M − 3) + M = 0 because the arms are equal. Thus M = 4 V. The centre sends (4 − 3)/3 = 1/3 A into the 3 V terminal. The delta has 9 Ω edges. At the 3 V terminal the incoming 6/9 A from 9 V exceeds the outgoing 3/9 A to 0 V by the same 1/3 A."
+    ]
+  ],
+  [
+    [
+      "A linear network produces 4 mA at a sensor from source A alone and −6 mA from source B alone. By what factor should A’s model amplitude change for a null reading?",
+      "Scaling an independent source by k scales its own contribution by k in this linear model. The combined signal is 4k − 6 mA. Set it to zero to get k = 1.5. A null means the contributions cancel at this sensor. Other branches can still carry current."
+    ],
+    [
+      "Two ideal Norton models share the same port. One injects 4 A with 6 Ω in parallel, the other withdraws 1 A with 3 Ω in parallel. What single source describes both?",
+      "Use a common direction for source current. Net injection is 4 − 1 = 3 A. The two shunt paths add as conductances, 1/6 + 1/3 = 1/2 S, giving 2 Ω. The equivalent is 3 A in parallel with 2 Ω. At open circuit the predicted voltage is 6 V. The original resistors then draw 1 and 2 A, exactly balancing the net injection."
+    ],
+    [
+      "A 10 V Thévenin model with 10 kΩ resistance is observed by a meter model whose input resistance is 90 kΩ. What reading error comes from the meter?",
+      "A finite meter resistance is a load. The loop current is 10 V divided by 100 kΩ, or 0.1 mA. The voltage across the meter is 0.1 × 90 = 9 V. It reads 1 V below the unloaded value. Relative to that 10 V reference the error is −10%. No calibration fault is needed to explain the change."
+    ],
+    [
+      "A port has a 1 kΩ shunt and a controlled current that injects 0.4 mA for each positive volt at the port. Why can its resistance exceed 1 kΩ?",
+      "In the theoretical test, set port voltage to 1 V. The shunt takes 1 mA, while the dependent source returns 0.4 mA to the node. Only 0.6 mA must enter from the test source. The ratio is 1 V/0.0006 A ≈ 1.67 kΩ. Suppressing the controlled term would erase its contribution to the terminal law."
+    ],
+    [
+      "A source has a positive 5 Ω internal resistance. The only candidate loads are 2 Ω and 9 Ω. Which receives more power when the open voltage is 14 V?",
+      "The exact match of 5 Ω is unavailable. Compare powers directly. With 2 Ω, current is 14/7 = 2 A and power is 2² × 2 = 8 W. With 9 Ω, current is 14/14 = 1 A and power is 9 W. The 9 Ω load wins even though its ordinary distance from 5 Ω is larger. Load power is not symmetric in the difference measured in ohms."
+    ],
+    [
+      "A student replaces a 12 V source with 4 Ω series resistance by its Norton equivalent. Must the internal resistor dissipate equal power in both models when the port is open?",
+      "With the port open, the series model carries no current, so its resistor dissipates 0 W. The Norton model has 12/4 = 3 A in parallel with 4 Ω. With no external current, all 3 A pass through that resistor, which dissipates 36 W. Both terminal voltages are 12 V. Source transformation preserves external behaviour and does not describe identical internal losses."
+    ]
+  ],
+  [
+    [
+      "A 5 μF capacitor voltage rises linearly from −2 V to +4 V over 3 ms. Does its current reverse as the voltage passes zero?",
+      "The slope is (4 − (−2))/0.003 = 2,000 V/s throughout the ramp. Under the passive sign convention i = C dv/dt gives 5 × 10⁻⁶ × 2,000 = 0.010 A. The current stays at +10 mA. Power vi changes from negative to positive as the voltage crosses zero. The capacitor first releases stored energy and then stores energy with the opposite polarity."
+    ],
+    [
+      "A 10 mH inductor in an ideal model has +3 V across it for 2 ms, then −2 V for 3 ms. Does the current return to its original value?",
+      "Each constant-voltage interval changes current by vΔt/L. The first adds 3 × 0.002/0.010 = 0.6 A. The next adds −2 × 0.003/0.010 = −0.6 A. The changes cancel because the signed volt-seconds sum to zero. The current at the midpoint of the record can differ from its starting value."
+    ],
+    [
+      "A 20 μF capacitor is connected across the lower branch of a model divider. The upper resistor is 6 kΩ and the lower is 3 kΩ. Which resistance determines settling after the source changes?",
+      "For the time constant set the independent ideal voltage source to zero in the post-change diagram. The far ends of both resistors then share the reference node. Looking from the capacitor, the resistors are parallel, giving 6 × 3/(6 + 3) = 2 kΩ. Thus τ = 2,000 × 20 × 10⁻⁶ = 0.040 s. Adding them in series would give the wrong path."
+    ],
+    [
+      "A capacitor would eventually reach 8 V from zero, but the source pulse ends after one time constant. How much voltage remains one more time constant later?",
+      "At the end of the rising interval, the voltage is 8(1 − e⁻¹) ≈ 5.06 V. It cannot jump when the target falls to zero. Use that 5.06 V as the new initial condition. If the decay time constant is unchanged, multiply by e⁻¹ for the next interval. The result is about 1.86 V. A single two-time-constant charging expression would ignore the pulse ending."
+    ],
+    [
+      "In a source-free RL model, half the initial current remains. Has the resistor received half the initial magnetic energy?",
+      "Stored energy is Li²/2. Halving current leaves one quarter of the initial energy. For a 2 H inductor initially at 3 A, storage falls from 9 J to 2.25 J at 1.5 A. If the resistor is the only dissipative element, it has received 9 − 2.25 = 6.75 J, or 75% of the initial energy."
+    ],
+    [
+      "A response approaches 20 V. Readings at 1 s and 3 s are 12 and 18 V. Can you infer the time constant without knowing the initial value?",
+      "Subtract each reading from the final value. The remaining gaps are 8 and 2 V. Their ratio 2/8 = 1/4 equals exp(−2/τ), since the readings are two seconds apart. Taking natural logs gives τ = 2/ln 4 ≈ 1.44 s. Another two seconds would divide the gap by four again, predicting 19.5 V at 5 s if the same first-order model continues."
+    ]
+  ]
+]

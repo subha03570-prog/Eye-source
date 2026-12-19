@@ -1,0 +1,90 @@
+[
+  [
+    [
+      "The equation 2Cu⁺ → Cu²⁺ + Cu contains only one element. Can electron transfer still occur?",
+      "Separate the two Cu⁺ ions on paper. One loses an electron to form Cu²⁺. The other accepts that electron to become neutral Cu. The two electron terms cancel. Charge starts at +2 and ends at +2. When one oxidation state produces both a higher and a lower state, the change is called disproportionation."
+    ],
+    [
+      "Two tabulated electrode readings are +0.42 V and −0.18 V against one reference. A second table shifts every reading down by 0.25 V. Has the cell voltage changed?",
+      "The difference on the first scale is 0.42 − (−0.18) = 0.60 V. On the second scale the entries are +0.17 V and −0.43 V, still 0.60 V apart. The reference shift cancels only when both readings use the same scale. Combining numbers from different scales could give a spurious change."
+    ],
+    [
+      "A diagram lists M³⁺ + e⁻ → M²⁺ at +0.60 V and M²⁺ + 2e⁻ → M at −0.30 V under standard conditions. Find the overall potential for M³⁺ + 3e⁻ → M.",
+      "Add standard Gibbs energies for the two stages. They are −F(0.60 V) and −2F(−0.30 V). These cancel. Since the combined reduction uses three electrons, E° = −ΔG°/(3F) = 0 V. An ordinary average of the two voltages ignores the different electron counts."
+    ],
+    [
+      "In a half-cell diagram both members of a redox pair, Fe³⁺ and Fe²⁺, are dissolved. Why is a solid conductor labelled Pt also shown?",
+      "The half-equation Fe³⁺ + e⁻ ⇌ Fe²⁺ has no solid metal product to provide a conducting surface. Platinum provides a path between the external circuit and the dissolved pair. In the idealised diagram it participates in neither side of the material balance. It is called an inert electrode in this role."
+    ],
+    [
+      "An idealised metal ion M²⁺ accepts two electrons per atom. A report gives 0.10 mol of electrons transferred and 0.040 mol of metal formed. What fraction of charge supported that product?",
+      "If all electrons went to the reported reduction, 0.10/2 = 0.050 mol of metal would form. The observed share is 0.040/0.050 = 0.80, or 80% current efficiency for this product. The reported metal accounts for 0.080 mol of electrons. The balance could include other reductions or measurement error."
+    ]
+  ],
+  [
+    [
+      "At 25 °C a graph of reversible E against log₁₀Q is a straight line of slope −0.01972 V. How many electrons are transferred per reaction as written?",
+      "Compare E = E° − (0.05916 V/n) log₁₀Q with a straight line. The slope is the coefficient of the horizontal variable. Its magnitude gives n = 0.05916/0.01972 = 3. The intercept contains E°, which is unnecessary for this count. A graph using ln Q would require a different factor."
+    ],
+    [
+      "A student doubles a balanced cell equation. Does the Nernst correction halve because twice as many electrons appear?",
+      "Every activity exponent doubles too. The new quotient is Q², and ln(Q²) = 2 ln Q for positive Q. Dividing by the new electron count 2n leaves ln Q/n. The full reaction Gibbs energy doubles, but its value per unit charge stays the same. Both the standard voltage and the corrected voltage are unchanged."
+    ],
+    [
+      "At 25 °C consider a reduction Ox + 2H⁺ + 2e⁻ ⇌ Red. Hold the activities of Ox and Red fixed. How does the reversible potential depend on pH?",
+      "The quotient contains a(H⁺)² in its denominator. Since pH = −log₁₀ a(H⁺), log₁₀Q contains +2 pH. Insert this in E = E° − (0.05916 V/2) log₁₀Q. Each unit rise in pH lowers the potential by 0.05916 V. Both the proton and electron coefficients matter."
+    ],
+    [
+      "For a model reaction Q = a(B)²/a(A). The activity of A falls to one quarter and that of B falls to one half. Does the reversible voltage rise or fall at fixed temperature?",
+      "Compare new and old quotients before calculating a logarithm. The numerator is multiplied by (1/2)² = 1/4. The denominator is also multiplied by 1/4. Their ratio stays unchanged, so the voltage does too. Falling activity of a product alone would give a different prediction."
+    ],
+    [
+      "A concentration-based estimate for a two-electron cell at 25 °C is +0.040 V. If the actual activity quotient is twice the estimated quotient, how large is the correction?",
+      "The extra term is −(0.05916 V/2) log₁₀2. Since log₁₀2 ≈ 0.301, the correction is −0.00890 V. The activity-based result is about +0.0311 V. The logarithm needs the factor between the two quotients, not their difference."
+    ]
+  ],
+  [
+    [
+      "Two uniform layers of electrolyte with the same cross-section lie one after the other along the current path. Their conductances separately are 3 and 6 mS. What is the combined conductance if interface effects are negligible?",
+      "The same current crosses each layer, so their voltage drops add. Add the resistances, 1/0.003 + 1/0.006 = 500 Ω. Inverting gives G = 0.002 S = 2 mS. A result smaller than either layer alone is sensible because the total path is longer."
+    ],
+    [
+      "A conductivity table reports Λ = 12 mS m²/mol while another reports Λ = 120 S cm²/mol for the same solution. Do these values disagree?",
+      "The prefix milli divides by 1,000, so 12 mS m²/mol equals 0.012 S m²/mol. There are 100 cm per metre, giving 10,000 cm² per square metre. Multiply by 10,000 to obtain 120 S cm²/mol. The reports agree. Squaring the length conversion is essential because area appears in this unit."
+    ],
+    [
+      "A solution model assigns 40% of a current to positive ions. Over one interval the total transported charge is 15 C. How can negative ions supply the remaining current while moving the other way?",
+      "Positive ions account for 0.40 × 15 = 6 C of conventional charge transport. The remaining contribution is 9 C. Negative ions move in the opposite spatial direction, but their charge sign is also opposite. Both sign changes cancel in the current, so the contributions add to 15 C."
+    ],
+    [
+      "Battery X supplies 6.0 Wh and weighs 40 g. Battery Y supplies 9.0 Wh and weighs 75 g. Which delivers more energy per kilogram on these data?",
+      "Specific energy compares equal masses. Convert 40 g to 0.040 kg and 75 g to 0.075 kg. X gives 6.0/0.040 = 150 Wh/kg and Y gives 9.0/0.075 = 120 Wh/kg. Y delivers more energy as a whole, while X gives more per kilogram. The comparison assumes both energy figures use comparable discharge conditions."
+    ],
+    [
+      "A notional battery retains 85% of its initial 2.4 Ah capacity after ageing. Each recorded discharge uses 0.60 Ah. How many complete discharges of that size fit between full charge and exhaustion?",
+      "The remaining capacity is 0.85 × 2.4 = 2.04 Ah. Dividing by 0.60 Ah gives 3.4 portions. Only three complete portions fit. The remaining 2.04 − 3 × 0.60 = 0.24 Ah is insufficient for a fourth. This ideal estimate assumes all the stated capacity is usable."
+    ]
+  ],
+  [
+    [
+      "An iron sample weighs more after forming a firmly attached oxide. Has metallic iron somehow increased?",
+      "Consider an ideal film consisting only of Fe₂O₃. With Fe = 56 and O = 16 g/mol, 112 g of iron combines with 48 g of oxygen to give 160 g of oxide. If 1.12 g of metal oxidises and stays attached, the object gains 0.48 g from oxygen while losing 1.12 g of metallic iron. Real rust can also hold water or fall away."
+    ],
+    [
+      "Two reports each show 0.30 cm³ of metal lost from a 30 cm² face. Could one object have a much deeper defect?",
+      "Uniform loss would mean thickness 0.30/30 = 0.010 cm, or 0.10 mm. If the same volume came from a flat-bottomed patch covering only 1.5 cm², its average depth would be 0.30/1.5 = 0.20 cm, or 2.0 mm. Identical total losses can hide a twentyfold difference in local depth."
+    ],
+    [
+      "A corrosion diagram shows oxygen reduction at one region and iron dissolving at another. Must the visible rust stain mark the exact site where iron atoms left the surface?",
+      "Iron dissolution releases Fe²⁺ into the moisture film. Oxygen reduction generates OH⁻ at a different place. Dissolved species can travel before enough of them meet to form a solid. Further oxidation can change this material again. The stain marks deposited products, so it need not coincide exactly with the original metal loss."
+    ],
+    [
+      "A paper model has 0.003 mol of dissolved O₂ available and no further oxygen supply. What upper bound does this set on Fe forming Fe²⁺ if oxygen reduction is the only electron sink?",
+      "In neutral water each O₂ accepts four electrons. The available amount therefore accepts at most 4 × 0.003 = 0.012 mol of electrons. Each iron atom forming Fe²⁺ releases two, giving a maximum of 0.012/2 = 0.006 mol of iron. This is an inventory bound, not a prediction of how rapidly the metal dissolves."
+    ],
+    [
+      "A report compares an untreated metal losing 12 mg per day with a treated specimen losing 3 mg per day. The treated surface area is only half as large. What reduction per unit area is supported?",
+      "Let the untreated area be A. Its loss density is 12/A. The treated value is 3/(A/2) = 6/A in the same units. The ratio is 6/12 = 0.50. Under otherwise comparable conditions the reduction per unit area is 50%. Comparing total masses alone would overstate the improvement as 75%."
+    ]
+  ]
+]

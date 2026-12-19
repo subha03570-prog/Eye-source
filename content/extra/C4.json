@@ -1,0 +1,90 @@
+[
+  [
+    [
+      "A chain contains 80 ethene-derived units of mass 28 u each and 20 propene-derived units of mass 42 u each. Is its propene mass fraction 20%?",
+      "The count fraction is 20/(80 + 20) = 0.20. Mass gives extra weight to the heavier units. Ignoring end groups, propene units contribute 20 × 42 = 840 u of a total 80 × 28 + 840 = 3,080 u. The mass fraction is 840/3,080 ≈ 27.3%. A chain containing two kinds of monomer unit is a copolymer."
+    ],
+    [
+      "Ten separate molecules, each with an alcohol group and a carboxylic acid group, join into one open polyester chain. Why are only nine water molecules released in this model?",
+      "Connecting two free molecules creates one ester link and releases one water molecule by direct condensation. Each new link between pieces reduces their number by one. Starting with ten pieces and ending with one takes nine links. With no ring closure, one alcohol and one acid end remain available. Counting two ends per starting molecule would double-count each new link."
+    ],
+    [
+      "A drawing shows a linear polymer made of 900 repeat units. Two internal links break at different positions with no loss of units. Does each fragment have 300 units?",
+      "Each break splits one piece into two, so there are three pieces. Their number-average length is 900/3 = 300 repeat units. They need not be equal. Breaks after units 100 and 600 would produce lengths 100, 500 and 300. The average fixes the total per chain on average, leaving the distribution undetermined."
+    ],
+    [
+      "How can a molecule with only one reactive end limit the length of a growing step-growth chain?",
+      "Picture an open chain with a reactive group at its right end. A matching molecule with two suitable groups could attach through one and leave another available. A molecule with only one reactive group uses it up on attachment. That end can no longer extend by this reaction. The opposite end can still grow if it remains reactive."
+    ],
+    [
+      "Two ideal copolymers are drawn as ABABABAB and AAAABBBB. They have the same numbers of A and B. How many unlike neighbouring pairs occur in each?",
+      "Read only adjacent letters along the open chain. Eight units give seven links. In the alternating sequence every link joins unlike units, giving seven. In the block sequence only the boundary between the fourth and fifth units changes type, giving one. Composition alone does not specify the chemical neighbourhood of a repeat unit."
+    ]
+  ],
+  [
+    [
+      "A composite contains 30 g of fibre of density 2.5 g/cm³ and 30 g of resin of density 1.2 g/cm³. Is half its volume fibre?",
+      "Use volume = mass/density. The fibre occupies 30/2.5 = 12 cm³ and the resin occupies 30/1.2 = 25 cm³. Assume additive volumes and no voids. Fibre volume fraction is 12/(12 + 25) ≈ 0.324, or 32.4%. The denser component occupies less space at equal mass."
+    ],
+    [
+      "A composite panel has an external volume of 120 cm³. Independent analysis assigns 42 cm³ to fibres and 72 cm³ to cured resin. What does the unaccounted volume suggest?",
+      "The solid constituents occupy 42 + 72 = 114 cm³. If those measurements are accurate and no other phase contributes appreciably, 120 − 114 = 6 cm³ is empty space or gas-filled pores. The void fraction is 6/120 = 5%. A calculation using only the solid volume as the denominator would overstate the fraction of the whole panel occupied by fibres."
+    ],
+    [
+      "In an idealised doped polymer, a chain of 200 repeat units loses one electron per 20 units on average. How can the whole material remain electrically neutral?",
+      "The chain loses 200/20 = 10 electrons on average, leaving ten positive elementary charges on the backbone. Ten singly negative counterions would balance them. The solid as a whole can remain neutral while its chains carry charge. Charge balance alone does not tell us how freely the carriers move or what conductivity will be measured."
+    ],
+    [
+      "Two samples contain the same mass of conducting filler in an insulating plastic. One has disconnected islands and the other has a continuous chain of touching particles across the sample. Why could their resistances differ sharply?",
+      "Trace a possible charge path between opposite faces. In the first sample every path crosses a gap of insulating matrix. In the second a connected route through particles may exist. This connectivity threshold is called percolation. Even connected particles can have contact resistance, so a drawing alone cannot give the exact conductivity."
+    ],
+    [
+      "A polymer strip breaks into ten visible fragments of the same combined dry mass. Does that observation measure the fraction biodegraded?",
+      "The observation describes fragmentation. The same material may simply have been divided into smaller pieces. Biodegradation involves chemical conversion through biological activity under defined conditions. Evidence would need to track conversion, for example the fraction of original polymer carbon accounted for in biodegradation products. A fragment count cannot supply that fraction."
+    ]
+  ],
+  [
+    [
+      "A water report states total hardness 210 mg/L as CaCO₃ and calcium hardness 150 mg/L as CaCO₃. Only calcium and magnesium contribute. How much Mg²⁺ is present in mg/L?",
+      "Both entries use the same reference, so magnesium contributes 210 − 150 = 60 mg/L as CaCO₃. With molar masses 100 g/mol for CaCO₃ and 24 g/mol for Mg, that is 60/100 = 0.60 mmol/L of Mg²⁺. Multiplying by 24 mg/mmol gives 14.4 mg/L of Mg²⁺. The reference mass and the actual ion mass differ."
+    ],
+    [
+      "A report lists calcium hardness 90 mg/L as CaCO₃ and magnesium hardness 1.2 milliequivalents per litre. Can these values be added directly?",
+      "A milliequivalent measures charge capacity. Calcium carbonate has a molar mass near 100 g/mol and provides two equivalents per mole, so 1 milliequivalent corresponds to 50 mg of CaCO₃. Convert magnesium first, obtaining 1.2 × 50 = 60 mg/L as CaCO₃. The combined reading is 90 + 60 = 150 mg/L on that same reference scale."
+    ],
+    [
+      "A water sample has hardness 120 mg/L as CaCO₃ and density 1.020 kg/L. What is the reading in parts per million by mass?",
+      "One litre represents 1.020 kg of water sample and contains 120 mg of hardness equivalent. Divide by the sample mass to get 120/1.020 ≈ 117.6 mg/kg as CaCO₃. One mg per kg is one part per million by mass. The familiar numerical equality of mg/L and ppm assumes a density close to 1 kg/L."
+    ],
+    [
+      "Two archived EDTA readings for the same water are 6.30 mL for 25 mL and 12.30 mL for 50 mL. Does a fixed blank explain why the second reading is below twice the first?",
+      "Write the first reading as x + b, where x belongs to the sample and b is a fixed blank. The second is 2x + b. Subtraction gives x = 12.30 − 6.30 = 6.00 mL. Thus b = 0.30 mL. Both corrected amounts scale with sample volume. The readings are consistent with that model, though they do not prove its cause."
+    ],
+    [
+      "A dissolved salt is labelled CaCl₂·2H₂O, but a calculation used the molar mass of dry CaCl₂. In which direction does this bias the inferred hardness?",
+      "Each formula unit contains one calcium ion. Water of crystallisation raises the formula mass from 111 to 147 g/mol using 18 g/mol per H₂O. Dividing the same salt mass by 111 instead of 147 overestimates the calcium count by a factor 147/111 ≈ 1.324. The reported hardness would be about 32.4% too high under these assumptions."
+    ]
+  ],
+  [
+    [
+      "A paper model starts with 80 L of boiler water containing 50 mg/L of a nonvolatile salt. Only 20 L of water remains. What does a reading of 160 mg/L suggest?",
+      "Initial dissolved mass is 80 × 50 = 4,000 mg. If only pure water escaped and all the salt remained dissolved, the concentration would be 4,000/20 = 200 mg/L. A reading of 160 mg/L accounts for 3,200 mg. The 800 mg difference could be in a deposit or a loss stream. One reading alone cannot identify its location."
+    ],
+    [
+      "A sample of condensed steam contains 2 mg/L of a nonvolatile tracer. Boiler water contains 400 mg/L. Estimate the fraction of the condensate that came from carried liquid droplets.",
+      "Assume pure vapour carries none of the tracer and the entrained droplets have the boiler concentration. If their volume fraction is f, the mixed concentration is 400f mg/L. Thus f = 2/400 = 0.005, or 0.5%. A small amount of priming could explain the reading. Other tracer sources would invalidate this estimate."
+    ],
+    [
+      "A softener has 0.80 mol of available singly charged exchange sites. The feed contains 1.0 mmol/L each of Ca²⁺ and Mg²⁺. What ideal water volume uses up the sites?",
+      "Each litre contains 2.0 mmol of divalent ions. Each ion requires two sites, so each litre uses 4.0 mmol of sites. The total is 0.80 mol = 800 mmol of sites. The ideal capacity is 800/4.0 = 200 L. This is a charge-balance ceiling, not an operating schedule for real equipment."
+    ],
+    [
+      "A municipal treatment diagram reports removal of 80% of incoming suspended particles in one stage and 90% of the remainder in another. Is the total removal 170%?",
+      "Start with a count of 1,000 comparable particles and assume none are added or split. The first stage leaves 200. The second removes 180 of these and leaves 20. The remaining fraction is 20/1,000 = 0.02, so the combined removal is 98%. This accounting applies to the measured particles only."
+    ],
+    [
+      "A separation report lists 100 L of feed containing 300 mg/L of a dissolved ion. It gives 75 L of product containing 20 mg/L. What ion concentration must the remaining liquid have?",
+      "Assume two liquid outlets, additive volumes and no deposit or reaction. Feed contains 30,000 mg. Product carries 75 × 20 = 1,500 mg. The remaining 25 L must carry 28,500 mg, or 1,140 mg/L. Better ion removal from one outlet concentrates material in the other. This balance alone does not establish water quality."
+    ]
+  ]
+]

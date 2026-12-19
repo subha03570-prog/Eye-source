@@ -1,0 +1,510 @@
+{
+  "original": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/",
+  "chapters": {
+    "M1": [
+      "v12_2",
+      "v12_4",
+      "v13_1",
+      "v13_6",
+      "v13_2",
+      "leib",
+      "v14_4",
+      "cauchy",
+      "v14_2",
+      "v26_3",
+      "v25_2",
+      "v25_6",
+      "v14_3",
+      "v14_5",
+      "v15_2",
+      "v15_3",
+      "v23_7",
+      "v23_1"
+    ]
+  },
+  "topics": [
+    {
+      "title": "A missing point and a moving point",
+      "sections": [
+        "v12_2",
+        "v12_4",
+        "v13_1",
+        "v13_6"
+      ]
+    },
+    {
+      "title": "Repeating a derivative and sharing it between factors",
+      "sections": [
+        "v13_2",
+        "leib"
+      ]
+    },
+    {
+      "title": "From an average to an instant",
+      "sections": [
+        "v14_4",
+        "cauchy"
+      ]
+    },
+    {
+      "title": "Approximating curves with polynomials",
+      "sections": [
+        "v14_2",
+        "v26_3",
+        "v25_2",
+        "v25_6"
+      ]
+    },
+    {
+      "title": "Finding a best value",
+      "sections": [
+        "v14_3",
+        "v14_5"
+      ]
+    },
+    {
+      "title": "Accumulation, infinite limits and reduction",
+      "sections": [
+        "v15_2",
+        "v15_3",
+        "v23_7",
+        "v23_1"
+      ]
+    }
+  ],
+  "language": {
+    "M1": "v13_4"
+  },
+  "items": {
+    "sci-M1-01": [
+      "v12_2"
+    ],
+    "sci-M1-02": [
+      "v12_4",
+      "v12_3"
+    ],
+    "sci-M1-03": [
+      "v12_3"
+    ],
+    "sci-M1-04": [
+      "v13_5",
+      "v12_3"
+    ],
+    "sci-M1-05": [
+      "v13_2",
+      "v13_4"
+    ],
+    "sci-M1-06": [
+      "v13_1"
+    ],
+    "sci-M1-07": [
+      "v13_9",
+      "v13_6"
+    ],
+    "sci-M1-08": [
+      "v13_1",
+      "v13_3"
+    ],
+    "sci-M1-09": [
+      "v13_8"
+    ],
+    "sci-M1-10": [
+      "v13_4"
+    ],
+    "sci-M1-11": [
+      "v13_2",
+      "v13_3"
+    ],
+    "sci-M1-12": [
+      "v13_5"
+    ],
+    "sci-M1-13": [
+      "leib",
+      "v13_9"
+    ],
+    "sci-M1-14": [
+      "leib",
+      "v13_5"
+    ],
+    "sci-M1-15": [
+      "v14_4",
+      "v12_4"
+    ],
+    "sci-M1-16": [
+      "v14_4"
+    ],
+    "sci-M1-17": [
+      "v14_4"
+    ],
+    "sci-M1-18": [
+      "v14_4",
+      "v13_5"
+    ],
+    "sci-M1-19": [
+      "cauchy"
+    ],
+    "sci-M1-20": [
+      "v14_4"
+    ],
+    "sci-M1-21": [
+      "v26_3"
+    ],
+    "sci-M1-22": [
+      "v26_3"
+    ],
+    "sci-M1-23": [
+      "v14_2"
+    ],
+    "sci-M1-24": [
+      "v25_2"
+    ],
+    "sci-M1-25": [
+      "v25_3"
+    ],
+    "sci-M1-26": [
+      "v26_1",
+      "v25_6",
+      "v25_5",
+      "v25_3"
+    ],
+    "sci-M1-27": [
+      "v14_5"
+    ],
+    "sci-M1-28": [
+      "v14_3"
+    ],
+    "sci-M1-29": [
+      "v14_7",
+      "v14_3"
+    ],
+    "sci-M1-30": [
+      "v14_5",
+      "v14_3"
+    ],
+    "sci-M1-31": [
+      "v15_3"
+    ],
+    "sci-M1-32": [
+      "v15_5"
+    ],
+    "sci-M1-33": [
+      "v23_1"
+    ],
+    "sci-M1-34": [
+      "v15_2"
+    ],
+    "sci-M1-35": [
+      "v15_3",
+      "v13_6"
+    ],
+    "sci-M1-36": [
+      "v15_4"
+    ],
+    "sci-M1-37": [
+      "v23_7"
+    ],
+    "sci-M1-38": [
+      "v23_7"
+    ],
+    "sci-M1-39": [
+      "v23_7"
+    ],
+    "sci-M1-40": [
+      "v23_1"
+    ],
+    "sci-M-paper-01-01": [
+      "v13_5"
+    ],
+    "sci-M-paper-01-03": [
+      "v25_2"
+    ],
+    "sci-M-paper-01-14": [
+      "v14_3",
+      "v14_5"
+    ],
+    "sci-M-paper-02-01": [
+      "v13_9"
+    ],
+    "sci-M-paper-02-03": [
+      "v14_5"
+    ],
+    "sci-M-paper-03-01": [
+      "v15_2"
+    ],
+    "sci-M-paper-03-02": [
+      "v13_5"
+    ],
+    "sci-M-paper-03-11": [
+      "v23_1",
+      "v23_7"
+    ],
+    "sci-M-paper-03-14": [
+      "v23_1",
+      "v23_2",
+      "v15_2"
+    ],
+    "sci-M-paper-04-02": [
+      "v13_2"
+    ],
+    "sci-M-paper-04-03": [
+      "v14_10",
+      "v13_5"
+    ],
+    "sci-M-paper-05-01": [
+      "v13_3"
+    ],
+    "sci-M-paper-05-02": [
+      "v13_9",
+      "v14_3"
+    ],
+    "sci-M-paper-05-03": [
+      "v14_6"
+    ],
+    "sci-M-paper-05-11": [
+      "v25_6",
+      "v25_3"
+    ],
+    "sci-M-paper-06-02": [
+      "v15_3"
+    ],
+    "sci-M-paper-06-03": [
+      "leib",
+      "v13_3"
+    ],
+    "sci-M-paper-06-14": [
+      "v23_1",
+      "v23_7",
+      "v14_5"
+    ],
+    "sci-M-paper-07-01": [
+      "v12_2"
+    ],
+    "sci-M-paper-07-02": [
+      "v13_3"
+    ],
+    "sci-M-paper-07-03": [
+      "v13_4"
+    ],
+    "sci-M-paper-07-14": [
+      "v13_3",
+      "v14_5",
+      "v14_6",
+      "v15_5"
+    ],
+    "sci-M-paper-08-02": [
+      "v25_6"
+    ],
+    "sci-M-paper-08-03": [
+      "v14_3"
+    ],
+    "sci-M-paper-08-11": [
+      "v15_5",
+      "v23_7"
+    ],
+    "sci-M-paper-09-01": [
+      "v26_1",
+      "v25_2"
+    ],
+    "sci-M-paper-09-03": [
+      "v13_1"
+    ],
+    "sci-M-paper-09-14": [
+      "v25_1",
+      "v25_3",
+      "v25_2"
+    ],
+    "sci-M-paper-10-01": [
+      "v15_5"
+    ],
+    "sci-M-paper-10-02": [
+      "v13_9",
+      "v13_6"
+    ],
+    "sci-M-paper-10-03": [
+      "v25_2"
+    ],
+    "sci-M-paper-10-11": [
+      "v14_5"
+    ],
+    "sci-M-paper-10-14": [
+      "v15_2",
+      "v15_3",
+      "v25_1"
+    ],
+    "sci-M-paper-11-01": [
+      "v13_7",
+      "v14_10"
+    ],
+    "sci-M-paper-11-02": [
+      "v12_2"
+    ],
+    "sci-M-paper-11-03": [
+      "v23_1"
+    ],
+    "sci-M-paper-11-11": [
+      "v25_5",
+      "v25_3",
+      "v25_4"
+    ],
+    "sci-M-paper-11-14": [
+      "v14_7",
+      "v14_3"
+    ],
+    "sci-M-paper-12-02": [
+      "v25_1"
+    ],
+    "sci-M-paper-12-11": [
+      "v13_1",
+      "v13_9"
+    ],
+    "sci-M-paper-12-14": [
+      "v23_7"
+    ]
+  },
+  "refs": {
+    "v12_2": {
+      "url": "https://openstax.org/books/calculus-volume-1/pages/2-2-the-limit-of-a-function",
+      "title": "OpenStax 1 · 2.2 The Limit of a Function"
+    },
+    "v12_3": {
+      "url": "https://openstax.org/books/calculus-volume-1/pages/2-3-the-limit-laws",
+      "title": "OpenStax 1 · 2.3 The Limit Laws"
+    },
+    "v12_4": {
+      "url": "https://openstax.org/books/calculus-volume-1/pages/2-4-continuity",
+      "title": "OpenStax 1 · 2.4 Continuity"
+    },
+    "v13_1": {
+      "url": "https://openstax.org/books/calculus-volume-1/pages/3-1-defining-the-derivative",
+      "title": "OpenStax 1 · 3.1 Defining the Derivative"
+    },
+    "v13_2": {
+      "url": "https://openstax.org/books/calculus-volume-1/pages/3-2-the-derivative-as-a-function",
+      "title": "OpenStax 1 · 3.2 The Derivative as a Function"
+    },
+    "v13_3": {
+      "url": "https://openstax.org/books/calculus-volume-1/pages/3-3-differentiation-rules",
+      "title": "OpenStax 1 · 3.3 Differentiation Rules"
+    },
+    "v13_4": {
+      "url": "https://openstax.org/books/calculus-volume-1/pages/3-4-derivatives-as-rates-of-change",
+      "title": "OpenStax 1 · 3.4 Derivatives as Rates of Change"
+    },
+    "v13_5": {
+      "url": "https://openstax.org/books/calculus-volume-1/pages/3-5-derivatives-of-trigonometric-functions",
+      "title": "OpenStax 1 · 3.5 Derivatives of Trigonometric Functions"
+    },
+    "v13_6": {
+      "url": "https://openstax.org/books/calculus-volume-1/pages/3-6-the-chain-rule",
+      "title": "OpenStax 1 · 3.6 The Chain Rule"
+    },
+    "v13_7": {
+      "url": "https://openstax.org/books/calculus-volume-1/pages/3-7-derivatives-of-inverse-functions",
+      "title": "OpenStax 1 · 3.7 Derivatives of Inverse Functions"
+    },
+    "v13_8": {
+      "url": "https://openstax.org/books/calculus-volume-1/pages/3-8-implicit-differentiation",
+      "title": "OpenStax 1 · 3.8 Implicit Differentiation"
+    },
+    "v13_9": {
+      "url": "https://openstax.org/books/calculus-volume-1/pages/3-9-derivatives-of-exponential-and-logarithmic-functions",
+      "title": "OpenStax 1 · 3.9 Derivatives of Exponential and Logarithmic Functions"
+    },
+    "v14_10": {
+      "url": "https://openstax.org/books/calculus-volume-1/pages/4-10-antiderivatives",
+      "title": "OpenStax 1 · 4.10 Antiderivatives"
+    },
+    "v14_2": {
+      "url": "https://openstax.org/books/calculus-volume-1/pages/4-2-linear-approximations-and-differentials",
+      "title": "OpenStax 1 · 4.2 Linear Approximations and Differentials"
+    },
+    "v14_3": {
+      "url": "https://openstax.org/books/calculus-volume-1/pages/4-3-maxima-and-minima",
+      "title": "OpenStax 1 · 4.3 Maxima and Minima"
+    },
+    "v14_4": {
+      "url": "https://openstax.org/books/calculus-volume-1/pages/4-4-the-mean-value-theorem",
+      "title": "OpenStax 1 · 4.4 The Mean Value Theorem"
+    },
+    "v14_5": {
+      "url": "https://openstax.org/books/calculus-volume-1/pages/4-5-derivatives-and-the-shape-of-a-graph",
+      "title": "OpenStax 1 · 4.5 Derivatives and the Shape of a Graph"
+    },
+    "v14_6": {
+      "url": "https://openstax.org/books/calculus-volume-1/pages/4-6-limits-at-infinity-and-asymptotes",
+      "title": "OpenStax 1 · 4.6 Limits at Infinity and Asymptotes"
+    },
+    "v14_7": {
+      "url": "https://openstax.org/books/calculus-volume-1/pages/4-7-applied-optimization-problems",
+      "title": "OpenStax 1 · 4.7 Applied Optimization Problems"
+    },
+    "v15_2": {
+      "url": "https://openstax.org/books/calculus-volume-1/pages/5-2-the-definite-integral",
+      "title": "OpenStax 1 · 5.2 The Definite Integral"
+    },
+    "v15_3": {
+      "url": "https://openstax.org/books/calculus-volume-1/pages/5-3-the-fundamental-theorem-of-calculus",
+      "title": "OpenStax 1 · 5.3 The Fundamental Theorem of Calculus"
+    },
+    "v15_4": {
+      "url": "https://openstax.org/books/calculus-volume-1/pages/5-4-integration-formulas-and-the-net-change-theorem",
+      "title": "OpenStax 1 · 5.4 Integration Formulas and the Net Change Theorem"
+    },
+    "v15_5": {
+      "url": "https://openstax.org/books/calculus-volume-1/pages/5-5-substitution",
+      "title": "OpenStax 1 · 5.5 Substitution"
+    },
+    "v23_1": {
+      "url": "https://openstax.org/books/calculus-volume-2/pages/3-1-integration-by-parts",
+      "title": "OpenStax 2 · 3.1 Integration by Parts"
+    },
+    "v23_2": {
+      "url": "https://openstax.org/books/calculus-volume-2/pages/3-2-trigonometric-integrals",
+      "title": "OpenStax 2 · 3.2 Trigonometric Integrals"
+    },
+    "v23_7": {
+      "url": "https://openstax.org/books/calculus-volume-2/pages/3-7-improper-integrals",
+      "title": "OpenStax 2 · 3.7 Improper Integrals"
+    },
+    "v25_1": {
+      "url": "https://openstax.org/books/calculus-volume-2/pages/5-1-sequences",
+      "title": "OpenStax 2 · 5.1 Sequences"
+    },
+    "v25_2": {
+      "url": "https://openstax.org/books/calculus-volume-2/pages/5-2-infinite-series",
+      "title": "OpenStax 2 · 5.2 Infinite Series"
+    },
+    "v25_3": {
+      "url": "https://openstax.org/books/calculus-volume-2/pages/5-3-the-divergence-and-integral-tests",
+      "title": "OpenStax 2 · 5.3 The Divergence and Integral Tests"
+    },
+    "v25_4": {
+      "url": "https://openstax.org/books/calculus-volume-2/pages/5-4-comparison-tests",
+      "title": "OpenStax 2 · 5.4 Comparison Tests"
+    },
+    "v25_5": {
+      "url": "https://openstax.org/books/calculus-volume-2/pages/5-5-alternating-series",
+      "title": "OpenStax 2 · 5.5 Alternating Series"
+    },
+    "v25_6": {
+      "url": "https://openstax.org/books/calculus-volume-2/pages/5-6-ratio-and-root-tests",
+      "title": "OpenStax 2 · 5.6 Ratio and Root Tests"
+    },
+    "v26_1": {
+      "url": "https://openstax.org/books/calculus-volume-2/pages/6-1-power-series-and-functions",
+      "title": "OpenStax 2 · 6.1 Power Series and Functions"
+    },
+    "v26_3": {
+      "url": "https://openstax.org/books/calculus-volume-2/pages/6-3-taylor-and-maclaurin-series",
+      "title": "OpenStax 2 · 6.3 Taylor and Maclaurin Series"
+    },
+    "leib": {
+      "url": "https://www.math.ucdavis.edu/~hunter/m201b_old/solb3.pdf#page=5",
+      "title": "UC Davis · Repeated product rule"
+    },
+    "cauchy": {
+      "url": "https://people.clas.ufl.edu/kees/files/CauchyMeanValue.pdf#page=1",
+      "title": "University of Florida · Cauchy mean value theorem"
+    }
+  }
+}

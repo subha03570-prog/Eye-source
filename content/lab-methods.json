@@ -1,0 +1,150 @@
+{
+  "lessons": {
+    "PL5": [
+      "prism",
+      "dispersion",
+      "refraction"
+    ],
+    "EL1": [
+      "scope",
+      "load",
+      "safety"
+    ],
+    "CL1": [
+      "molar"
+    ],
+    "CL6": [
+      "titrate",
+      "titrate2"
+    ],
+    "CL10": [
+      "equivalent"
+    ],
+    "PL1": [
+      "PL1"
+    ],
+    "PL2": [
+      "PL2"
+    ],
+    "PL3": [
+      "rings"
+    ],
+    "PL4": [
+      "PL4",
+      "grating"
+    ],
+    "PL6": [
+      "PL6"
+    ],
+    "PL7": [
+      "diode",
+      "PL7"
+    ],
+    "PL8": [
+      "PL8"
+    ],
+    "PL9": [
+      "fiber",
+      "PL4"
+    ],
+    "PL10": [
+      "PL10"
+    ],
+    "CL2": [
+      "hardness"
+    ],
+    "CL3": [
+      "carbonate"
+    ],
+    "CL4": [
+      "CL4",
+      "iron"
+    ],
+    "CL5": [
+      "ester"
+    ],
+    "CL7": [
+      "weak"
+    ],
+    "CL8": [
+      "absorbance"
+    ],
+    "CL9": [
+      "flow"
+    ],
+    "CL11": [
+      "CL11"
+    ],
+    "EL2": [
+      "kcl"
+    ],
+    "EL3": [
+      "addition"
+    ],
+    "EL4": [
+      "thevenin",
+      "matching"
+    ],
+    "EL5": [
+      "resonance"
+    ],
+    "EL6": [
+      "power"
+    ],
+    "EL7": [
+      "copper"
+    ],
+    "EL8": [
+      "diode"
+    ],
+    "EL9": [
+      "ripple"
+    ],
+    "EL10": [
+      "bjt"
+    ],
+    "EL11": [
+      "jfet"
+    ],
+    "EL12": [
+      "opamp"
+    ]
+  },
+  "answers": {
+    "eng-PL5-lab-1": "prism",
+    "eng-PL5-lab-2": "prism",
+    "eng-PL5-lab-3": "refraction",
+    "eng-PL5-lab-4": "prism",
+    "eng-PL5-viva-1": "dispersion",
+    "eng-PL5-viva-2": "prism",
+    "eng-PL5-viva-3": "refraction",
+    "eng-EL1-lab-1": "scope",
+    "eng-EL1-lab-3": "load",
+    "eng-CL1-lab-2": "molar",
+    "eng-CL10-lab-1": "equivalent",
+    "eng-CL10-lab-2": "equivalent",
+    "eng-CL6-lab-2": "titrate",
+    "eng-CL6-viva-1": "titrate2",
+    "eng-PL3-lab-1": "rings",
+    "eng-PL3-lab-2": "rings",
+    "eng-PL3-lab-3": "rings",
+    "eng-PL3-lab-4": "rings",
+    "eng-PL3-viva-1": "rings",
+    "eng-PL3-viva-2": "rings",
+    "eng-PL3-viva-3": "rings",
+    "eng-PL9-lab-1": "fiber",
+    "eng-PL9-lab-2": "fiber",
+    "eng-PL9-lab-3": "PL4",
+    "eng-PL9-lab-4": "fiber",
+    "eng-PL9-viva-1": "fiber",
+    "eng-PL9-viva-2": "PL4",
+    "eng-EL3-lab-1": "addition",
+    "eng-EL3-lab-2": "addition",
+    "eng-EL3-lab-3": "addition",
+    "eng-EL3-lab-4": "addition",
+    "eng-EL3-viva-1": "addition",
+    "eng-EL3-viva-2": "addition",
+    "eng-EL3-viva-3": "addition",
+    "eng-EL3-viva-4": "addition"
+  }
+}

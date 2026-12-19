@@ -1,0 +1,132 @@
+[
+  [
+    [
+      "A transformer has two independent secondary windings on one ideal core. One has 100 turns and delivers 20 V. What can a 45-turn winding supply in the same flux?",
+      "The shared changing flux gives 20/100 = 0.20 V RMS per turn. The other winding therefore has 45 × 0.20 = 9 V RMS. These are individual voltage predictions. They do not tell us the allowable current because that also depends on winding and thermal design."
+    ],
+    [
+      "A drawing has a 120 V primary and two ideal secondaries supplying resistive loads of 12 V at 3 A and 6 V at 2 A. What does the primary receive?",
+      "The first load uses 36 W and the second uses 12 W. With no losses, the primary supplies both, so input power is 48 W. Because both loads are resistive and the magnetising current is neglected, input current is 48/120 = 0.40 A. Adding the two output currents would incorrectly combine different voltage levels."
+    ],
+    [
+      "A nominal 2:1 ideal transformer feeds a load 3 + j4 Ω, where the ratio is primary turns divided by secondary turns. Is the load angle changed at the input?",
+      "Multiply both components by the square of the turns ratio. The referred impedance is 4(3 + j4) = 12 + j16 Ω. Its magnitude becomes 20 Ω in place of 5 Ω, yet the tangent of the angle is still 16/12 = 4/3. Thus the input and output power factors both equal 3/5 lagging under ideal assumptions."
+    ],
+    [
+      "Can the familiar factor 4.44 be used if core flux varies in a triangular wave between ±Φm?",
+      "The flux rises by 2Φm during half a period. Its slope magnitude is therefore 4fΦm, where f is frequency. Except at the corners the induced voltage has constant magnitude 4fNΦm and reverses sign. Its RMS equals that magnitude. For f = 50 Hz, N = 100 and Φm = 0.001 Wb, the answer is 20 V. The sinusoidal formula would give 22.2 V for a different waveform."
+    ],
+    [
+      "In an ideal 100 V to 80 V step-down autotransformer diagram, a resistive load takes 5 A. What current magnitude does the common winding carry?",
+      "The output power is 80 × 5 = 400 W. Ideal input current is 400/100 = 4 A. At the tap, 5 A goes to the load and 4 A comes through the series section. KCL requires the remaining 1 A from the common section. Its current magnitude is the difference of those terminal currents. This is an ideal diagram calculation and offers no electrical isolation."
+    ],
+    [
+      "Why can primary current increase with load even though the core flux is almost unchanged?",
+      "At fixed sinusoidal supply voltage and frequency the approximate flux follows V/(4.44fN). Added secondary current opposes the flux change through its ampere-turns. For a 200-turn secondary taking 3 A the load contribution is 600 ampere-turns. A 600-turn primary supplies about 1 A of additional current to balance that effect. Magnetising current and winding drops complicate a real measurement."
+    ]
+  ],
+  [
+    [
+      "An open-secondary record lists 100 V, 0.50 A and 30 W at the input. What are the two components of the excitation current?",
+      "Neglect the small series losses. The in-phase component is P/V = 30/100 = 0.30 A. The magnetising component is perpendicular, so its magnitude is √(0.50² − 0.30²) = 0.40 A. The shunt model has core-loss resistance 100/0.30 ≈ 333 Ω and magnetising reactance 100/0.40 = 250 Ω. The two currents add as phasors."
+    ],
+    [
+      "A supplied reduced-voltage transformer test record gives 12 V, 4 A and 32 W with shunt current negligible. Can voltage divided by current be called the series resistance?",
+      "The ratio 12/4 = 3 Ω is the magnitude of the series impedance. The real loss gives resistance 32/4² = 2 Ω. With inductive leakage the remaining reactance is √(3² − 2²) = √5 Ω. The check is that 4² × 2 = 32 W. All parameters are referred to the recorded side."
+    ],
+    [
+      "Two runs at the same voltage and frequency show total losses of 70 W at half current and 160 W at full current. Recover the constant and current-dependent terms.",
+      "Write C for fixed loss and W for full-load winding loss. The model gives C + W/4 = 70 and C + W = 160. Subtract to obtain 3W/4 = 90, hence W = 120 W and C = 40 W. The half-current prediction is 40 + 30 = 70 W. This separation assumes constant winding resistance."
+    ],
+    [
+      "A transformer supplies 1 kW for six hours and stays energised without load for the other eighteen hours. With 20 W core loss all day and 40 W winding loss while loaded, find daily energy efficiency.",
+      "Delivered energy is 1 × 6 = 6 kWh. Core loss contributes 0.020 × 24 = 0.48 kWh and winding loss 0.040 × 6 = 0.24 kWh. Divide useful energy by total input energy, giving 6/(6 + 0.48 + 0.24) ≈ 89.3%. A snapshot during the six loaded hours misses the continuing core loss."
+    ],
+    [
+      "For which leading power factor does the approximate first-order series voltage drop cancel if R = 0.3 Ω and X = 0.4 Ω?",
+      "Use φ as the positive magnitude of the current lead. The in-phase projection of the series drop is I(R cos φ − X sin φ). Set it to zero and divide by I cos φ for nonzero current. Then tan φ = R/X = 0.75, giving cos φ = 0.80 leading. A perpendicular drop remains, so this is a first-order estimate and does not guarantee exact zero regulation."
+    ],
+    [
+      "A model gives 50 W core loss and 10 W copper loss at rated current. Is the best allowed operating point inside the interval from zero to rated load?",
+      "For fixed positive power factor the unconstrained efficiency maximum occurs when the two losses balance. The required load fraction is √(50/10) = √5 ≈ 2.24. That lies outside the allowed interval. Throughout 0 to 1 the copper loss is smaller than the core loss and efficiency is rising in this model. Among allowed points the largest efficiency occurs at rated load."
+    ]
+  ],
+  [
+    [
+      "A shunt motor model draws 12 A from 100 V. Its field has 50 Ω and armature 1 Ω. Why is multiplying 12² by armature resistance incorrect?",
+      "The field branch takes 100/50 = 2 A. The armature carries only the remaining 10 A, so its winding loss is 10² × 1 = 100 W. The separate field loss is 100 × 2 = 200 W. The 1,200 W input therefore leaves 900 W converted before rotational losses. Using supply current for the armature would misallocate power."
+    ],
+    [
+      "A constant-field motor with 1 Ω armature resistance runs at 1,200 rpm on 110 V while taking 10 A. How fast would the ideal model run if the armature current became 20 A at the same supply?",
+      "Back emf at the first point is 110 − 10 = 100 V. At the second point it is 110 − 20 = 90 V. With fixed flux, speed follows back emf, so the new speed is 1,200 × 90/100 = 1,080 rpm. The larger resistive drop explains the decrease even though the supply stayed constant."
+    ],
+    [
+      "A DC machine model uses a motor reference current. What does a negative current mean when the internal emf exceeds the terminal voltage?",
+      "In the chosen direction Ia = (V − E)/Ra. With V = 50 V, E = 54 V and Ra = 2 Ω, Ia = −2 A. Current actually leaves the positive terminal, so the external circuit receives 50 × 2 = 100 W. Winding heat is 2² × 2 = 8 W. The converted mechanical input is 54 × 2 = 108 W before other losses."
+    ],
+    [
+      "Why does reducing the flux by 20% require more current to maintain a given electromagnetic torque?",
+      "At fixed machine geometry torque is proportional to ΦIa. If the new flux is 0.80 times its original value, current must be multiplied by 1/0.80 = 1.25 to preserve the product. A 4 A model point becomes 5 A. At fixed armature resistance the loss ratio becomes (5/4)² = 1.5625. The torque is unchanged, but winding heating rises by 56.25%."
+    ],
+    [
+      "How can a compound machine show different torque trends for the same armature current?",
+      "Suppose the shunt field contributes 0.020 Wb per pole and the series field contributes 0.004 Wb at the specified current. In a linear magnetic model, cumulative excitation gives 0.024 Wb and differential excitation gives 0.016 Wb. At the same armature current the torque ratio is 0.024/0.016 = 1.5. Saturation would limit this simple addition."
+    ],
+    [
+      "Can a DC machine develop torque when its converted mechanical power is zero?",
+      "Use a fixed-field torque constant of 0.6 N m/A and a controlled 3 A armature current. The torque is 1.8 N m. At standstill angular speed is zero, so Tω = 0 W despite the torque. If armature resistance is 0.5 Ω, the winding still dissipates 3² × 0.5 = 4.5 W. This explains why a stationary motor can heat."
+    ]
+  ],
+  [
+    [
+      "A 50 Hz induction motor runs at 970 rpm in steady motoring service. If slip is below 5%, which even pole count is consistent?",
+      "Rotor speed equals (1 − s)Ns. With 0 < s < 0.05 the synchronous speed must be above 970 rpm and below 970/0.95 ≈ 1,021 rpm. Since Ns = 6,000/p, only p = 6 gives a speed in that interval, namely 1,000 rpm. Its slip is (1,000 − 970)/1,000 = 3%."
+    ],
+    [
+      "A rotor travels faster than its rotating stator field. How should the sign of slip and the rotor frequency be reported?",
+      "In the same direction of rotation, suppose the field speed is 1,500 rpm and the rotor speed is 1,530 rpm. Slip = (1,500 − 1,530)/1,500 = −0.02. Negative slip indicates generating operation in the usual induction-machine model. For a 50 Hz supply the magnitude of the rotor electrical frequency is |−0.02| × 50 = 1 Hz. The sign describes relative motion."
+    ],
+    [
+      "Two induction rotors each trail their synchronous field by 60 rpm. Must their induced-current frequencies be equal?",
+      "Electrical cycles per mechanical turn equal the pole-pair count. A 60 rpm difference is one relative revolution per second. With four poles that gives two electrical cycles per second. With eight poles it gives four. The rotor frequencies are 2 and 4 Hz despite equal speed differences in rpm. This follows directly from sf = p(Ns − N)/120 for motoring."
+    ],
+    [
+      "A motor model transfers 2 kW across the air gap at 4% slip. How much becomes rotor heating and how much becomes converted mechanical power?",
+      "Air-gap power is torque times field angular speed. Converted power is the same electromagnetic torque times rotor angular speed. Their ratio is N/Ns = 1 − s = 0.96. Thus 0.96 × 2,000 = 1,920 W is converted. The difference of 80 W is rotor winding loss in the simplified model, which neglects rotor core loss. Shaft friction is accounted for separately."
+    ],
+    [
+      "Why do the forward and backward components of a single-phase motor field cease to be equivalent once the rotor is moving?",
+      "Take field speeds of +1,000 and −1,000 rpm and a rotor moving at +600 rpm. Relative speed magnitudes are 400 and 1,600 rpm. Dividing by the 1,000 rpm field magnitude gives forward slip 0.4 and backward slip 1.6. At standstill each would equal 1. Motion breaks the symmetry. The actual torque difference still requires a machine model."
+    ],
+    [
+      "From a 50 Hz, four-pole induction motor drawing 1,000 W, a report deducts 100 W of stator losses and 45 W of rotor winding loss. Can the claimed speed of 1,350 rpm be consistent?",
+      "Air-gap power is 1,000 − 100 = 900 W. In the simple model with negligible rotor core loss, rotor winding loss divided by air-gap power gives slip, 45/900 = 0.05. The field turns at 120 × 50/4 = 1,500 rpm, predicting 1,425 rpm. The reported 1,350 rpm implies 10% slip. The readings do not describe one consistent model point."
+    ]
+  ],
+  [
+    [
+      "A simulated slide advances 8 mm per screw revolution. With 200 full steps per motor turn and direct coupling, can a 1.03 mm request be represented exactly?",
+      "One command corresponds to 8/200 = 0.040 mm. The request needs 1.03/0.040 = 25.75 full steps. Full steps come in whole counts. The nearest command is 26 steps, or 1.04 mm. The commanded excess is 0.01 mm. Backlash and missed steps are separate mechanical effects."
+    ],
+    [
+      "A positioning log records 120 forward commands, 45 reverse commands and 25 forward commands. How do net rotation and total travel differ?",
+      "Net signed count is 120 − 45 + 25 = 100. Total travel counts every movement, giving 120 + 45 + 25 = 190. With a full-step angle of 0.9°, the commanded final offset is 90°, while the rotor would cover 171° along the path if it followed every command. Direction matters for the final position."
+    ],
+    [
+      "How many electronic commutation sectors occur per mechanical turn in a six-step brushless motor with eight magnetic poles?",
+      "Eight poles make four pole pairs. Each mechanical turn therefore completes four electrical cycles. Six sectors per electrical cycle give 4 × 6 = 24 sectors per mechanical turn. A controller counting 240 sector transitions per second would infer 240/24 = 10 turns per second, or 600 rpm, assuming consistent counting."
+    ],
+    [
+      "An encoder reports angles between 0° and 360°. A reading advances from 358° to 4° over 0.020 s. Is the speed necessarily negative?",
+      "For a known short forward movement the angle crosses zero. Use 4° + 360° − 358° = 6°. The average speed is 6/0.020 = 300 degrees per second. Divide by 360 and multiply by 60 for 50 rpm. If the direction or maximum travel between samples is unknown, two wrapped readings alone cannot rule out other turns."
+    ],
+    [
+      "A model stepper command ramps uniformly from 100 to 500 steps/s over 2 s. What error results from multiplying the final rate by the whole time?",
+      "A straight ramp has mean rate (100 + 500)/2 = 300 steps/s. The area under the rate graph gives 300 × 2 = 600 commanded steps, or three turns at 200 steps per turn. Using the final rate throughout gives 1,000 steps, an overcount of 400. Neither count measures the actual rotor response."
+    ],
+    [
+      "A brushless motor’s position estimator relies entirely on rotational back emf. Why is low-speed estimation more difficult than a speed display might suggest?",
+      "With fixed rotor flux, induced voltage scales with speed. A model giving 6 V at 1,200 rpm gives only 0.10 V at 20 rpm. Against a 0.05 V uncertainty the relative error grows from about 0.83% to 50%. At standstill this rotational signal vanishes. Other sensing or estimation principles may be needed to establish position there."
+    ]
+  ]
+]

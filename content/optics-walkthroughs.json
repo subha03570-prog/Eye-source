@@ -1,0 +1,90 @@
+[
+  [
+    [
+      "Why can the central spot turn dark without moving the screen?",
+      "Cover one slit with a transparent sheet of index 1.50 and thickness 600 nm in air. The sheet replaces the same thickness of air, so the extra optical path is (1.50 − 1) × 600 = 300 nm. For 600 nm light this is half a cycle. At the old centre two equally strong, coherent, equally polarised waves now cancel. Neglect reflection and absorption."
+    ],
+    [
+      "Can the intensity at one point tell us which wave arrived first?",
+      "At one point two coherent beams with parallel polarisation each give 3 W/m² alone and 9 W/m² together. Write 9 = 3 + 3 + 2√(3 × 3) cos φ. This gives cos φ = 1/2. Both +60° and −60° fit, as do angles differing by whole cycles. The reading cannot tell which field leads."
+    ],
+    [
+      "How can a moving pattern disappear from a photograph?",
+      "Consider two equal-intensity slits with controllable phase. During half an exposure hold the optical settings fixed, then shift the pattern by exactly half a fringe and hold it for the other half. Ignore the brief transition and any envelope changes. At any pixel the readings are A + B cos φ and A − B cos φ. The average is A. Each short exposure can show sharp stripes even when the combined exposure shows none."
+    ],
+    [
+      "What can two dark lines tell us about the slope of an air wedge?",
+      "Near normal incidence with one phase reversal, consecutive dark reflections satisfy 2t = mλ and 2(t + Δt) = (m + 1)λ. Subtract to obtain Δt = λ/2. For λ = 500 nm and 2.5 mm between successive lines, the slope is 250 nm divided by 2,500,000 nm, or 0.0001. A uniform wedge 40 mm long gains 0.004 mm of thickness."
+    ],
+    [
+      "A speck raises a lens above its plate. Which feature of the ring graph changes?",
+      "Model a uniform initial air gap t₀ plus the curvature gap r²/(2R). At reflected darkness 2t₀ + r²/R = mλ. Therefore r² = Rλm − 2Rt₀. With known orders, the slope of r² against m stays Rλ but the intercept shifts down by 2Rt₀. A negative predicted r² means that order cannot occur. For t₀ = 0.75λ the first possible integer order is 2."
+    ]
+  ],
+  [
+    [
+      "When is the small-angle screen rule noticeably inaccurate?",
+      "Suppose a far-field slit gives its first minimum at sin θ = 0.60. A flat screen is 1 m from the slit. A right triangle gives cos θ = √(1 − 0.60²) = 0.80 and tan θ = 0.75. The distance from the centre to that minimum is 0.75 m. Using sin θ in place of tan θ gives 0.60 m, an underestimate of 0.15/0.75 = 20%."
+    ],
+    [
+      "Can a mathematically allowed grating maximum miss the detector?",
+      "For a normally illuminated grating with spacing 1.5 μm and light of wavelength 0.5 μm, the first order has sin θ = 1/3. At screen distance 0.80 m the spot lies 0.80 tan θ = 0.80/√8 ≈ 0.283 m from the centre. A centred detector 0.50 m wide only reaches 0.25 m on either side, so both first orders fall outside."
+    ],
+    [
+      "Why do three equal openings give a zero between two principal peaks?",
+      "For three narrow openings, suppose each adds the same field amplitude with a phase step of 120°. Draw arrows of unit length at 0°, 120° and 240°. Their horizontal parts sum to 1 − 1/2 − 1/2 = 0. The vertical parts are 0, √3/2 and −√3/2, also summing to zero. This cancellation comes from the three openings together, even if each opening alone gives light."
+    ],
+    [
+      "Two gratings have equal resolving power. Will they spread two lines equally?",
+      "Each has 1,000 illuminated grooves in first order, so each ideal resolving power is 1,000. At 500 nm, spacings of 1,000 nm and 2,000 nm give sin θ of 1/2 and 1/4. For nearby lines the angular spread per nm is 1/(d cos θ). The ratio of first spread to second is 2√(15/16)/√(3/4) = √5. The first spreads the lines farther apart and also has wider angular peaks."
+    ],
+    [
+      "Can two colours share a single correction for a displaced spectrometer zero?",
+      "At normal incidence, matching orders on opposite sides should be symmetric about the same centre. One line reads +22° and −18°, giving a midpoint of +2°. Another reads +31° and −25°, giving +3°. With reading errors bounded by 0.1° each, each midpoint can be off by at most 0.1°. The two ranges do not meet. A single zero offset cannot explain the readings. Check the pairing and alignment."
+    ]
+  ],
+  [
+    [
+      "How much of a mixture is linearly polarised?",
+      "Assume mutually incoherent horizontal linear light H and unpolarised light U. An ideal horizontal analyser reports 9 W/m² and a vertical one reports 3 W/m². The vertical setting transmits U/2, so U = 6 W/m². The horizontal setting gives H + 3 = 9, hence H = 6 W/m². The linear share is 6/(6 + 6) = 1/2. This inference needs the stated mixture model."
+    ],
+    [
+      "How can a second analyser reading distinguish two possible directions?",
+      "A linear input gives half its intensity through a horizontal analyser. Malus’ law allows an axis at +45° or −45° relative to horizontal. Reset the same analyser to +45°. The first possibility transmits everything and the second transmits nothing because their axes differ by 90°. Use the original beam again for this reading."
+    ],
+    [
+      "Can a rotating analyser alone separate circular light from unpolarised light?",
+      "For circular light the field tip goes round at fixed length E. Along any fixed axis its projection has the form E cos(ωt + φ). The time average of the squared projection is E²/2. Ideal unpolarised light also gives half through any linear analyser. Place a quarter-wave plate before the analyser. It can convert circular light to linear light with an extinction direction, while unpolarised light still has no such direction."
+    ],
+    [
+      "What happens to a retarder when the wavelength changes?",
+      "An ideal zero-order half-wave plate gives a phase difference of π at 600 nm. Keeping thickness and the index difference fixed gives phase proportional to 1/λ. At 400 nm the phase is 3π/2, equivalent to −π/2 modulo 2π. Equal in-phase input components therefore become circular instead of linear. Real index differences can vary with wavelength, so the model needs checking for an actual plate."
+    ],
+    [
+      "How can two separated crystal images locate the incident polarisation?",
+      "Suppose a lossless double-refracting crystal separates orthogonal linear components. After correcting detector response, the powers are 9 mW along the first axis and 1 mW along the second. For linear input, the field amplitude ratio is √(1/9) = 1/3. The acute angle from the first axis is arctan(1/3) ≈ 18.4°. The powers alone cannot fix the sign of that angle."
+    ]
+  ],
+  [
+    [
+      "How many extra photons come from stimulated emission in a simple count?",
+      "Imagine 100 incident photons in one mode. During a short interval 14 stimulate one additional photon each and 9 other photons are absorbed. Ignore spontaneous emission and other losses. The original stimulating photons continue, giving 100 + 14 − 9 = 105 photons. The gain is 5%, and the material supplies the energy of five net photons."
+    ],
+    [
+      "How long is an empty cavity if four consecutive resonances span 1.2 GHz?",
+      "In a simple empty cavity of length L a standing wave fits an integer m of half wavelengths, so 2L = mλ. With f = c/λ this gives fₘ = mc/(2L). Adjacent resonances differ by c/(2L). Four resonances have three gaps. Each gap is 1.2/3 = 0.4 GHz, or 4.0 × 10⁸ Hz. With c ≈ 3.0 × 10⁸ m/s the length is 3.0 × 10⁸/(2 × 4.0 × 10⁸) = 0.375 m. Only resonances with sufficient amplification can lase."
+    ],
+    [
+      "Does a positive population difference last after a burst?",
+      "In a simple two-level count with equal statistical weights, start with 58 emitters in the upper level and 42 in the lower. Each net downward transition removes one from the upper and adds one to the lower. After k transitions the difference is 16 − 2k. At k = 8 the populations are equal. Sustained amplification requires a way to replenish the upper level."
+    ],
+    [
+      "Which of two internally travelling rays is guided?",
+      "A straight step-index fibre has n₂/n₁ = 0.96. A ray in a plane through the axis makes an internal angle r to that axis. Its incidence angle at the side is 90° − r, so total internal reflection needs cos r > 0.96. At 12° the cosine is about 0.978, so the ray qualifies. At 20° it is about 0.940, so the ray fails this test. No external entry angle is given or needed."
+    ],
+    [
+      "Why can a short pulse spread in a straight fibre?",
+      "Use a uniform 100 m core of index 1.50, ignore material dispersion and assume both rays are guided. An axial ray takes nL/c = 500 ns using c ≈ 3.0 × 10⁸ m/s. A zigzag ray whose internal angle to the axis has cosine 0.98 travels 100/0.98 m. Its time is 500/0.98 ≈ 510.2 ns. These two paths alone give an arrival difference near 10.2 ns."
+    ]
+  ]
+]

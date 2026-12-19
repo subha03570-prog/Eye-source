@@ -1,0 +1,90 @@
+[
+  [
+    [
+      "A spring scale reads 14 cm at rest. With a 0.20 kg mass at 11 cm and stiffness 40 N/m, which way does the acceleration point?",
+      "Use the rest mark as the origin. If readings increase to the right, x = 11 − 14 = −3 cm = −0.030 m. The net restoring force is −kx = +1.2 N, so a = 1.2/0.20 = +6 m/s². A positive acceleration points right, back towards 14 cm. Even if the mass is moving left at this instant, it is slowing down."
+    ],
+    [
+      "A recorder starts partway through a cycle. How do you recover the motion from x(0) = 3 cm, v(0) = −8 cm/s and ω = 2 rad/s?",
+      "Use x = C cos(2t) + D sin(2t), with t in seconds. At zero, the cosine is 1 and sine is 0, so C = 3 cm. Differentiate to get v = −2C sin(2t) + 2D cos(2t). Thus 2D = −8 and D = −4 cm. The amplitude is √(C² + D²) = 5 cm. The mass starts inside the extreme position and moves towards the centre."
+    ],
+    [
+      "An ideal vertical spring stretches by 4 cm when a mass is hung on it. Can you predict the period without knowing the mass?",
+      "Measure extension s downwards from the natural length. At rest, k s₀ = mg, so k/m = g/s₀. For a further displacement x, the net force is mg − k(s₀ + x) = −kx. With g = 9.8 m/s² and s₀ = 0.040 m, ω² = 245 s⁻². The period is 2π/√245 ≈ 0.401 s. Gravity moved the rest point."
+    ],
+    [
+      "How long does it take an oscillator released from x = A to reach x = A/2 for the first time? Is it half the time to reach the centre?",
+      "Release from rest at the positive extreme gives x = A cos(2πt/T). The first angle with cosine 1/2 is π/3, giving t = T/6. The first centre crossing takes T/4. Their ratio is (1/6)/(1/4) = 2/3. The first half of the distance takes longer because the oscillator starts at zero speed."
+    ],
+    [
+      "A pendulum calculation uses sin θ ≈ θ. How much does it overestimate the restoring force at 30°?",
+      "Only the tangential force matters for the swing. Its exact magnitude is mg sin θ. Convert the angle to radians before using the approximation. At 30°, sin θ = 0.5 and θ = π/6 ≈ 0.5236. The excess relative to the true force is (0.5236 − 0.5)/0.5 ≈ 4.72%. This is a local force error, so it cannot be quoted as the percentage error in the period."
+    ]
+  ],
+  [
+    [
+      "A free oscillator has x″ + 6x′ + 25x = 0 with time in seconds. How much slower is its oscillation than it would be without the resistance?",
+      "Try x = exp(rt). The equation becomes r² + 6r + 25 = 0, or (r + 3)² = −16. The roots −3 ± 4i give a decaying factor exp(−3t) and an angular frequency of 4 rad/s. Removing the resistance leaves x″ + 25x = 0, giving 5 rad/s. The observed angular frequency is 20% lower."
+    ],
+    [
+      "Successive positive displacement peaks measure 8, 6 and 4.5 mm. If this trend continues, what fraction of the initial mechanical energy is left at the next positive peak?",
+      "The two peak ratios are 6/8 = 4.5/6 = 3/4. Apply the ratio once more to obtain 3.375 mm. At each turning point speed is zero, so all mechanical energy is spring energy kx²/2. The remaining fraction is (3.375/8)² = (3/4)⁶ ≈ 0.178. Amplitude and energy fall at different rates."
+    ],
+    [
+      "Why can a large periodic force transfer no net energy over a cycle?",
+      "Power is force times velocity. Suppose F = 10 cos(Ωt) N and v = 0.4 sin(Ωt) m/s. Then power is 4 sin(Ωt) cos(Ωt) = 2 sin(2Ωt) W, averaging to zero. If velocity instead follows 0.4 cos(Ωt), power is 4 cos²(Ωt) W with mean 2 W. Timing determines whether the driver supplies energy overall."
+    ],
+    [
+      "Two identical masses with identical end springs and a coupling spring start 6 mm and 2 mm to the right of equilibrium, both at rest. How much of each normal mode is present?",
+      "Use a shared displacement u for motion together and an opposite displacement w for motion apart. Then x₁ = u + w and x₂ = u − w. Add the readings to obtain u = 4 mm and subtract to find w = 2 mm. The initial state is (4,4) + (2,−2) mm. Each part can evolve at its own frequency. Neither single mode alone matches both readings."
+    ],
+    [
+      "Can measured normal frequencies reveal the stiffness of the coupling spring?",
+      "For two identical masses with equal end springs, the difference of the squared angular frequencies is 2κ/m because the end-spring term cancels. If m = 0.50 kg and the two readings are 6 and 10 rad/s, then κ = 0.50(100 − 36)/2 = 16 N/m. Check the end spring separately. Its stiffness is 0.50 × 36 = 18 N/m, so (18 + 2 × 16)/0.50 = 100 s⁻²."
+    ]
+  ],
+  [
+    [
+      "Is a pulse that changes its width with time necessarily a travelling copy of its starting shape?",
+      "Compare y = exp[−(x − 3t)²] with y = exp[−(x − 3t)²/(1 + t)²] in scaled coordinates for t ≥ 0. Both peaks lie at x = 3t. At height 1/e the first pulse has edges 3t ± 1, always two units apart. The second has edges 3t ± (1 + t), four units apart at t = 1. Tracking only the peak misses the spreading."
+    ],
+    [
+      "How can the slope of a photograph of a string predict its local vertical velocity?",
+      "For a right-moving pulse y = F(x − vt), the spatial slope is F′ and the time derivative at fixed x is −vF′. At a spot with slope +0.15 and wave speed 4 m/s, the vertical velocity is −0.60 m/s. A moment later a point slightly to the left has supplied its smaller displacement to that spot. The material moves down while the pattern moves right."
+    ],
+    [
+      "At one instant the whole string looks straight. Does that rule out a standing wave?",
+      "Consider y = A sin(kx) cos(ωt). When ωt = π/2, all displacements are zero. The velocity is −Aω sin(kx) sin(ωt). At a point where sin(kx) = 1, A = 2 mm and ω = 30 rad/s, it is −60 mm/s. A permanent node stays still. A point passing through zero need not be a node."
+    ],
+    [
+      "A string fixed at both ends can be touched very lightly at x = L/3 to favour modes with a node there. Which of the first six modes fit?",
+      "The nth mode has shape sin(nπx/L). At the contact point this becomes sin(nπ/3), which vanishes when n is a multiple of 3. Modes 3 and 6 have nodes there. Mode 1 would have a nonzero displacement, so the extra condition rules it out in this ideal model."
+    ],
+    [
+      "How would you separate two equal-frequency waves travelling in opposite directions if their amplitudes differ?",
+      "Suppose the largest local oscillation amplitude is 9 mm and the smallest is 3 mm. For incident amplitude A at least as large as returning amplitude B, the extremes are A + B and A − B. Add the two readings to obtain 2A = 12 mm, hence A = 6 mm and B = 3 mm. The minimum is nonzero, so the pattern has no true node."
+    ]
+  ],
+  [
+    [
+      "A graph shows six consecutive loudness peaks from the first at 0.20 s to the last at 1.45 s. The reference is 512 Hz. With a 517 Hz reference, the same unknown tone gives one beat per second. Which tone fits both tests?",
+      "Six peaks enclose five gaps. The interval per beat is (1.45 − 0.20)/5 = 0.25 s, so the beat rate is 4 Hz. The first test allows 508 or 516 Hz. The second allows 516 or 518 Hz. Only 516 Hz is on both lists. Dividing by six would count a gap before the first peak that was never timed."
+    ],
+    [
+      "A steady 400 Hz tone sounds beside a second tone whose frequency rises uniformly from 401 to 405 Hz in 2 s. How many complete beat cycles pass if the tones start in step?",
+      "At the start the second tone gains one cycle per second on the first. At the end it gains five. On a graph of frequency difference against time, the area is the accumulated lead in cycles. The graph is a straight line, so the mean difference is (1 + 5)/2 = 3 Hz. In 2 s the lead grows by 6 cycles. Each whole cycle restores the relative phase, giving six beat intervals. Counting the starting maximum as well would give seven peaks."
+    ],
+    [
+      "A source and a listener travel in the same direction at 10 m/s through still air. The source is behind. Must the note shift?",
+      "In front of the source each crest is separated from the next by (v − 10)/f. The listener travels away from those crests at 10 m/s, meeting them at relative speed v − 10. Dividing the speed by the spacing gives f. The two changes cancel as long as their equal motion is steady and slower than sound."
+    ],
+    [
+      "Can a moving listener and a moving source produce exactly the same shift if each approaches at 34 m/s in separate trials? Take sound speed 340 m/s and a 900 Hz tone.",
+      "With the source fixed, the listener meets crests faster and hears 900 × 374/340 = 990 Hz. With the listener fixed, the approaching source shortens the spacing, giving 900 × 340/306 = 1,000 Hz. Both approach speeds are the same, but the waves travel through air. The two trials differ by 10 Hz."
+    ],
+    [
+      "A timing gate starts 0.06 s late and stops 0.06 s late. A second gate starts on time and stops 0.06 s late. Which gives a biased period over ten complete cycles?",
+      "Suppose the actual first and last times are 2.00 and 7.00 s. Gate one reports 7.06 − 2.06 = 5.00 s, giving 0.500 s per cycle because the two delays cancel. Gate two reports 7.06 − 2.00 = 5.06 s, giving 0.506 s per cycle. Repeating the same run and averaging cannot remove this fixed +0.006 s bias."
+    ]
+  ]
+]

@@ -1,0 +1,184 @@
+[
+  [
+    [
+      "A PNP transistor has emitter, base and collector potentials of 4.8, 4.1 and 1.5 V. How can you recognise its operating mode without replacing it with an NPN diagram?",
+      "The PNP emitter and collector are p regions. Compare each with the n-type base. The emitter is 4.8 − 4.1 = 0.7 V above the base, so that junction is forward biased. The collector is 1.5 − 4.1 = −2.6 V relative to the base, so that junction is reverse biased. This is forward-active operation. The emitter arrow points in towards the base bar, consistent with conventional current entering the emitter."
+    ],
+    [
+      "A transistor’s collector and emitter trade roles in a model. A forward-biased collector now injects a current of 1 mA. Only 0.60 mA reaches the original emitter, with the rest going through the base. Why is a forward β of 100 misleading here?",
+      "Sketch the junctions first. The base–collector junction is forward biased and the base–emitter junction is reverse biased, so the transistor is in reverse-active operation. The original collector is now the injecting terminal. The base takes 1.00 − 0.60 = 0.40 mA. The reverse current gain is the collected current divided by that base current, 0.60/0.40 = 1.5. The two outer regions generally have different doping and geometry. Exchanging their functions need not preserve gain."
+    ],
+    [
+      "Two separate diodes have their p sides joined. Both isolated junction tests resemble those of an NPN. Would this reproduce transistor action?",
+      "Consider an illustrative 1,000 electrons injected by a forward-biased emitter in an NPN. If 980 reach the collector, 20 fail to reach it. Collection is possible because the emitter and collector share one very thin semiconductor base. In the diode pair, separate pieces of semiconductor meet through an external connection. That connection does not provide a continuous thin base across which those 980 electrons could diffuse. Two similar junction tests cannot establish transistor gain."
+    ],
+    [
+      "In a simplified model, 1% of the injected current initially goes to the base. If that fraction increases to 2% at the same emitter current, is the change in β also about one percent?",
+      "Represent emitter current by 100 equal units. Initially the base takes 1 and the collector takes 99, so β = 99/1 = 99. Later the base takes 2 and the collector takes 98, giving β = 98/2 = 49. The collector share barely changed but the denominator of β doubled. This explains how a small change in the fraction lost to the base can strongly affect common-emitter gain."
+    ],
+    [
+      "Three meters report current magnitudes IE = 1.000 mA, IC = 0.986 mA and IB = 20 μA for a steady NPN. Each reading is uncertain by at most 1 μA. Can the readings agree within those limits?",
+      "Put everything in μA. The measured sum at the collector and base is 986 + 20 = 1,006 μA. The emitter reading is 1,000 μA, leaving a 6 μA mismatch. Even shifting each of the three meters by 1 μA in the helpful direction can remove only 3 μA. The intervals therefore cannot satisfy current balance. Check the reported units and whether the three readings really came from one unchanged operating point."
+    ],
+    [
+      "In forward-active operation an NPN has VCE = 2 V, VBE = 0.7 V, IC = 1 mA and IB = 50 μA. What power is missed by counting only the collector port?",
+      "Take the emitter as voltage reference and both the collector and base currents as entering the device. Collector power is 2 V × 1 mA = 2 mW. Base power is 0.7 V × 0.050 mA = 0.035 mW. The two ports therefore supply 2.035 mW to the transistor. The omitted term is 35 μW. Using a different voltage reference leaves the total unchanged if all terminal currents are accounted for."
+    ]
+  ],
+  [
+    [
+      "At one bias point VBE = 0.68 V and VCE = 3.8 V. What horizontal voltage belongs to the same point on a common-base output plot?",
+      "Read the subscripts from left to right as voltage differences. The CE output axis uses VC − VE, whereas the CB output axis uses VC − VB. Insert VE between the two terms to get VCB = VCE − VBE = 3.8 − 0.68 = 3.12 V. The same collector current is now marked at 3.12 V. A CB family would label its curves by emitter current rather than base current."
+    ],
+    [
+      "A common-base stage passes 98% of a small emitter current change to the collector. The emitter input resistance is 25 Ω and the effective collector load is 1 kΩ. How can voltage gain exceed one?",
+      "Try an input change of magnitude 1 mV. It represents 1 mV/25 Ω = 40 μA of emitter current change. The collector change has magnitude 0.98 × 40 = 39.2 μA. Across 1 kΩ this gives 39.2 mV, a voltage gain magnitude of 39.2. The current gain is below one, but the collector current acts across a much larger resistance. The bias supply provides the output energy."
+    ],
+    [
+      "A CE input trace at fixed VCE passes through (0.64 V, 20 μA) and (0.66 V, 30 μA). What resistance should represent a tiny signal near the middle?",
+      "An input signal moves the operating point along the trace. Estimate the local resistance by the change in voltage divided by the change in current. That is 20 mV/10 μA = 2 kΩ. For comparison, a straight line from the origin to the approximate midpoint gives 0.65 V/25 μA = 26 kΩ. The two answers refer to different lines. The nearby chord is the better slope estimate for a small variation."
+    ],
+    [
+      "The base of an emitter follower rises from 2.00 to 2.12 V. Its base–emitter drop rises from 0.66 to 0.67 V. What does this tell us about signal tracking?",
+      "Subtract VBE from the corresponding base voltage at each point. The emitter moves from 1.34 to 1.45 V. That is a rise of 0.11 V for a 0.12 V input rise, giving a local gain of 11/12 ≈ 0.917. The positive sign shows that the emitter follows the base. The missing 0.01 V appeared as a change in VBE. Treating that drop as constant would have predicted perfect tracking."
+    ],
+    [
+      "In a small-signal emitter follower let β = 49 and let the emitter see 600 Ω. Ignoring changes in VBE, what resistance does that load appear to present at the base?",
+      "Try a 10 μA base-current change. The emitter change is (49 + 1) × 10 μA = 0.5 mA. It produces 0.5 mA × 600 Ω = 0.30 V at the emitter. With fixed VBE the base must move by the same voltage. Dividing 0.30 V by the original 10 μA gives 30 kΩ. The useful result is that the base sees the load multiplied by β + 1 in this simplified model."
+    ],
+    [
+      "A common-collector stage has a collector held at 6 V. The emitter moves from 1.4 to 1.7 V. One graph labels its axis VEC and another labels it VCE. Can the curves show opposite shifts for the same event?",
+      "Start from the actual node voltages. VEC means VE − VC, which moves from −4.6 V to −4.3 V, a rise of 0.3 V. VCE reverses that subtraction and falls from +4.6 V to +4.3 V. The emitter voltage rose in both descriptions. Reversing an axis changes the drawn direction of motion. Before deciding that a stage inverts a signal, compare input and output changes relative to the same reference."
+    ]
+  ],
+  [
+    [
+      "An active collector curve extrapolates linearly through (5 V, 2.1 mA) with slope 0.020 mA/V at fixed VBE. Where does the extended line cross zero current?",
+      "Use the slope to ask how far back the voltage must move to remove 2.1 mA. The distance is 2.1/0.020 = 105 V. Start at +5 V and move left by 105 V to reach −100 V. The Early voltage magnitude is therefore 100 V. This is an extrapolated intercept of the active-region line. It is not a prediction of normal operation at the negative voltage."
+    ],
+    [
+      "A model at fixed VBE uses IC = I₀(1 + VCE/VA). At VA = 40 V, VCE = 8 V and IC = 1.2 mA, by how much does VA/IC underestimate the model’s slope resistance?",
+      "First undo the factor 1 + 8/40 = 1.2. It gives I₀ = 1 mA. The slope dIC/dVCE is I₀/VA, so its reciprocal is 40 V/1 mA = 40 kΩ. The shortcut uses the present current instead and gives 40/1.2 ≈ 33.33 kΩ. The difference of 6.67 kΩ is about 16.7% of the exact slope resistance. Here VCE is appreciable beside VA."
+    ],
+    [
+      "In the CE hybrid model a change of 0.8 V at the output produces a change of −0.16 μA in base current while vbe is kept zero. If hie = 2 kΩ, how can we infer hre?",
+      "Start with vbe = hie ib + hre vce. Holding vbe at zero means the two terms cancel. The input-current term is 2 kΩ × (−0.16 μA) = −0.32 mV. The feedback term must contribute +0.32 mV, so hre = 0.00032/0.8 = 0.0004. This dimensionless reverse ratio was inferred indirectly because the input voltage was fixed during the observation."
+    ],
+    [
+      "A CE hybrid model has hfe = 100 and hoe = 20 μS. A 5 kΩ signal load gives vce = −5,000ic. How much of the ideal current gain survives loading?",
+      "Substitute the load relation into ic = 100ib + hoe vce. The second term becomes −0.10ic because 20 μS × 5 kΩ = 0.10. Collect terms to get 1.10ic = 100ib. The loaded collector-current ratio is 100/1.10 ≈ 90.91, about 90.9% of the value with the output voltage held fixed. The load and transistor equations must hold together."
+    ],
+    [
+      "An amplifier has hie = 1.8 kΩ and hre = 0.002. Its signal output moves by −50 V for each volt of vbe. How does feedback affect the effective input resistance?",
+      "Write vce = −50vbe and substitute into vbe = 1,800ib + 0.002vce. This gives vbe = 1,800ib − 0.10vbe. Move the voltage terms together to get 1.10vbe = 1,800ib. Hence vbe/ib ≈ 1,636 Ω. The small reverse ratio has a visible effect because it multiplies a large change of opposite sign at the output. The calculation assumes linear increments around one bias."
+    ],
+    [
+      "The CE hybrid equations hold near one bias. Test them using three observations. An input-current change alone gives ΔIC = 0.30 mA, an output-voltage change alone gives ΔIC = −0.08 mA, and applying those same changes together gives ΔIC = 0.16 mA. Can one fixed pair hfe and hoe explain all three exact values?",
+      "A linear model says ic = hfe ib + hoe vce. The first observation measures the first term and the second observes the other. At the same bias the combined effect must then be 0.30 − 0.08 = 0.22 mA. The actual change falls short by 0.06 mA, or 60 μA. The three exact values are incompatible with one linear model. For experimental data one could check whether the starting bias changed or the signal range was too large."
+    ]
+  ],
+  [
+    [
+      "A JFET gate is held at zero while its source returns through 1 kΩ to zero. With negligible gate current, IDSS = 8 mA and VP = −4 V, which current satisfies the saturation model?",
+      "Let x be the numerical current in mA. The source is at x volts, so VGS = −x volts. Substitute into the square law to get x = 8(1 − x/4)². Rearranging gives x² − 10x + 16 = 0, with roots 2 and 8. The second would put VGS at −8 V, outside the conducting interval from −4 to 0 V. The physical root is 2 mA, provided VDS is at least −2 − (−4) = 2 V."
+    ],
+    [
+      "At small VDS an n-channel JFET behaves like a resistance between drain and grounded source. A 60 mV signal reaches the drain through 1 kΩ. How do two gate settings giving channel resistances of 200 Ω and 2 kΩ change the drain signal?",
+      "The two resistances in series divide the input signal. At the first setting the channel receives 60 × 200/(1,000 + 200) = 10 mV. At the second it receives 60 × 2,000/(1,000 + 2,000) = 40 mV. Increasing channel resistance tenfold raises the drain signal fourfold because that resistance changes both numerator and denominator. This model requires a straight low-voltage segment for both gate settings over the stated signal range."
+    ],
+    [
+      "For a saturated n-channel JFET with VP = −6 V, compare the slopes of its transfer curve at −1 V and −4 V without knowing IDSS.",
+      "Differentiate ID = IDSS(1 − VGS/VP)² with respect to VGS. The slope is (−2IDSS/VP)(1 − VGS/VP). The first factor is common to both points. The remaining factors are 5/6 and 2/6, so the slope ratio is 5/2 = 2.5. An equally small gate change produces 2.5 times the current change near −1 V as near −4 V, with drain voltage fixed high enough."
+    ],
+    [
+      "A gate is biased at −0.4 V relative to its source. For VP = −3 V, how large a symmetric gate signal can stay inside the usual square-law interval?",
+      "Mark the two ends, −3 and 0 V. The bias point is 2.6 V above the lower end and 0.4 V below the upper end. The smaller distance limits a symmetric excursion. A peak of 0.4 V gives endpoints −0.8 and 0 V. A larger positive swing enters forward gate bias where negligible gate current cannot be assumed. This interval check still requires enough drain voltage for saturation."
+    ],
+    [
+      "A JFET drain plot contains three curves labelled VGS = 0, −1 and −2 V. At VDS = 5 V their respective currents are 6.0, 3.6 and 1.8 mA. How do you turn these into a transfer plot?",
+      "Draw a vertical line at 5 V on the drain plot and read the current at each crossing. For the new horizontal axis use VGS in increasing order. The new points are (−2,1.8), (−1,3.6) and (0,6.0), with volts first and mA second. The one-volt steps give increases of 1.8 and 2.4 mA. The unequal rises reveal curvature. Moving along just one original drain curve would keep the gate voltage fixed instead."
+    ],
+    [
+      "Two n-channel JFET symbols show arrows pointing into the channel. One has source at +2 V, gate at +1 V and drain at +6 V. Is the positive gate potential inconsistent with the symbol?",
+      "The arrow points from the p gate towards the n channel. Bias depends on a voltage difference, so compare the gate with each end of the channel. VGS = 1 − 2 = −1 V and VGD = 1 − 6 = −5 V. Both put the gate below the channel ends, as expected for reverse bias. Shifting all three terminals down by 2 V gives the same junction voltages with the source now at zero."
+    ]
+  ],
+  [
+    [
+      "Two enhancement NMOS devices share a gate at 3 V and have thresholds of 1.5 V. Their sources are at 0 and 2 V, with each body tied to its own source. Can both form a channel?",
+      "Measure gate voltage from the local source. The first VGS is 3 V, giving overdrive 3 − 1.5 = 1.5 V. The second VGS is only 1 V, giving overdrive 1 − 1.5 = −0.5 V. In the ideal threshold model only the first has an inversion channel. A shared gate potential therefore does not mean equal gate control. These conclusions assume nonnegative drain-to-source voltages."
+    ],
+    [
+      "A p-channel enhancement device has source at 5 V, gate at 2 V and drain at 4.5 V. With |Vth| = 1 V, how should you apply the region test?",
+      "Use positive source-referenced magnitudes for this p-channel case. VSG = 5 − 2 = 3 V, so the overdrive magnitude is 3 − 1 = 2 V. VSD = 5 − 4.5 = 0.5 V. Since 0.5 lies between zero and 2, the ideal device is in the triode region. Comparing the signed VGS of −3 V directly with a positive n-channel threshold would give the wrong conclusion."
+    ],
+    [
+      "Two texts describe the same saturated device. One gives ID = kVov²/2 with k = 3 mA/V², the other ID = KVov². Which value of K makes them consistent?",
+      "Compare the coefficients multiplying Vov². The second symbol must contain the factor 1/2, giving K = k/2 = 1.5 mA/V². For any nonzero overdrive the ratio of the two formulas is k/(2K), now exactly one. For a check at 2 V overdrive, both give 6 mA. Copying 3 straight into the second formula would predict twice that current. Always record the equation beside the parameter."
+    ],
+    [
+      "In the ideal triode formula, when is it reasonable to ignore the VDS² term? Express its size relative to the linear term if Vov = 2 V.",
+      "The two terms inside the brackets are Vov VDS and VDS²/2. For positive VDS their ratio, smaller term divided by linear term, is VDS/(2Vov). At VDS = 0.1 V it is 0.1/4 = 2.5%. At 1 V it reaches 25%. To keep it within 5% of the linear term here, use VDS ≤ 0.20 V in the model. Both sample voltages are inside the triode region, but only the smaller one meets that accuracy rule."
+    ],
+    [
+      "An idealised insulated gate behaves as a 600 pF capacitor through a 4 V change in 200 ns. What is the average charging current, and why can the steady reading still be zero?",
+      "Use charge change ΔQ = CΔV. The gate receives 600 pF × 4 V = 2,400 pC or 2.4 nC. Divide by the 200 ns interval to get 0.012 A, or 12 mA, during the change. Once the voltage stops changing, the charge no longer needs to increase, giving zero current for an ideal insulator. Real gate capacitance can depend on voltage, so this is an average under a fixed-capacitance assumption."
+    ],
+    [
+      "At VGS = 0 a measured n-channel MOS device carries current with a small positive drain voltage. Negative gate bias weakens the current and positive bias strengthens it. Which construction does this suggest?",
+      "A conducting path already exists at zero gate voltage. Negative gate bias removes electrons from that path and positive bias attracts more. This points to a depletion-mode n-channel device. As a model check, a threshold of −1 V would give overdrive +1 V at zero bias and zero overdrive at VGS = −1 V. An ordinary positive-threshold enhancement model would predict no channel at zero bias. Assume the measured current is channel conduction with negligible leakage."
+    ]
+  ],
+  [
+    [
+      "An open-loop op-amp model has gain 20,000 and output limits of ±4 V. What does its transfer curve look like for input differences from −0.5 to +0.5 mV?",
+      "At zero difference the idealised output is zero. The sloping line reaches +4 V at 4/20,000 = 0.0002 V or +0.2 mV. It reaches −4 V at −0.2 mV. Between those values the output follows the gain law. Beyond them it stays at the corresponding limit. Thus +0.1 mV gives +2 V while +0.5 mV still gives only +4 V. A small differential input can already be outside the linear range."
+    ],
+    [
+      "An inverting amplifier uses 10 kΩ at its input and 90 kΩ in feedback. What is the output error if an equivalent +2 mV offset acts at the positive input with the signal grounded?",
+      "The offset acts like a small non-inverting input. Negative feedback makes the minus node about +2 mV. The path to ground then carries 2 mV/10 kΩ = 0.2 μA. The feedback resistor must supply that current, requiring an extra 18 mV between output and node. Adding the 2 mV node voltage gives +20 mV output error. The offset sees gain +10 even though the signal sees gain −9."
+    ],
+    [
+      "An inverting stage has Rin = 12 kΩ and Rf = 24 kΩ. With the signal grounded, each input draws 50 nA into the amplifier. What resistance from the positive input to ground cancels the effect of equal bias currents?",
+      "Imagine the output already at the desired zero. From the negative node, 12 and 24 kΩ then both lead to zero volts. Their parallel resistance is 12 × 24/(12 + 24) = 8 kΩ. A 50 nA input current makes that node −0.4 mV. Give the positive node the same 8 kΩ to ground and its equal current creates the same voltage. The two inputs match at zero output in this model. Unequal currents would leave a residual."
+    ],
+    [
+      "A voltage follower has output swing from 0.2 to 4.8 V, but its allowed input common-mode range is 0.8 to 4.0 V. Is a 2.5 V signal with a 1.7 V peak excursion entirely in range?",
+      "The requested endpoints are 2.5 − 1.7 = 0.8 V and 2.5 + 1.7 = 4.2 V. The output limits accommodate both. In a follower the inputs track the signal, so the upper endpoint also asks the input stage to handle 4.2 V. That exceeds its limit by 0.2 V. The largest centred peak meeting both ranges is the smaller distance from 2.5 to the common-mode endpoints, here 1.5 V."
+    ],
+    [
+      "An inverting amplifier has signal gain −4 and unity-gain frequency 2 MHz. Why does the simple one-pole estimate give a bandwidth of 400 kHz instead of 500 kHz?",
+      "Set the ideal signal source to zero and follow a small output change back to the minus node. Since Rf/Rin = 4, the returned fraction is Rin/(Rin + Rf) = 1/5. The reciprocal of that fraction is called noise gain. It is 5 for this circuit. Divide 2 MHz by 5 to estimate 0.4 MHz or 400 kHz. Dividing by the magnitude of the inverting signal gain misses the extra one. Assume stable operation and small signals."
+    ],
+    [
+      "A stable non-inverting stage has Rg = 2 kΩ and Rf = 8 kΩ. At +4 V output it also drives a 2 kΩ load to zero. How much current must the output supply? Would a 2.2 mA limit matter?",
+      "The feedback divider draws 4 V/(8 + 2) kΩ = 0.4 mA. The separate load takes 4 V/2 kΩ = 2 mA. These currents both leave the output, giving a total of 2.4 mA. A 2.2 mA limit is too small even if voltage swing is adequate. With the same two resistive paths the largest positive voltage allowed by that current alone is 2.2/(1/2 + 1/10) ≈ 3.67 V when resistances are in kΩ."
+    ]
+  ],
+  [
+    [
+      "An ideal inverting summer uses three inputs of 20, 40 and 80 kΩ with 10 kΩ feedback. Each input is either 0 or 2 V. Which inputs are high when the output is −1.25 V?",
+      "With the summing node at zero, a high level sends 100, 50 or 25 μA through the respective input. After multiplication by the feedback resistance the possible contributions are −1, −0.5 and −0.25 V. Without the first input the largest magnitude is only 0.75 V. Once the first is included, another 0.25 V is needed. Thus the first and third are high and the middle is low. The different weights identify the pattern."
+    ],
+    [
+      "A two-input inverting summer has each input resistor and its feedback resistor equal to 10 kΩ. Its positive input is fixed at 1 V. What output follows if the sources are 1.2 and 0.7 V?",
+      "Here the summing node sits near 1 V. Relative to that node the input voltages are +0.2 and −0.3 V. The incoming currents are +20 and −30 μA, leaving a 10 μA shortfall. The output must supply 10 μA through the 10 kΩ feedback resistor, placing it 0.10 V above the node. The result is 1.10 V. Check by writing the general equal-resistor relation Vo = 3Vref − V₁ − V₂."
+    ],
+    [
+      "An equal-input inverting summer should produce −(a + b + c)/3. One input is disconnected, leaving its resistor open. For a = 0.6 V and b = 1.2 V, will the circuit now report their negative average?",
+      "The open branch carries zero current. The other two branches keep their original weights because neither their resistors nor the feedback path changed. The output is −(0.6 + 1.2)/3 = −0.60 V. The desired negative average of the two remaining readings is −0.90 V. For equal surviving input resistances R, changing the feedback ratio from Rf/R = 1/3 to 1/2 would give the two-input average."
+    ],
+    [
+      "A differential measurement gives +24 mV at the output. Swapping the two input signals gives −16 mV. How can you separate the wanted contribution from an error that stays unchanged?",
+      "Call the wanted output D and the unchanged contribution B. Swapping reverses the difference, so D + B = 24 and −D + B = −16 in mV. Adding gives 2B = 8, hence B = 4 mV. Subtracting gives 2D = 40, hence D = 20 mV. The unchanged term could include offset or common-mode response. This test cannot separate those two causes without another observation."
+    ],
+    [
+      "A difference amplifier has gain 10 for V₂ − V₁. Both resistor ratios equal 10, but the lower end of the positive-input divider is tied to a 1.5 V reference. Where does the output sit if V₂ exceeds V₁ by 30 mV?",
+      "The positive node is the weighted divider voltage (10V₂ + 1.5 V)/11. Feedback gives Vo = 11V+ − 10V₁. Substitute the divider expression to obtain Vo = 1.5 V + 10(V₂ − V₁). A 30 mV difference therefore produces 1.80 V. If the two inputs become equal, the output returns to the 1.5 V reference. The reference shifts the zero point while the differential scale remains 10."
+    ],
+    [
+      "Two channels measure a 5 mV difference riding on a 2 V common signal. What minimum CMRR keeps the unwanted output within 1% of the wanted output in a linear model?",
+      "The useful magnitude is |Ad| × 0.005 V. The unwanted magnitude is |Ac| × 2 V. Divide the second by the first to get (2/0.005)/CMRR = 400/CMRR. Require this to be at most 0.01. Thus CMRR must be at least 40,000, or 20 log₁₀(40,000) ≈ 92.04 dB. This sets a rejection requirement for the whole measurement path and assumes other errors are absent."
+    ]
+  ]
+]

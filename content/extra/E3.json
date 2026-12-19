@@ -1,0 +1,132 @@
+[
+  [
+    [
+      "Why is the induced voltage zero when a rotating coil links the greatest magnetic flux?",
+      "Use a flux linkage of 0.020 cos(100t) weber-turns, with t in seconds. Its negative derivative is 2 sin(100t) V. At t = 0 the linkage is at its positive maximum, where the graph is horizontal. The induced voltage is therefore zero. One quarter-cycle later, at t = π/200 s, the linkage passes through zero and the voltage is +2 V. The rate of change sets the voltage."
+    ],
+    [
+      "A coil design triples its turns and halves its area. What rotation rate would keep the original peak emf in the same field?",
+      "In the ideal uniform-field equation the peak is NBAω. The new product of turns and area is 3/2 times the old one. To retain the peak, multiply the angular speed by 2/3. A model formerly producing 60 cycles per second would then produce 40 cycles per second. Matching the peak voltage does not guarantee the original frequency."
+    ],
+    [
+      "A voltage has a steady 3 V component and a sinusoidal ripple of RMS value 4 V. Is its total RMS value 7 V?",
+      "Write v = 3 + u, where u is the ripple with cycle mean zero. Squaring gives 9 + 6u + u². Its average is 9 + 0 + 16 = 25 V² because the RMS of u is 4 V. The total RMS is √25 = 5 V. The instantaneous terms add before squaring, while the cross term averages to zero here."
+    ],
+    [
+      "A rectified sine reaches 10 V during the positive half-cycle and is zero throughout the negative half. Find the RMS and crest factor.",
+      "The peak is 10 V. For an ordinary sine the mean square is 10²/2 = 50 V². Each half contributes equally to that full-cycle average. Suppressing one half leaves 25 V². Its root is 5 V. The crest factor is 10/5 = 2. Using the unmodified sine crest factor would count energy in a half-cycle that is absent."
+    ],
+    [
+      "A meter estimates RMS by multiplying the mean rectified magnitude by the sine form factor 1.11. How does it read a symmetric triangular wave of peak 6 V?",
+      "On each straight ramp the magnitude visits every value from 0 to 6 equally often per unit voltage. The mean magnitude is 3 V. The meter displays 1.11 × 3 = 3.33 V. The mean square is the integral of v² from 0 to 6 divided by 6, or 12 V². True RMS is √12 ≈ 3.46 V. The instrument underestimates it by about 3.9%."
+    ],
+    [
+      "A timing trace shows zero crossings every 4 ms. Can you conclude that the frequency is 250 Hz?",
+      "Check the slope at each crossing. A sinusoid crosses once upward and once downward per complete cycle. If adjacent crossings are 4 ms apart, the next upward crossing after an upward one is 8 ms later. The period is 0.008 s and frequency is 1/0.008 = 125 Hz. The 250 per second figure counts crossing events, not full cycles."
+    ]
+  ],
+  [
+    [
+      "Can two equal sinusoidal branch currents add to the magnitude of only one branch?",
+      "Let the RMS currents be 5∠60° A and 5∠−60° A at one frequency. Each has real part 5 cos 60° = 2.5 A. Their imaginary parts are equal and opposite. Addition gives 5 + j0 A. The result has magnitude 5 A because the phase separation is 120°. Summing the two magnitudes would incorrectly assume parallel arrows."
+    ],
+    [
+      "A student adds 4 sin(ωt) and 3 cos(ωt) as two in-phase waves. How should the combined waveform be written?",
+      "Use a cosine reference for both peak values. Since sin(ωt) = cos(ωt − 90°), the first term contributes −j4 and the second contributes +3. Their sum is 3 − j4, of magnitude 5 and angle −53.13°. The voltage is 5 cos(ωt − 53.13°) V if both inputs were in volts. At t = 0 this gives 3 V, matching the original expression."
+    ],
+    [
+      "A series coil has impedance 6 + j8 Ω at 50 Hz. What ideal parallel resistor and inductive reactance would present the same impedance at this frequency?",
+      "Invert to get Y = (6 − j8)/(6² + 8²) = 0.06 − j0.08 S. A parallel resistor contributes 1/R = 0.06 S, so R ≈ 16.67 Ω. The inductor contributes −j/X, giving X = 12.5 Ω. The equivalent values reproduce this complex current response at 50 Hz. That equivalence need not persist at another frequency."
+    ],
+    [
+      "What single frequency-independent resistance can reproduce the current of a series RC load at two frequencies?",
+      "Take a 3 Ω resistor with capacitive reactance magnitude 4 Ω at the first frequency. With 10 V RMS the current magnitude is 10/5 = 2 A. At twice the frequency the capacitive magnitude falls to 2 Ω and current becomes 10/√13 ≈ 2.77 A. A fixed resistor alone at the same voltage would carry the same current both times. No single value reproduces this behaviour."
+    ],
+    [
+      "At one frequency two parallel branches have impedances 5 + j5 Ω and 5 − j5 Ω. What phase shift does the source see?",
+      "Each admittance is obtained by multiplying numerator and denominator by the conjugate. The results are 0.1 − j0.1 S and 0.1 + j0.1 S. Adding gives 0.2 S, purely real. The equivalent impedance is 5 Ω, so the total current is in phase with voltage. Each individual branch still has a nonzero current phase."
+    ],
+    [
+      "A lab report assigns one phasor of 7 A to 3 A RMS at 50 Hz plus 4 A RMS at 150 Hz. What can be combined correctly?",
+      "A fixed phasor sum requires one angular frequency. Over a full 50 Hz period the 150 Hz term completes three cycles. The average product of these distinct harmonics is zero. The mean square of their sum is therefore 3² + 4² = 25 A², with RMS 5 A. This gives the heating value without pretending the waveform is one sinusoid."
+    ]
+  ],
+  [
+    [
+      "Two simultaneous loads take 3 kW with +4 kvar and 2 kW with −4 kvar. Does the supply need the sum of the two apparent powers?",
+      "Add real and signed reactive parts separately. The total is (3 + 2) + j(4 − 4) = 5 + j0 in kW and kvar, so its magnitude is 5 kVA. The individual magnitudes are 5 and √20 ≈ 4.47 kVA. Their sum overstates the supply requirement in this ideal sinusoidal model because the reactive parts cancel."
+    ],
+    [
+      "A sinusoidal port has V = 80 + j60 V and I = 2 + j1 A in RMS form. What goes wrong if the current is not conjugated?",
+      "The correct product is (80 + j60)(2 − j1) = 220 + j40 VA. Thus P = 220 W and Q = 40 var. Direct multiplication without conjugation gives 100 + j200. That expression adds phase angles instead of subtracting them. As a check, the correct magnitude √(220² + 40²) equals 100√5 VA."
+    ],
+    [
+      "A constant capacitor model supplies 2 kvar while a motor demand drops from 3 kvar to 0.5 kvar. Can the same correction worsen the light-load power factor?",
+      "Take the light-load real power as 2 kW. Without correction its apparent power is √(2² + 0.5²) ≈ 2.06 kVA and PF ≈ 0.970 lagging. With correction the net reactive power is 0.5 − 2 = −1.5 kvar. Apparent power rises to 2.5 kVA and PF becomes 0.80 leading. Constant correction can overshoot when the load falls."
+    ],
+    [
+      "A model supply can deliver at most 5 kVA. At a fixed reactive demand of 4 kvar, how much additional real load could be supported if the net reactive demand fell to 3 kvar?",
+      "The sinusoidal power triangle requires P² = S² − Q². The initial real-power ceiling is √(25 − 16) = 3 kW. With the smaller reactive demand it becomes √(25 − 9) = 4 kW. The difference is 1 kW of theoretical capacity. This comparison assumes the apparent-power limit is the only constraint."
+    ],
+    [
+      "Voltage is sinusoidal at 100 V RMS. Current contains 4 A RMS in phase at the fundamental and 3 A RMS at the third harmonic. Is the power factor unity?",
+      "Only the matching frequency contributes to average power over a whole fundamental cycle, so P = 100 × 4 = 400 W. The two current components give total RMS √(4² + 3²) = 5 A. Apparent power is 500 VA. Hence true PF = 400/500 = 0.80 even with zero displacement angle at the fundamental."
+    ],
+    [
+      "Why can the instantaneous power of a sinusoidal load be negative even when the load consumes energy over a cycle?",
+      "Take v = 10 cos θ V and i = 2 cos(θ − 60°) A, using peaks. At θ = 120°, voltage is −5 V and current is +1 A, giving −5 W. Average power is (10 × 2/2) cos 60° = +5 W. Energy returns to the source during part of the cycle, but the net transfer over one full cycle is into the load."
+    ]
+  ],
+  [
+    [
+      "A series resonator has half-power frequencies of 80 and 125 Hz. Is its resonant frequency their arithmetic mean?",
+      "At the two edges the net reactance has equal magnitude R and opposite signs. From ω₂L − 1/(ω₂C) = R and ω₁L − 1/(ω₁C) = −R, addition gives ω₁ω₂ = 1/(LC). Thus f₀ = √(80 × 125) = 100 Hz. The arithmetic mean 102.5 Hz misses the peak. Bandwidth is 125 − 80 = 45 Hz."
+    ],
+    [
+      "A model series RLC circuit has R = 5 Ω. At one frequency its net reactance is 10 Ω. What fraction of the resonant power does the resistor receive at unchanged source voltage?",
+      "Power is V²R/(R² + X²) and at resonance it is V²/R. Dividing cancels the unknown voltage. The fraction is 5²/(5² + 10²) = 25/125 = 0.20. Reversing the sign of X leaves that fraction unchanged because the reactance is squared. The phase response would change."
+    ],
+    [
+      "A resonator has its inductance multiplied by four and its capacitance divided by four. What can change if the resonant frequency does not?",
+      "The product LC is unchanged, so the same ω₀ gives cancellation. For fixed series resistance, Q = ω₀L/R becomes four times as large. The bandwidth R/(2πL) falls to one quarter. A 40 Hz bandwidth would become 10 Hz. Resonant frequency alone cannot describe how selective the circuit is."
+    ],
+    [
+      "Why does the observable peak change when a parallel resonator has an ideal current drive?",
+      "At resonance let the total admittance be 0.02 S. Away from resonance let it be 0.02 + j0.015 S, with magnitude 0.025 S. Under fixed 0.2 A RMS drive, voltage is I/|Y|. It is 10 V at resonance and 8 V away. The minimum admittance creates a voltage maximum. Under voltage drive the same minimum would instead appear in the source current."
+    ],
+    [
+      "A practical coil is represented by 3 Ω in series with j4 Ω at one frequency. What capacitive susceptance cancels the coil’s reactive admittance in a parallel model?",
+      "Invert the entire coil impedance. The result (3 − j4)/25 = 0.12 − j0.16 S has both loss and reactive terms. A capacitor contributing +j0.16 S cancels the imaginary part. Using 1/4 = 0.25 S would have ignored the winding resistance. The resulting equivalent resistance is 1/0.12 ≈ 8.33 Ω."
+    ],
+    [
+      "At a series resonance the current peak is 2 A and L = 0.020 H. The capacitor voltage peak is 40 V and C = 50 μF. Do these peaks represent twice the stored energy?",
+      "The largest magnetic energy is LI²/2 = 0.020 × 4/2 = 0.040 J. The largest electric energy is CV²/2 = 50 × 10⁻⁶ × 1,600/2 = 0.040 J. Current and capacitor voltage reach their peaks a quarter-cycle apart in sinusoidal steady state. The two maxima occur at different times. Adding the peaks would double-count the exchanged energy."
+    ]
+  ],
+  [
+    [
+      "Why does the line voltage have a 30° shift as well as a larger magnitude in a positive-sequence star?",
+      "Use phase voltages A = 100∠0° V and B = 100∠−120° V. In rectangular form B = −50 − j50√3 V. Subtract B from A to get 150 + j50√3 V. Its magnitude is 100√3 V and its angle is arctan(1/√3) = 30°. This result is for AB relative to phase A in the stated rotation order."
+    ],
+    [
+      "For a balanced delta, branch current IAB = 6∠0° A and ICA = 6∠120° A. What is the direction of the line-current phasor into A?",
+      "At A one named branch leaves and the other enters. The line supplies IAB − ICA = 6 − (−3 + j3√3) = 9 − j3√3 A. Its magnitude is 6√3 A and its angle is −30°. The negative imaginary part explains the lag relative to IAB under this convention."
+    ],
+    [
+      "A four-wire star model has currents 5∠0°, 5∠−120° and 3∠120° A. How large is the neutral return?",
+      "Start with three equal 5 A phasors, which sum to zero. The stated set removes 2∠120° A from the third one. Its sum is therefore −2∠120° A. A neutral current balances this sum, so its magnitude is 2 A. The balanced cancellation shortcut requires equal phase currents, not just phase angles 120° apart."
+    ],
+    [
+      "A balanced three-wire load has P = 6 kW and lagging Q = √3 kvar. Which pair of ideal wattmeter readings matches it?",
+      "Choose the convention Q = √3(W₁ − W₂). The difference W₁ − W₂ is 1 kW. The sum W₁ + W₂ must be 6 kW. Adding these equations gives 2W₁ = 7 kW, hence W₁ = 3.5 kW and W₂ = 2.5 kW. Reversing the meter labels changes the difference sign, so document the order."
+    ],
+    [
+      "Why is the algebraic sum of two wattmeters still useful for an unbalanced three-wire load?",
+      "At any instant the three line currents satisfy iA + iB + iC = 0. Write the total power as vAiA + vBiB + vCiC and substitute iB = −iA − iC. The result is (vA − vB)iA + (vC − vB)iC. Its time average is the sum of the two corresponding meter readings. The balanced-load formula using their difference for reactive power needs stronger assumptions."
+    ],
+    [
+      "Three balanced resistive phases each receive 100 V RMS and carry 2 A RMS. Does their combined instantaneous power oscillate at twice the supply frequency?",
+      "Each phase has power 200[1 + cos(2θ)] W with its own phase angle. Doubling the three voltage angles separates the cosine terms by 240°, equivalent to a reversed 120° sequence. They sum to zero. The three constant parts remain, giving 600 W at every instant. Individual phase powers still vary through the cycle."
+    ]
+  ]
+]

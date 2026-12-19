@@ -1,0 +1,39 @@
+{
+  "name": "eye-semester",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "node scripts/assemble.mjs && tsc --noEmit && vite build && node scripts/offline.mjs",
+    "preview": "node scripts/serve.mjs",
+    "predev": "node scripts/assemble.mjs"
+  },
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "lucide-react": "1.92.0",
+    "mathlive": "0.111.4",
+    "katex": "0.19.1",
+    "firebase": "13.5.1",
+    "idb": "8.0.4",
+    "@fontsource-variable/dm-sans": "5.3.1",
+    "@fontsource-variable/manrope": "5.3.2",
+    "@cortex-js/compute-engine": "0.224.0"
+  },
+  "devDependencies": {
+    "vite": "8.4.4",
+    "@vitejs/plugin-react": "6.3.1",
+    "typescript": "7.0.2",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "@types/node": "26.6.12",
+    "tailwindcss": "4.3.5",
+    "@tailwindcss/vite": "4.3.5",
+    "@types/katex": "0.16.8",
+    "vitest": "5.1.2",
+    "playwright": "1.66.0",
+    "@axe-core/playwright": "4.14.1",
+    "@firebase/rules-unit-testing": "6.0.0"
+  }
+}

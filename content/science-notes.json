@@ -1,0 +1,101 @@
+{
+  "M1": [
+    "Check the two one-sided limits before substituting the value at the point. For |x| the value and limit at zero are both zero, yet the right slope is +1 and the left slope is −1. Continuity alone cannot give a derivative.",
+    "For a product uv, differentiate once to get u′v + uv′. Differentiate both terms again. The two copies of u′v′ explain the middle coefficient in (uv)″ = u″v + 2u′v′ + uv″. Repeating this reasoning gives the binomial coefficients in Leibniz’s formula.",
+    "Draw the secant through the endpoints first. The mean-value theorem promises an interior tangent with this same slope when continuity and differentiability hold. Equal endpoint heights make the secant horizontal and give Rolle’s theorem as a special case.",
+    "The coefficient of (x−a)ᵏ is the kth derivative at a divided by k!. Differentiating k times cancels that factorial. The remainder matters away from the centre. For example, 1+x+x²+⋯ represents 1/(1−x) only when |x|<1.",
+    "A horizontal tangent only supplies a candidate. Compare x³ and x⁴ near zero. The first passes through zero with opposite signs on its sides. The second is never negative and reaches its smallest value there. On a closed interval, compare endpoints too.",
+    "For Iₙ = ∫₀^(π/2) sinⁿ x dx, separate one sine and integrate it to −cos x. For integer n ≥ 2 the boundary term vanishes. The remaining integral is (n−1) times the integral of sinⁿ⁻² x times cos² x. Replace cos² x by 1−sin² x to get Iₙ = (n−1)(Iₙ₋₂−Iₙ). Collect terms to get Iₙ = (n−1)Iₙ₋₂/n. Stop at I₀ = π/2 or I₁ = 1."
+  ],
+  "M2": [
+    "An input pair has to obey all domain restrictions at once. For z=√(9−x²−y²), the allowed inputs form a closed disc of radius 3. Its edge is allowed because √0 exists.",
+    "Write the input held constant on the first line. For a quantity xy, changing x while holding y gives slope y. A formula that also changes y answers a different question.",
+    "For a product xy the exact increase is yΔx + xΔy + ΔxΔy. The differential keeps only the first two terms. Doubling both small changes doubles each linear term, but quadruples the neglected term.",
+    "Draw arrows from t to x and y and from each of these to the output. Multiply slopes along a path and add across paths. If the output is explicitly a function of time too, include its direct partial derivative.",
+    "Scale every input by the same positive t. Differentiate f(tx,ty)=tⁿf(x,y) in t. The left side gives x fₓ(tx,ty)+y fᵧ(tx,ty). Set t=1 to obtain Euler’s identity. A mixture of terms of different degrees usually fails the initial scaling test.",
+    "The gradient is perpendicular to a smooth level curve. At a regular constrained extremum it has no component along the allowed tangent. This leads to ∇f=λ∇g for g=constant. Check endpoints and points where ∇g vanishes separately."
+  ],
+  "M3": [
+    "At fixed x, a vertical strip starts on the lower curve and ends on the upper one. The inner integral supplies the amount in that strip per unit x. A horizontal strip instead fixes y. Check one numerical slice before integrating.",
+    "Draw an arrow across the region in the new direction. If the boundary touched first or last changes along the arrow family, split the integral there. A switch of integration order must cover the same points exactly once except along boundaries of zero area.",
+    "Integrating the constant 1 over a plane gives area. Integrating a nonnegative height above the same base gives volume. A height below the reference plane contributes negatively to a signed integral. Split at zero before asking for total geometric volume.",
+    "For a constant integrand c in a rectangular box of length L, width W and height H, the triple integral equals c × L × W × H. Choose c = 1 to find volume. If bounds depend on the other coordinates, test that each thickness is nonnegative and that no inner variable survives after its own integration."
+  ],
+  "M4": [
+    "Row swaps, adding a multiple of another row and multiplying by a nonzero number preserve rank. Setting a row to zero by multiplying it by zero can destroy information. Count pivots after reduction, not the original number of nonzero rows.",
+    "The row [0 0 | 5] means 0=5 and proves inconsistency. The row [0 0 | 0] imposes no restriction. It does not by itself prove infinitely many solutions. Count the unknowns that still lack pivots.",
+    "For Av=λv, v must be nonzero. The vector may reverse direction when λ is negative. A zero eigenvalue sends some nonzero vector to zero and proves singularity.",
+    "Check the dimensions before substituting a matrix in its characteristic polynomial. The number 3 becomes 3I. For a 2 by 2 matrix, the coefficient of λ in det(λI−A) is minus the trace.",
+    "An eigenvalue can repeat without enough independent eigenvectors. For rows (2,1) and (0,2), solving (A−2I)v=0 forces the second entry to zero. Only one independent direction remains. Two columns for P cannot be formed.",
+    "Scope boundary. Branch-specific extensions continue in Mathematics III."
+  ],
+  "P1": [
+    "The minus sign in the acceleration equation directs the mass back towards equilibrium. At a turning point speed is zero but acceleration has its largest magnitude. Check that k/m carries units of s⁻².",
+    "A driving force supplies energy while damping removes it. In steady motion the average energy input per cycle balances the loss. A displacement peak need not occur at exactly the undamped natural frequency.",
+    "When two equal coupled masses move together, the spring between them stays at constant length. Opposite displacements stretch or compress it. This is the physical origin of different normal-mode frequencies.",
+    "For a component travelling in the positive x direction hold kx−ωt fixed. A point on the pattern moves at ω/k. A small piece of the string can move transversely while the crest travels along the string.",
+    "For sound, define source and observer speeds relative to the medium. Check the direction by asking whether consecutive wavefronts reach the listener closer together. Beat frequency is a count of loudness maxima per second."
+  ],
+  "P2": [
+    "Distinguish optical path difference from phase gained on reflection. Equal travel paths do not guarantee a bright spot in reflected light. For rings, a diameter is twice the radius, so its square brings a factor of four.",
+    "The grating spacing controls allowed orders. The illuminated number of grooves controls ideal resolving power at a given order. Enlarging the illuminated width can separate two lines without changing their central angles.",
+    "Malus’ law starts with linearly polarised light. For an unpolarised input the ideal first polariser transmits half on average. Wave plates instead change relative phase and can alter polarisation without selecting one component.",
+    "A fibre accepts a range of directions measured from its axis. The internal critical angle is measured from a surface normal. Mark both directions on a sketch before applying the sine rule."
+  ],
+  "P3": [
+    "The electric field points along the force on a positive test charge. A negative test charge experiences force opposite to the field. The field itself keeps its direction. A field exists even before inserting a test charge.",
+    "Flux uses the normal component over a surface. Circulation uses the tangential component around a boundary. A uniform field through opposite faces of a closed box contributes equal and opposite signed fluxes.",
+    "Conduction current counts mobile charge crossing a surface. Displacement current accounts for changing electric flux. An ideal vacuum gap can have the latter even when charges do not cross the gap.",
+    "Read ∇· as local outward flux per unit volume and ∇× as local circulation per unit area with orientation. The integral and differential forms describe the same law at different scales under the appropriate regularity conditions.",
+    "In a vacuum plane wave, E and B are perpendicular and the propagation direction is along E × B. Check E/B against c in SI units. Do not apply this ratio to arbitrary static fields."
+  ],
+  "P4": [
+    "Classical equipartition gives too much energy to very high frequencies in the ideal cavity model. Quantised energy steps grow with frequency, so those high-frequency modes are harder to excite thermally.",
+    "Stopping potential records the largest photoelectron kinetic energy divided by the charge magnitude. In Compton scattering the measured shift instead depends on the angle of the outgoing photon.",
+    "Write p first. Only use mv for nonrelativistic motion. The expression λ=h/p also works when p must be found using a different energy–momentum relation.",
+    "The two spreads refer to distributions of measurements on identically prepared systems. For position and momentum along one axis, the standard deviations obey Δx Δp ≥ ℏ/2. Here ℏ is Planck’s constant divided by 2π. Only special states attain the lower bound.",
+    "Inside the infinite well the potential is constant. The stationary equation gives sinusoidal solutions. Vanishing at x=0 removes the cosine term. Vanishing at x=L requires sin(kL)=0, so k=nπ/L. The all-zero solution cannot be normalised.",
+    "Build the hierarchy in order. Choose n first, then an allowed ℓ, then one of its 2ℓ+1 magnetic values, and finally the spin projection. A forbidden earlier choice cannot be fixed by changing spin."
+  ],
+  "P5": [
+    "Random thermal motion can be fast while its directional average is zero. A weak field adds a small drift to that random motion. Electron drift points opposite to conventional current.",
+    "Ask which nearby electronic states are empty. A completely filled band cannot readily change its current by a small rearrangement. A partially filled band has nearby states available.",
+    "For a nondegenerate material at thermal equilibrium, np=nᵢ². A rise in one carrier concentration at fixed temperature implies a fall in the other. Photogeneration can disturb that equilibrium.",
+    "Zero electrical resistance is a transport property. Magnetic field exclusion in the Meissner state is a second observation. Keep the field, current and temperature limits visible in an exam answer.",
+    "Halving the edge of a cube divides its volume by eight but its area by four. Area per unit volume doubles. This helps explain surface effects without assuming every size effect is quantum confinement."
+  ],
+  "C1": [
+    "In Hψ=Eψ, H acts on a wavefunction. E is the allowed energy for that state. A physically allowed wavefunction must also meet the boundary and normalisation conditions.",
+    "Atomic orbitals describe states associated with atoms. A molecular orbital can extend over several nuclei. Combine compatible symmetries and retain as many independent combinations as the orbitals you started with.",
+    "Fill the levels in the order appropriate to the molecule. Count unpaired electrons separately from bond order. Unpaired electrons indicate paramagnetism in this simple molecular model.",
+    "Delocalisation needs neighbouring p orbitals with suitable alignment. A break in overlap can shorten the connected system even if the molecule contains many double bonds.",
+    "For a very large number of interacting atoms, allowed energies crowd into bands. A band gap is an interval without allowed states in this ideal description, not a region of physical space.",
+    "For an octahedral field, compare the splitting with the pairing energy before assigning occupations. A photon matching an allowed transition can be absorbed. The observed colour reflects the remaining transmitted or reflected light."
+  ],
+  "C2": [
+    "Choose the system before assigning signs. Under the chemistry convention work done on the system is positive. Expansion against a positive external pressure gives negative pressure–volume work.",
+    "Check whether temperature and pressure are fixed. A negative reaction Gibbs energy then favours the written direction. It does not fix how quickly the reaction occurs.",
+    "Chemical potential measures how Gibbs energy changes as a small amount of one species is added at fixed temperature, pressure and other amounts. Its unit is energy per mole.",
+    "On a one-component pressure–temperature diagram a region has two intensive freedoms, a coexistence line has one and a triple point has none. State any extra constraints before using the phase rule.",
+    "Rate-law powers must come from data or a justified elementary step. In the Arrhenius plot use absolute temperature. A catalyst changes the available reaction pathway, not the equilibrium constant at a fixed temperature."
+  ],
+  "C3": [
+    "Compare half-reactions written in the same reduction convention. Multiplying a half-equation to cancel electrons does not multiply its electrode potential, which is measured per unit charge.",
+    "Write a dimensionless reaction quotient with activities. Use the logarithm base consistent with the coefficient. The familiar factor near 0.05916 V assumes 25 °C and a base-ten logarithm.",
+    "The two half-cells of a concentration cell can use the same electrode material. Their standard potentials cancel, while their unequal activities can still provide a driving force.",
+    "Resistance depends on geometry. Conductivity describes the solution under specified conditions. Equivalent and molar conductivity additionally require the concentration convention and compatible volume units.",
+    "A battery’s ampere-hour rating measures charge. A watt-hour estimate also needs a voltage. For a fuel cell, continued input of reactants matters even when the external circuit remains unchanged.",
+    "A local anodic region loses metal atoms as ions. A separate cathodic region accepts electrons. Identify the environment and both regions before predicting what a coating defect will do."
+  ],
+  "C4": [
+    "For a linear chain, follow the backbone through the repeat unit. One bond crosses each end. A side group stays attached to the backbone. For condensation routes, account for any small molecule lost when estimating repeat mass.",
+    "In an ion-exchange problem track charge equivalents as well as ion numbers. One calcium ion exchanges for two monovalent sodium ions. This can lower hardness while leaving dissolved ions in the water. The first two sections also cover material structure and reinforcement."
+  ],
+  "C5": [
+    "A blank supplies a baseline. Negative apparent absorbance may indicate a reference mismatch. Repeat the blank check before interpreting an unknown signal as a concentration.",
+    "UV–visible spectra often probe electronic transitions, infrared spectra molecular vibrations and NMR nuclear environments. A single peak seldom establishes a complete structure.",
+    "Measure a chromatographic spot from the original baseline and divide by the solvent-front distance from that same line. Compare retention only under matched conditions.",
+    "For independent repeats, averaging reduces random scatter of the mean. An unchanged calibration offset survives averaging. Write the uncertainty convention next to the result."
+  ]
+}
+

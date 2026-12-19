@@ -1,0 +1,672 @@
+{
+  "sections": [
+    [
+      "temp",
+      "path",
+      "h",
+      "entropy",
+      "reservoir",
+      "laws",
+      "free",
+      "spontaneous"
+    ],
+    [
+      "mu",
+      "move",
+      "act2",
+      "act",
+      "eq",
+      "dynamic",
+      "cat",
+      "free"
+    ],
+    [
+      "phase",
+      "rule",
+      "latent",
+      "move"
+    ],
+    [
+      "speed",
+      "rate",
+      "integrated",
+      "collision",
+      "steps",
+      "catalyst",
+      "cat",
+      "excess"
+    ]
+  ],
+  "language": [
+    "bengali",
+    "hindi",
+    "integrated"
+  ],
+  "items": {
+    "sci-C2-01": {
+      "sections": [
+        "temp"
+      ],
+      "feedback": []
+    },
+    "sci-C2-02": {
+      "sections": [
+        "path",
+        "h"
+      ],
+      "feedback": []
+    },
+    "sci-C2-03": {
+      "sections": [
+        "h",
+        "path"
+      ],
+      "feedback": []
+    },
+    "sci-C2-04": {
+      "sections": [
+        "h",
+        "path"
+      ],
+      "feedback": []
+    },
+    "sci-C2-05": {
+      "sections": [
+        "reservoir",
+        "entropy"
+      ],
+      "feedback": []
+    },
+    "sci-C2-06": {
+      "sections": [
+        "laws"
+      ],
+      "feedback": []
+    },
+    "sci-C2-07": {
+      "sections": [
+        "free"
+      ],
+      "feedback": []
+    },
+    "sci-C2-08": {
+      "sections": [
+        "free"
+      ],
+      "feedback": []
+    },
+    "sci-C2-09": {
+      "sections": [
+        "spontaneous",
+        "collision"
+      ],
+      "feedback": []
+    },
+    "sci-C2-10": {
+      "sections": [
+        "mu",
+        "move"
+      ],
+      "feedback": []
+    },
+    "sci-C2-11": {
+      "sections": [
+        "act2",
+        "eq"
+      ],
+      "feedback": []
+    },
+    "sci-C2-12": {
+      "sections": [
+        "eq",
+        "act"
+      ],
+      "feedback": []
+    },
+    "sci-C2-13": {
+      "sections": [
+        "free",
+        "act"
+      ],
+      "feedback": []
+    },
+    "sci-C2-14": {
+      "sections": [
+        "eq"
+      ],
+      "feedback": []
+    },
+    "sci-C2-15": {
+      "sections": [
+        "free",
+        "act"
+      ],
+      "feedback": [
+        "First predict the sign. The standard change is negative because K exceeds one. Keep the energy in joules until the final division. Substituting the rounded result into exp(−ΔᵣG°/RT) should return about 100."
+      ]
+    },
+    "sci-C2-16": {
+      "sections": [
+        "rule"
+      ],
+      "feedback": []
+    },
+    "sci-C2-17": {
+      "sections": [
+        "rule"
+      ],
+      "feedback": []
+    },
+    "sci-C2-18": {
+      "sections": [
+        "phase"
+      ],
+      "feedback": []
+    },
+    "sci-C2-19": {
+      "sections": [
+        "dynamic"
+      ],
+      "feedback": []
+    },
+    "sci-C2-20": {
+      "sections": [
+        "rate"
+      ],
+      "feedback": []
+    },
+    "sci-C2-21": {
+      "sections": [
+        "rate"
+      ],
+      "feedback": []
+    },
+    "sci-C2-22": {
+      "sections": [
+        "rate"
+      ],
+      "feedback": []
+    },
+    "sci-C2-23": {
+      "sections": [
+        "integrated"
+      ],
+      "feedback": []
+    },
+    "sci-C2-24": {
+      "sections": [
+        "integrated"
+      ],
+      "feedback": []
+    },
+    "sci-C2-25": {
+      "sections": [
+        "steps",
+        "rate"
+      ],
+      "feedback": []
+    },
+    "sci-C2-26": {
+      "sections": [
+        "collision"
+      ],
+      "feedback": []
+    },
+    "sci-C2-27": {
+      "sections": [
+        "collision"
+      ],
+      "feedback": [
+        "Put the colder reciprocal first in the final exponent. As a check, exchanging the two temperatures must invert the ratio of rate constants. Both temperatures must be in kelvin."
+      ]
+    },
+    "sci-C2-28": {
+      "sections": [
+        "cat",
+        "catalyst"
+      ],
+      "feedback": []
+    },
+    "sci-C-paper-01-03": {
+      "sections": [
+        "h"
+      ],
+      "feedback": []
+    },
+    "sci-C-paper-01-04": {
+      "sections": [
+        "act",
+        "free"
+      ],
+      "feedback": []
+    },
+    "sci-C-paper-01-14": {
+      "sections": [
+        "free",
+        "act"
+      ],
+      "feedback": [
+        "Use one energy unit throughout. The two minus signs on the entropy contribution make it positive. At 300 K it offsets only part of the enthalpy drop.",
+        "Write the line as a negative intercept plus a positive slope times T. It crosses zero once. State that the sign of the standard change applies to a mixture with Q equal to one.",
+        "Use the result from part a in joules with the given R. Exponentiating the positive value of ln K gives K above one. Check by taking its logarithm again."
+      ]
+    },
+    "sci-C-paper-02-03": {
+      "sections": [
+        "rate"
+      ],
+      "feedback": []
+    },
+    "sci-C-paper-02-04": {
+      "sections": [
+        "phase"
+      ],
+      "feedback": []
+    },
+    "sci-C-paper-02-11": {
+      "sections": [
+        "integrated"
+      ],
+      "feedback": [
+        "Integrate between the starting and final concentrations to get a logarithm of a ratio. Repeat with twice the starting amount and half of that new amount left. The ratio is still two when k is unchanged."
+      ]
+    },
+    "sci-C-paper-02-15": {
+      "sections": [
+        "rate"
+      ],
+      "feedback": [
+        "Compare each new run with the first. Changing both reactants in the same comparison would hide which exponent is responsible for the observed change.",
+        "The combined concentration factors are in M³. Dividing an M per second rate by M³ leaves inverse square molarity per second.",
+        "Check the prediction without k. Tripling A multiplies the rate by nine and halving B divides it by two. The new rate should be 4.5 times the starting rate."
+      ]
+    },
+    "sci-C-paper-03-03": {
+      "sections": [
+        "collision",
+        "temp"
+      ],
+      "feedback": []
+    },
+    "sci-C-paper-03-04": {
+      "sections": [
+        "rate"
+      ],
+      "feedback": []
+    },
+    "sci-C-paper-03-12": {
+      "sections": [
+        "path"
+      ],
+      "feedback": [
+        "Sketch two routes with the same start and finish. Give each route its own heat and work entries. The sums must agree, so a positive difference in one entry needs an equal negative difference in the other."
+      ]
+    },
+    "sci-C-paper-04-03": {
+      "sections": [
+        "free"
+      ],
+      "feedback": []
+    },
+    "sci-C-paper-04-04": {
+      "sections": [
+        "eq"
+      ],
+      "feedback": []
+    },
+    "sci-C-paper-04-14": {
+      "sections": [
+        "integrated"
+      ],
+      "feedback": [
+        "Use the fraction remaining, 0.40, inside the decay equation. Its logarithm is negative, so placing a minus sign before that logarithm gives a positive rate constant.",
+        "A fall to 40% takes longer than a fall to 50%. Check that your half-life is shorter than 15 minutes. Carry the unrounded k through the calculation.",
+        "There are three equal time intervals. Multiply the surviving fractions. A plot of ln(c/c₀) against time should start at zero and have constant negative slope."
+      ]
+    },
+    "sci-C-paper-05-03": {
+      "sections": [
+        "collision"
+      ],
+      "feedback": []
+    },
+    "sci-C-paper-05-04": {
+      "sections": [
+        "rule"
+      ],
+      "feedback": []
+    },
+    "sci-C-paper-05-11": {
+      "sections": [
+        "laws",
+        "entropy"
+      ],
+      "feedback": [
+        "Draw the system and its surroundings as two boxes. Write the entropy change in each with its own sign. A decrease inside the first box is allowed when the increase in the second is larger."
+      ]
+    },
+    "sci-C-paper-05-15": {
+      "sections": [
+        "act",
+        "eq",
+        "free"
+      ],
+      "feedback": [
+        "Start with products over reactants. A small value of Q compared with K means the ratio needs to increase. Producing B while consuming A does this.",
+        "Take the natural logarithm of the quotient divided by the equilibrium constant. Both are dimensionless. A negative result agrees with the predicted direction.",
+        "For ideal gases both activities contain the same total pressure factor. Cancel it and divide a whole mole fraction into five equal shares, one for A and four for B."
+      ]
+    },
+    "sci-C-paper-06-03": {
+      "sections": [
+        "path"
+      ],
+      "feedback": []
+    },
+    "sci-C-paper-06-04": {
+      "sections": [
+        "rule",
+        "phase"
+      ],
+      "feedback": []
+    },
+    "sci-C-paper-06-12": {
+      "sections": [
+        "rule",
+        "latent"
+      ],
+      "feedback": [
+        "Use a point on the liquid–vapour line away from the critical point. Fixing pressure selects a temperature there. A changing vapour fraction can absorb the supplied energy even at that fixed temperature."
+      ]
+    },
+    "sci-C-paper-06-14": {
+      "sections": [
+        "collision",
+        "catalyst",
+        "cat"
+      ],
+      "feedback": [
+        "Write one logarithmic equation for each temperature and subtract. The same prefactor cancels under the stated model. The colder temperature has the larger reciprocal.",
+        "The difference in reciprocals is 10 divided by the product of the two absolute temperatures. Dividing R ln 2 by this small number gives joules per mole.",
+        "Separate the temperature experiment from adding a catalyst. At one temperature a new route can accelerate both directions while leaving the equilibrium ratio unchanged."
+      ]
+    },
+    "sci-C-paper-07-03": {
+      "sections": [
+        "h"
+      ],
+      "feedback": []
+    },
+    "sci-C-paper-07-04": {
+      "sections": [
+        "entropy"
+      ],
+      "feedback": []
+    },
+    "sci-C-paper-07-12": {
+      "sections": [
+        "eq",
+        "cat"
+      ],
+      "feedback": [
+        "Imagine an expansion by a factor f greater than one. Each gas activity falls by that factor. Two powers of A in the denominator give a net factor of f in Q. The equilibrium constant stays fixed."
+      ]
+    },
+    "sci-C-paper-07-14": {
+      "sections": [
+        "eq",
+        "free",
+        "act2"
+      ],
+      "feedback": [
+        "Use the amount lost from A, then multiply by the product coefficient. The constant starting volume lets you perform the balance directly in concentration units.",
+        "Divide concentrations by the standard concentration before raising them to powers. K is only a little above one, so expect a small negative standard Gibbs change.",
+        "Immediately after dilution the amounts are still the same. Squaring the halved numerator concentration gives a quarter. Dividing by a halved denominator leaves half the old quotient."
+      ]
+    },
+    "sci-C-paper-08-03": {
+      "sections": [
+        "act2"
+      ],
+      "feedback": []
+    },
+    "sci-C-paper-08-04": {
+      "sections": [
+        "collision"
+      ],
+      "feedback": []
+    },
+    "sci-C-paper-08-15": {
+      "sections": [
+        "integrated",
+        "speed"
+      ],
+      "feedback": [
+        "The product kt is one at 50 minutes. A useful check is that the remaining concentration should be about 37 percent of the starting concentration.",
+        "Reaching one eighth takes three half-lives. Multiplying ln 2 divided by k by three gives the same time as the single logarithm.",
+        "Compare the slope magnitude at the starting point with that of the chord to 50 minutes. The curve flattens as A disappears, so the average consumption rate must be smaller."
+      ]
+    },
+    "sci-C-paper-09-03": {
+      "sections": [
+        "rate"
+      ],
+      "feedback": []
+    },
+    "sci-C-paper-09-04": {
+      "sections": [
+        "mu"
+      ],
+      "feedback": []
+    },
+    "sci-C-paper-09-11": {
+      "sections": [
+        "steps",
+        "rate"
+      ],
+      "feedback": [
+        "Count reactant particles for a single proposed event. Then count powers in the measured law. A difference suggests testing the mechanism and checking which concentrations were actually varied."
+      ]
+    },
+    "sci-C-paper-09-14": {
+      "sections": [
+        "mu",
+        "move",
+        "rule"
+      ],
+      "feedback": [
+        "For one pure substance at the same temperature and pressure, the stable phase has the smallest molar Gibbs energy. Check all three values before choosing.",
+        "Subtract the starting solid value from the final liquid value. Multiplying the per-mole drop by the amount gives a total in kilojoules.",
+        "A tie in chemical potential permits coexistence if no other phase is more stable. On a pressure–temperature map a line leaves one free choice and a triple point leaves none."
+      ]
+    },
+    "sci-C-paper-10-03": {
+      "sections": [
+        "phase"
+      ],
+      "feedback": []
+    },
+    "sci-C-paper-10-04": {
+      "sections": [
+        "speed"
+      ],
+      "feedback": []
+    },
+    "sci-C-paper-10-12": {
+      "sections": [
+        "free"
+      ],
+      "feedback": [
+        "Divide the inequality by the positive entropy change. State the range over which the enthalpy and entropy can be treated as constant. With a negative entropy change the inequality would reverse on division."
+      ]
+    },
+    "sci-C-paper-11-03": {
+      "sections": [
+        "act2",
+        "eq"
+      ],
+      "feedback": []
+    },
+    "sci-C-paper-11-04": {
+      "sections": [
+        "integrated"
+      ],
+      "feedback": []
+    },
+    "sci-C-paper-11-11": {
+      "sections": [
+        "mu",
+        "move"
+      ],
+      "feedback": [
+        "For a positive transfer, remove the small amount from the first phase and add the same amount to the second. Reversing the transfer changes the sign of dG. Only equal potentials remove both incentives."
+      ]
+    },
+    "sci-C-paper-11-14": {
+      "sections": [
+        "excess",
+        "integrated",
+        "rate"
+      ],
+      "feedback": [
+        "Multiply the two initial concentrations before using k. The litre and one mole unit cancel to leave a rate in moles per litre per second.",
+        "Treat the larger concentration as fixed temporarily. Multiplying it by k gives an inverse time, so ln 2 divided by that product has time units.",
+        "Apply the one-to-one consumption ratio. Compare the decrease in B with its own starting value. The 5% figure describes the change in B, and is not the exact error in the half-life."
+      ]
+    },
+    "sci-C-paper-12-03": {
+      "sections": [
+        "free"
+      ],
+      "feedback": []
+    },
+    "sci-C-paper-12-04": {
+      "sections": [
+        "integrated"
+      ],
+      "feedback": []
+    },
+    "sci-C-paper-12-15": {
+      "sections": [
+        "path",
+        "reservoir",
+        "laws"
+      ],
+      "feedback": [
+        "Heat arrives and work leaves. Subtract the work in the energy balance. For entropy use the full reversible heat input divided by the absolute temperature.",
+        "The reservoir supplies the heat, so its entropy change is negative. Its loss cancels the system gain at the same temperature.",
+        "Use the temperature of each body for its own entropy change. The colder reservoir gains more entropy than the hotter one loses although their exchanged energies match."
+      ]
+    }
+  },
+  "refs": {
+    "temp": {
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/1-1-temperature-and-thermal-equilibrium",
+      "title": "OpenStax · 1.1 · The zeroth law and thermal contact"
+    },
+    "path": {
+      "url": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Chem1_%28Lower%29/14%3A_Thermochemistry/14.02%3A_The_First_Law_of_Thermodynamics",
+      "title": "Chemistry LibreTexts · 14.2 · Internal energy, heat and work along a path"
+    },
+    "h": {
+      "url": "https://openstax.org/books/chemistry-2e/pages/5-3-enthalpy",
+      "title": "OpenStax · 5.3 · Enthalpy, expansion work and Hess’s law"
+    },
+    "entropy": {
+      "url": "https://openstax.org/books/chemistry-2e/pages/16-2-entropy",
+      "title": "OpenStax · 16.2 · Entropy and microstates"
+    },
+    "reservoir": {
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/4-6-entropy",
+      "title": "OpenStax · 4.6 · Heat transfer and the entropy of reservoirs"
+    },
+    "laws": {
+      "url": "https://openstax.org/books/chemistry-2e/pages/16-3-the-second-and-third-laws-of-thermodynamics",
+      "title": "OpenStax · 16.3 · Entropy balance and the perfect crystal"
+    },
+    "spontaneous": {
+      "url": "https://openstax.org/books/chemistry-2e/pages/16-1-spontaneity",
+      "title": "OpenStax · 16.1 · Why spontaneous changes can be slow"
+    },
+    "free": {
+      "url": "https://openstax.org/books/chemistry-2e/pages/16-4-free-energy",
+      "title": "OpenStax · 16.4 · Temperature, Gibbs energy, coupling and equilibrium"
+    },
+    "mu": {
+      "url": "https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Thermodynamics_and_Chemical_Equilibrium_%28Ellgen%29/14%3A_Chemical_Potential_-_Extending_the_Scope_of_the_Fundamental_Equation/14.03%3A_Partial_Molar_Quantities",
+      "title": "Chemistry LibreTexts · 14.3 · Chemical potential as a partial molar quantity"
+    },
+    "move": {
+      "url": "https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Physical_Chemistry_%28LibreTexts%29/24%3A_Solutions_I_-_Volatile_Solutes/24.03%3A_Chemical_Potential_of_Each_Component_Has_the_Same_Value_in_Each_Phase_in_Which_the_Component_Appears",
+      "title": "Chemistry LibreTexts · 24.3 · Equal chemical potentials in coexisting phases"
+    },
+    "act2": {
+      "url": "https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Thermodynamics_and_Chemical_Equilibrium_%28Ellgen%29/14%3A_Chemical_Potential_-_Extending_the_Scope_of_the_Fundamental_Equation/14.10%3A_Chemical_Activity",
+      "title": "Chemistry LibreTexts · 14.10 · Activities and reference states"
+    },
+    "act": {
+      "url": "https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Thermodynamics_and_Chemical_Equilibrium_%28Ellgen%29/15%3A_Chemical_Potential_Fugacity_Activity_and_Equilibrium/15.07%3A_Chemical_Potential_Activity_and_Equilibrium",
+      "title": "Chemistry LibreTexts · 15.7 · Chemical potential and the equilibrium constant"
+    },
+    "eq": {
+      "url": "https://openstax.org/books/chemistry-2e/pages/13-2-equilibrium-constants",
+      "title": "OpenStax · 13.2 · Building and combining reaction quotients"
+    },
+    "dynamic": {
+      "url": "https://openstax.org/books/chemistry-2e/pages/13-1-chemical-equilibria",
+      "title": "OpenStax · 13.1 · Forward and reverse rates at equilibrium"
+    },
+    "cat": {
+      "url": "https://openstax.org/books/chemistry-2e/pages/13-3-shifting-equilibria-le-chateliers-principle",
+      "title": "OpenStax · 13.3 · Pressure changes and catalysis at equilibrium"
+    },
+    "rule": {
+      "url": "https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/The_Live_Textbook_of_Physical_Chemistry_%28Peverati%29/12%3A_Phase_Equilibrium/12.02%3A_Gibbs_Phase_Rule",
+      "title": "Chemistry LibreTexts · 12.2 · Counting components and degrees of freedom"
+    },
+    "phase": {
+      "url": "https://openstax.org/books/chemistry-2e/pages/10-4-phase-diagrams",
+      "title": "OpenStax · 10.4 · Reading phase boundaries and endpoints"
+    },
+    "latent": {
+      "url": "https://openstax.org/books/chemistry-2e/pages/10-3-phase-transitions",
+      "title": "OpenStax · 10.3 · Why the temperature can stay constant"
+    },
+    "speed": {
+      "url": "https://openstax.org/books/chemistry-2e/pages/12-1-chemical-reaction-rates",
+      "title": "OpenStax · 12.1 · Relating rates through stoichiometry"
+    },
+    "rate": {
+      "url": "https://openstax.org/books/chemistry-2e/pages/12-3-rate-laws",
+      "title": "OpenStax · 12.3 · Initial rates, orders and units"
+    },
+    "integrated": {
+      "url": "https://openstax.org/books/chemistry-2e/pages/12-4-integrated-rate-laws",
+      "title": "OpenStax · 12.4 · Decay curves, linear plots and half-life"
+    },
+    "collision": {
+      "url": "https://openstax.org/books/chemistry-2e/pages/12-5-collision-theory",
+      "title": "OpenStax · 12.5 · The Arrhenius plot and activation energy"
+    },
+    "steps": {
+      "url": "https://openstax.org/books/chemistry-2e/pages/12-6-reaction-mechanisms",
+      "title": "OpenStax · 12.6 · Molecularity and intermediates"
+    },
+    "catalyst": {
+      "url": "https://openstax.org/books/chemistry-2e/pages/12-7-catalysis",
+      "title": "OpenStax · 12.7 · Comparing catalysed and uncatalysed paths"
+    },
+    "excess": {
+      "url": "https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Supplemental_Modules_%28Physical_and_Theoretical_Chemistry%29/Kinetics/02%3A_Reaction_Rates/2.08%3A_Second-Order_Reactions/2.8.01%3A_Pseudo-1st-order_reactions",
+      "title": "Chemistry LibreTexts · 2.8.1 · Approximation with one reactant in excess"
+    },
+    "bengali": {
+      "url": "https://www.wbnsou.ac.in/online_services/SLM/BDP/ECH-09-B-2.pdf#page=11",
+      "title": "WBNSOU · বাংলা · প্রথম ক্রম ও অর্ধজীবন · §6.3.1 · PDF 11"
+    },
+    "hindi": {
+      "url": "https://egyankosh.ac.in/bitstream/123456789/75959/3/Unit-13.pdf#page=32",
+      "title": "IGNOU · हिन्दी · अर्ध आयु · Fig. 13.12 · PDF 32"
+    }
+  }
+}

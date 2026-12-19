@@ -1,0 +1,90 @@
+[
+  [
+    [
+      "An older model assigns the same positive average energy to every vibration mode of a cavity. Why does an unlimited number of modes create a problem even in a finite box?",
+      "Imagine successive groups of allowed frequencies containing 1, 4, 9 and 16 modes. These are illustrative counts. At one energy unit per mode the running total grows from 1 to 5, 14 and 30. Adding infinitely many groups cannot give a finite answer. In Planck’s model the energy step hf grows with frequency f, so high-frequency modes are much harder to excite at fixed temperature."
+    ],
+    [
+      "Two identical strips have maximum photoelectron energies of 1.1 eV and 1.9 eV under different colours. Can we find the frequency difference without knowing the work function?",
+      "For the same clean surface write K₁ = hf₁ − φ and K₂ = hf₂ − φ. Subtract to cancel the shared escape energy φ. The frequency difference is 0.8 eV divided by h ≈ 4.14 × 10⁻¹⁵ eV s, or about 1.93 × 10¹⁴ Hz. Different surface coatings could invalidate the cancellation."
+    ],
+    [
+      "Two metals are illuminated by the same light. The stopping voltage is 0.7 V larger for metal A. Which metal binds the escaping electrons more strongly?",
+      "Photon energy is the same in both measurements. In the ideal model, the larger stopping voltage means that A’s fastest electrons have 0.7 eV more kinetic energy. They spent 0.7 eV less leaving the surface. Thus the work function of B is higher by 0.7 eV. This comparison assumes any contact potential has been corrected."
+    ],
+    [
+      "A weak ultraviolet line supplies 4.0 eV photons and a bright visible line supplies 2.0 eV photons. For a work function of 2.5 eV, what happens when both reach the same surface?",
+      "In the one-photon model test each line separately. The visible photons fall 0.5 eV short, while the ultraviolet photons can leave up to 1.5 eV for motion. The maximum is 1.5 eV even in the mixed beam. Adding the two photon energies would assume a different, multiphoton process."
+    ],
+    [
+      "An illustration shows an energy ladder in steps of hf = 0.30 eV. If an oscillator starts at step 2, can it absorb 0.45 eV and end on a single allowed step?",
+      "The change would be 0.45/0.30 = 1.5 steps. Adding 1.5 to the initial label 2 gives 3.5, which is absent. An energy increase of 0.60 eV would instead place it at step 4. This compares allowed energies only. It makes no claim about the probability of a particular transition."
+    ]
+  ],
+  [
+    [
+      "An instrument reports a Compton wavelength increase of 6.0 pm for a single scattering from a free electron initially at rest. Could an unusual angle explain this?",
+      "The factor 1 − cos θ can range only from 0 to 2. Multiplying by the electron Compton wavelength 2.426 pm gives a maximum increase of 4.852 pm. The reported 6.0 pm lies outside this range. Check the measurement or the assumed single-scattering model before trying to find an angle."
+    ],
+    [
+      "Do two incident wavelengths gain the same fraction when each scatters at the same angle from a resting electron?",
+      "Take a common Compton shift of 2 pm. For 20 pm incident light the change is 2/20 = 10%. For 100 pm radiation the same change is 2/100 = 2%. The shift formula depends on the angle and scatterer mass. Equal absolute changes therefore need not give equal fractional changes."
+    ],
+    [
+      "Two pulses of light carry equal total energy in vacuum. One pulse contains twice as many photons of half the frequency, all travelling in the same direction. Which has greater total momentum?",
+      "An individual photon carries p = h/λ = hf/c. Halving frequency halves that momentum. Doubling the count cancels the reduction. Equivalently a directed pulse of energy U has momentum U/c. For U = 3 μJ both pulses carry about 1 × 10⁻¹⁴ kg m/s. Oppositely directed photons would require vector addition."
+    ],
+    [
+      "A particle travels around an ideal ring of circumference 1.2 nm. Could a wave of wavelength 0.50 nm join smoothly onto itself after one turn?",
+      "The phase must return to its starting value modulo a whole number of cycles. Here 1.2/0.50 = 2.4 cycles, so the proposed wave cannot join. Three cycles would fit at λ = 1.2/3 = 0.40 nm. The corresponding momentum magnitude is 3h/(1.2 nm). A ring has no end walls at which to impose zero displacement."
+    ],
+    [
+      "A photon and an electron have the same 1 nm wavelength. How does the photon energy compare with the electron’s kinetic energy at this common momentum magnitude?",
+      "Both have p = h/λ ≈ 6.63 × 10⁻²⁵ kg m/s. The photon energy pc is about 1,240 eV. The electron speed p/mₑ is about 7.28 × 10⁵ m/s, well below light speed. Its kinetic energy p²/(2mₑ) is about 1.51 eV using mₑ = 9.11 × 10⁻³¹ kg and 1 eV ≈ 1.60 × 10⁻¹⁹ J. The momentum rules agree while the energy formulas differ."
+    ]
+  ],
+  [
+    [
+      "At one point in a one-dimensional model ψ = (3 + 4i)/√m, where m stands for metre. Can a probability density there exceed 1?",
+      "Multiply by the complex conjugate. The density is (3 − 4i)(3 + 4i) = 9 + 16 = 25 per metre. If the density is almost constant across 1 mm, the probability in that short interval is about 25 × 0.001 = 0.025. Density carries units. Only the integrated probability is constrained to the interval from 0 to 1."
+    ],
+    [
+      "Can a well-confined wave look smooth and satisfy both walls yet fail to have a single energy?",
+      "Try ψ = Cx(L − x) inside a box with zero potential. It vanishes at x = 0 and L. Its second derivative is the constant −2C. The Schrödinger equation for a single energy would require ℏ²C/m = ECx(L − x) at every interior point. A nonzero constant cannot match that varying expression for all x. The shape can be a superposition of energies."
+    ],
+    [
+      "Two possible energy outcomes in a box are E₁ = 2 eV and E₂ = 8 eV. A normalised state has coefficients 3/5 and 4i/5 in those two orthonormal energy states. What average should many measurements approach?",
+      "Square the magnitudes of the coefficients to get probabilities 9/25 and 16/25. Their sum is 1. Multiply each energy by its probability and add. The mean is (18 + 128)/25 = 5.84 eV. A single measurement still gives either 2 or 8 eV. The mean need not itself be an allowed level."
+    ],
+    [
+      "A proposed quantum state has Δx = 0.50 nm and Δp = 9.0 × 10⁻²⁶ kg m/s. Can the quoted spreads belong to the same state?",
+      "Convert 0.50 nm to 5.0 × 10⁻¹⁰ m. The uncertainty product is 4.5 × 10⁻³⁵ J s. Compare with ℏ/2 ≈ 5.27 × 10⁻³⁵ J s. The product is too small. If the two numbers really are standard deviations in one state, the report is inconsistent. Instrument display resolution alone would not be enough information."
+    ],
+    [
+      "Inside an infinite well the potential is raised everywhere from zero to a constant 3 eV. How does the first spectral gap change if the original ground energy was 1 eV?",
+      "In the original box the first two levels were 1 and 4 eV. Adding a constant to the potential adds that same constant times ψ to the left side of the stationary equation. The same shapes now have energies 4 and 7 eV. Subtract to get 3 eV again. The common energy shift left both wavefunctions unchanged. If only half the box were raised, the added term would depend on position and could no longer be absorbed into one constant energy shift."
+    ]
+  ],
+  [
+    [
+      "The measured magnetic quantum number has magnitude 2. What is the lowest possible principal quantum number and does this fix the sign of the projection?",
+      "The rule |mℓ| ≤ ℓ forces ℓ ≥ 2. Since ℓ can be at most n − 1, the smallest shell is n = 3, with ℓ = 2. The given magnitude allows both mℓ = +2 and −2. It supplies no spin information."
+    ],
+    [
+      "Within the n = 4 shell, how many different spatial orbitals have mℓ = 0?",
+      "List the allowed ℓ values first. They are 0, 1, 2 and 3. Every range from −ℓ through +ℓ includes zero once. Thus there are four orbitals matching the condition, one each in 4s, 4p, 4d and 4f. The two spin values would double the number of electron states."
+    ],
+    [
+      "A diagram places four electrons in a p subshell, all with the same spin projection. Could changing the magnetic labels make this allowed?",
+      "A p subshell has ℓ = 1 and only three spatial orbitals, with mℓ = −1, 0 and +1. With the spin fixed these give three distinct complete labels. A fourth electron must repeat one label unless its spin is reversed. At least one orbital must therefore contain an opposite-spin pair."
+    ],
+    [
+      "An electron is labelled n = 5, ℓ = 3, mℓ = 1. Which parts of its label would be lost if a table simply wrote 5f?",
+      "The numeral keeps n = 5 and f keeps ℓ = 3. The value mℓ = 1 disappears, leaving seven possible integers from −3 to +3. The original label already omitted spin. With two possible spin projections for every magnetic label, 5f alone represents 14 possible one-electron states."
+    ],
+    [
+      "For a filled d subshell, can the sum of the magnetic quantum numbers be nonzero?",
+      "The five allowed values −2, −1, 0, 1 and 2 each appear twice because opposite spins occupy each spatial orbital. Add them to obtain 2(−2 − 1 + 0 + 1 + 2) = 0. Removing one electron with mℓ = +2 would leave a sum of −2. The cancellation depends on which states are occupied."
+    ]
+  ]
+]

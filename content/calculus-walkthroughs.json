@@ -1,0 +1,150 @@
+[
+  [
+    [
+      "Can a rapidly oscillating signal settle to zero?",
+      "The signal x² cos(1/x) oscillates ever faster near zero. Since every cosine lies between −1 and 1, its height stays between −x² and x². Both boundaries tend to zero. By the squeeze theorem the signal tends to zero, even though cos(1/x) alone has no limit there."
+    ],
+    [
+      "Why might a calculator table give a false impression?",
+      "For x ≠ 0 let g(x) = sin(π/x). At x = 1/n for positive integers n the result is always 0. At x = 1/(2n + ½) it is always 1. Both input lists approach 0. The two output lists disagree, so even the right limit fails to exist."
+    ],
+    [
+      "What happens when a pricing rule rounds up?",
+      "Suppose each started hour costs ₹12, including the first. Just below 2 hours the charge is ₹24. At 2 hours it is still ₹24. Just above 2 hours it jumps to ₹36. The two sides disagree, and changing the charge only at 2 cannot join them."
+    ],
+    [
+      "Can the tangent be vertical at a continuous point?",
+      "For f(x) = ∛x the value and both limits at 0 equal 0. The slope from the origin to (h, ∛h) is ∛h/h = 1/(∛h)². Both signs of h give increasingly large positive slopes. The tangent is vertical. There is no finite derivative at 0."
+    ],
+    [
+      "How do you convert a slope into a physical rate?",
+      "A circular oil spot has area A = πr². When r = 5 cm the radius increases at 0.2 cm/s. Differentiate with respect to time, so dA/dt = 2πr dr/dt. The area grows at 2π cm²/s. The unit check is cm × cm/s."
+    ]
+  ],
+  [
+    [
+      "How is acceleration related to a second derivative?",
+      "A cart has position s(t) = 4t − t³/3 in metres for time t in seconds. Its velocity is 4 − t² and its acceleration is −2t. At t = 2 the cart is momentarily at rest, yet its acceleration is −4 m/s². The signs of velocity on either side confirm a reversal."
+    ],
+    [
+      "What pattern does the reciprocal follow?",
+      "Start with f = 1/x for x ≠ 0. Its derivatives begin −1/x², 2/x³, −6/x⁴. Each step multiplies by the negative of the current denominator power, then raises that power by one. Hence Dⁿf = (−1)ⁿn!/xⁿ⁺¹. At x = 2 the fourth derivative is 24/32 = 3/4."
+    ],
+    [
+      "Why is the middle term doubled in a second derivative?",
+      "Differentiate fg to get f′g + fg′. Differentiate each term again. The results f″g + f′g′ and f′g′ + fg″ both include f′g′. For f = ln x and g = x at x = 1, this gives −1 + 2 + 0 = 1."
+    ],
+    [
+      "Which term survives in a very high derivative at zero?",
+      "In D⁷(x⁵ cos x) at zero, fewer than five derivatives on x⁵ leave a factor x, while more than five give zero. Exactly five leave 5! = 120. The remaining two act on cos x and give −1 at zero. There are 21 choices of five positions, so the result is −2520."
+    ],
+    [
+      "How do repeated derivatives change a scaled wave?",
+      "Let y = sin(3x). Differentiating twice gives y″ = −9y. Repeat the pair twice more. Then D⁶y = (−9)³y = −729 sin(3x). The coefficient grows because each derivative also acts on 3x."
+    ],
+    [
+      "Can two methods check a product before you simplify?",
+      "Let y = (x − 1)²(x + 1)². Expansion gives x⁴ − 2x² + 1, so y″(1) = 12 − 4 = 8. By the product rule at 1 the first factor and its first derivative vanish. Its second derivative is 2 and the second factor is 4, again giving 8."
+    ]
+  ],
+  [
+    [
+      "Can a curve have a horizontal tangent when its endpoint heights differ?",
+      "On [−1, 2], f(x) = x² has endpoint values 1 and 4. Rolle’s equal-value condition fails. Direct differentiation still gives f′(0) = 0. The theorem gives a sufficient test, and a horizontal tangent may occur in other cases."
+    ],
+    [
+      "What if only the right endpoint is changed?",
+      "Use f(x) = x on [0, 1) and set f(1) = 0. Endpoints agree and f′ = 1 throughout the open interval. The left limit at 1 is 1, so continuity on the closed interval fails. That explains why no horizontal tangent is forced."
+    ],
+    [
+      "Can a single secant slope occur at two points?",
+      "For f(x) = x³ on [−1, 1] the secant slope is (1 − (−1))/2 = 1. Solve 3c² = 1. Both −1/√3 and 1/√3 lie inside the interval. The mean value theorem guarantees at least one match and allows both."
+    ],
+    [
+      "How can a derivative bound detect a faulty reading?",
+      "A differentiable sensor signal has |V′| ≤ 2 V/s throughout a 0.3 s interval and is continuous at the endpoints. Its change in magnitude cannot exceed 2 × 0.3 = 0.6 V by the mean value theorem. A reported 0.9 V jump calls the readings or the model into question."
+    ],
+    [
+      "Why can a strictly increasing smooth curve cross a level at most once?",
+      "Suppose x³ + x takes the same value at distinct a and b. Rolle’s theorem would give 3c² + 1 = 0 between them. A square is nonnegative, so this is impossible. The additional linear term keeps the derivative positive everywhere."
+    ],
+    [
+      "How can two temperature sensors agree on a rate ratio?",
+      "For 0 ≤ t ≤ 1 the readings in degrees Celsius are X(t) = 3t + 4 and Y(t) = eᵗ. Their changes are 3 and e − 1. Both functions are smooth, with X′ nonzero. The two-function mean value theorem gives Y′(c)/X′(c) = (e − 1)/3. Thus eᶜ = e − 1 and c = ln(e − 1) ≈ 0.541, inside the measured interval."
+    ]
+  ],
+  [
+    [
+      "What does changing the expansion centre do to a cubic?",
+      "Put h = x − 2. Then x³ = (2 + h)³ = 8 + 12h + 6h² + h³. These coefficients are the value, slope, second derivative divided by 2!, and third derivative divided by 3! at x = 2. No higher terms remain."
+    ],
+    [
+      "Can the first possible nonconstant term disappear?",
+      "Take cos x times cosh x. Here cosh x = (eˣ + e⁻ˣ)/2. Both functions are even. Through degree four their series are 1 − x²/2 + x⁴/24 and 1 + x²/2 + x⁴/24. The quadratic terms cancel in the product. The fourth-power coefficient is 1/24 + 1/24 − 1/4 = −1/6. Thus the first change from 1 is −x⁴/6."
+    ],
+    [
+      "Which derivative can you read straight from a coefficient?",
+      "Near zero a smooth function starts as 1 + 4x² − 3x⁴, with the rest of its Taylor terms of higher degree. The fourth coefficient equals f⁽⁴⁾(0)/4!. Multiply −3 by 24 to obtain −72."
+    ],
+    [
+      "Why can the first missing power matter more than a long decimal?",
+      "Approximate sin(0.1) by 0.1 − 0.1³/6 in radians. The next nonzero term has magnitude 0.1⁵/120 < 8.34 × 10⁻⁸. Alternating terms decrease here, so the exact value lies between the cubic and that cubic plus 0.1⁵/120."
+    ],
+    [
+      "How does a polynomial expose cancellation?",
+      "For small x, 1 − cos x starts with x²/2 − x⁴/24. Subtract x²/2 and divide by x⁴. The constant term left is −1/24 and higher powers tend to zero. This gives the limit of (1 − cos x − x²/2)/x⁴ without subtracting nearly equal decimals."
+    ],
+    [
+      "Would a three-term estimate at x = 0.8 meet an error tolerance of 0.1?",
+      "For f(x) = 1/(1 − x), truncating at 1 + x + x² leaves the exact remainder x³/(1 − x), as multiplication by 1 − x verifies. At x = 0.8 the approximation is 2.44 and the error is 2.56. This exceeds the allowed 0.1 even though the infinite series converges there."
+    ]
+  ],
+  [
+    [
+      "Where is the lowest point if the derivative is undefined?",
+      "Consider |x − 3| + 1 on [1, 5]. The derivative is −1 before 3 and +1 after 3. Check the corner and endpoints. At x = 1, 3 and 5 the values are 3, 1 and 3 respectively. The minimum occurs at the corner, and both endpoints share the maximum."
+    ],
+    [
+      "How can a minimum disappear on a half-open interval?",
+      "On 0 < x ≤ 2, the function x² increases. Its largest value is 4 at 2. Values approach 0, but 0 is outside the input set. Any proposed minimum at a positive x is beaten by using x/2. Thus 0 is a lower bound that is never attained."
+    ],
+    [
+      "How do units help with a design choice?",
+      "A line produces q hundreds of units each day, with 0 ≤ q ≤ 6. Net return in thousands of rupees is 12q − 2q² − 5. Complete the square to obtain 13 − 2(q − 3)². The best output is 300 units with return ₹13,000."
+    ],
+    [
+      "Which closed cylinder uses the least material for 250π cm³?",
+      "Ignore thickness and joins. From πr²h = 250π we obtain h = 250/r² for r > 0, with lengths in cm. The two ends and curved side need area A = 2πr² + 500π/r. Set A′ = 4πr − 500π/r² equal to zero. Then r³ = 125, so r = 5 and h = 10. The derivative changes from negative to positive there. The minimum area is 150π cm²."
+    ],
+    [
+      "Can an endpoint beat an interior peak?",
+      "For f(x) = x³ − 3x on [−2, 3], f′ = 3(x − 1)(x + 1). The derivative switches from positive to negative at −1, giving an interior local maximum of 2. Checking both endpoints and the other turning point gives −2, 18 and −2 respectively. The highest value is 18 at 3."
+    ],
+    [
+      "What changes when the answer must be a whole number?",
+      "A model gives benefit B(n) = 40 − (n − 4.3)² for an integer number of modules from 0 to 9. The continuous peak is at 4.3. Compare neighbours. B(4) = 39.91 and B(5) = 39.51. More distant integers reduce the value further, so choose four."
+    ]
+  ],
+  [
+    [
+      "How much movement is hidden by a zero integral?",
+      "A cart has velocity v(t) = t − 2 m/s for 0 ≤ t ≤ 4 s. The signed triangle from 0 to 2 contributes −2 m. From 2 to 4 it contributes +2 m. Displacement is zero. Integrating speed instead adds the magnitudes and gives 4 m of travel."
+    ],
+    [
+      "How do two moving bounds affect a rate?",
+      "Define F(t) = the integral of (1 + x²) dx, with lower bound t and upper bound 2t. The upper bound moves twice as fast as the lower bound. Multiply each endpoint height by the speed of that bound before subtracting. F′(t) = 2(1 + 4t²) − (1 + t²) = 1 + 7t²."
+    ],
+    [
+      "Can an infinite endpoint value give a finite area?",
+      "Integrate ln x from ε to 1 with ε positive. Using x ln x − x gives −1 − ε ln ε + ε. Write ε = e⁻ᵘ. As u grows, u e⁻ᵘ tends to zero. Thus the improper integral converges to −1. The geometric area is 1 because ln x is negative here."
+    ],
+    [
+      "How does a comparison avoid an awkward antiderivative?",
+      "For x ≥ 1 we have 0 ≤ 1/(x⁴ + x + 1) ≤ 1/x⁴. Integrating the upper function to R gives (1 − R⁻³)/3, which tends to 1/3. The smaller positive integral therefore converges and is at most 1/3. This bound does not give its exact value."
+    ],
+    [
+      "How do powers of a tangent reduce to a simpler integral?",
+      "Let Tₙ be the integral of tanⁿx from 0 to π/4 for integers n ≥ 0. For n ≥ 2, replace tan²x by sec²x − 1. The first term integrates by u = tan x from 0 to 1, giving 1/(n − 1). The second contributes −Tₙ₋₂. Starting from T₀ = π/4 gives T₂ = 1 − π/4 and T₄ = π/4 − 2/3."
+    ]
+  ]
+]

@@ -1,0 +1,158 @@
+[
+  [
+    [
+      "An energy diagram puts the valence edge at −5.1 eV and the conduction edge at −3.6 eV. Would choosing the valence edge as zero change the gap?",
+      "Moving upward means going to a less negative energy. Subtract the lower edge from the upper edge to obtain Eg = −3.6 − (−5.1) = 1.5 eV. Now add 5.1 eV to every level. The two edges become 0 and 1.5 eV. The gap is still 1.5 eV. Changing the zero of the scale moves both levels together and leaves the energy needed to cross between them unchanged."
+    ],
+    [
+      "A donor level lies 0.04 eV below the conduction edge of a material with a 1.2 eV gap. How do two possible routes into the conduction band compare?",
+      "Start by drawing the valence edge at 0 and the conduction edge at 1.2 eV. The donor level goes at 1.2 − 0.04 = 1.16 eV. An electron already on the donor needs only 0.04 eV to reach the upper band. From the valence edge the energy difference is 1.2 eV, thirty times larger. The smaller step belongs to the added donor state. The host band edges still lie 1.2 eV apart."
+    ],
+    [
+      "A sketch shows three crystals. A has a partly occupied band, B has a filled band separated from empty states by 0.9 eV, and C has the same arrangement with 6 eV separation. How would you label them in the simple band picture?",
+      "In A the next available states lie within the same band. That is the conducting case in this model. In B and C an electron near the filled edge needs extra energy to reach the next band. C requires 6/0.9 ≈ 6.7 times the energy of B, so B is the plausible semiconductor and C the insulator at ordinary temperatures. This comparison assumes similar crystals without extra conducting states. A gap alone cannot give the resistance in ohms."
+    ],
+    [
+      "In a neutral, nondegenerate crystal at thermal equilibrium, n exceeds p by 3 × 10¹⁰ cm⁻³ and nᵢ = 2 × 10¹⁰ cm⁻³. Is it accurate to neglect the holes when estimating n?",
+      "Measure both densities in units of 10¹⁰ cm⁻³. In these units n − p = 3, and thermal equilibrium gives np = 2² = 4. Substitute n = p + 3 to get p² + 3p − 4 = 0, or (p + 4)(p − 1) = 0. A density cannot be negative. Thus p = 1 and n = 4 in the chosen units. Ignoring holes gives 3 instead of 4, an underestimate of 1/4 or 25%."
+    ],
+    [
+      "Light adds 3 × 10¹⁰ electron–hole pairs per cm³ to an initially intrinsic sample with nᵢ = 10¹⁰ cm⁻³. Before they recombine, is np = nᵢ² still a valid check?",
+      "Initially n and p each equal 10¹⁰ cm⁻³. Add the same excess to each, giving n = p = 4 × 10¹⁰ cm⁻³. Their product is now 16 × 10²⁰ cm⁻⁶, sixteen times the equilibrium value at the same temperature. The added positive and negative charges balance, yet the population has been driven away from thermal equilibrium. Equal carrier counts by themselves do not prove equilibrium."
+    ],
+    [
+      "A film has 2 × 10¹⁵ available acceptor sites per cm³. Its area is 0.2 cm² and its thickness is 5 μm. If only 40% of the sites are ionised, how many fixed negative ions are present?",
+      "Convert the thickness to 5 × 10⁻⁴ cm because the density is per cubic centimetre. The film occupies 0.2 × 5 × 10⁻⁴ = 10⁻⁴ cm³. The total site count is therefore 2 × 10¹¹. Multiply by 0.40 to get 8 × 10¹⁰ negatively charged acceptor ions. The remaining sites are neutral in this model. The final answer is a count, so it has no per-volume unit."
+    ]
+  ],
+  [
+    [
+      "An electron mobility is quoted as 1,200 cm²/(V s). A calculation uses fields in V/m. What error would result from dividing the mobility by only 100?",
+      "One centimetre is 0.01 m. The mobility contains a squared length, so 1 cm² = 10⁻⁴ m². The correct value is 1,200 × 10⁻⁴ = 0.12 m²/(V s). Dividing by 100 instead gives 12 m²/(V s), one hundred times too large. Since drift speed at low field is mobility times field magnitude, the predicted speed would also be exaggerated a hundredfold."
+    ],
+    [
+      "A strip of fixed length has a uniform low field. Its average drift transit time is 12 μs. If the length doubles but the voltage across the strip stays the same, how long does the drift estimate become?",
+      "Let L be the original length. The field magnitude is V/L and the drift speed is μV/L. Dividing distance by speed gives a time L²/(μV). The longer strip gives twice the distance and half the speed at unchanged mobility. Its transit estimate is therefore 4 × 12 = 48 μs. This is a drift estimate for uniform conditions. Real carriers also move randomly."
+    ],
+    [
+      "Across an imaginary plane, 900 holes move right and 650 move left in 2 ns. What conventional current does this imbalance represent? Use q = 1.6 × 10⁻¹⁹ C.",
+      "Choose right as positive. Crossings in opposite directions cancel in the net count, leaving 900 − 650 = 250 holes moving right. Their net charge is 250q = 4 × 10⁻¹⁷ C. Divide by 2 × 10⁻⁹ s to obtain 2 × 10⁻⁸ A, or 20 nA to the right. Even if the two counts had matched, many individual crossings could still have occurred."
+    ],
+    [
+      "An electron density rises uniformly from 2 × 10¹⁶ to 5 × 10¹⁶ m⁻³ over 3 mm to the right. With diffusion coefficient D = 0.002 m²/s, what is the signed electron diffusion current density?",
+      "Count right as positive. The gradient is the density change per metre, (5 − 2) × 10¹⁶/0.003 = 10¹⁹ m⁻⁴. The electron particle flux is minus D times this gradient, or −2 × 10¹⁶ electrons per m² each second. Electrons carry −1.6 × 10⁻¹⁹ C each. The two negative signs give +0.0032 A/m². Electrons diffuse left while conventional current points right."
+    ],
+    [
+      "An abrupt p–n junction has four times as many fixed ionised donors per unit volume on the n side as acceptors on the p side. How is a total depletion width of 1.5 μm shared?",
+      "Sketch two adjacent strips with the same cross-sectional area. The positive and negative fixed charges balance, so density times width must match on the two sides. If the n-side width is w, the less densely doped p side must extend 4w. Then 5w = 1.5 μm, giving 0.30 μm on the n side and 1.20 μm on the p side. This uses uniform doping on each side and negligible mobile charge inside the depleted strips."
+    ],
+    [
+      "At one position, holes carry +6 A/m² by drift and −4 A/m² by diffusion. Electron drift and diffusion contribute +3 and −5 A/m². Does a zero terminal sum prove thermal equilibrium?",
+      "First add by carrier type. Holes contribute +2 A/m², while electrons contribute −2 A/m². The total vanishes, so a measurement of total current alone would miss the two opposing contributions. In thermal equilibrium in this simple junction model, drift balances diffusion separately for electrons and for holes. The supplied numbers fail that stronger test. A zero total is therefore insufficient evidence."
+    ]
+  ],
+  [
+    [
+      "Two ideal diodes have anodes held at 2 V and 3 V. Their cathodes meet at a node with 1 kΩ to zero. Which source supplies the resistor?",
+      "Try a node voltage of 2 V. The 3 V anode would then sit 1 V above its cathode, so that path could not stay off. Let the 3 V diode conduct instead. It fixes the node at 3 V and supplies 3 V/1 kΩ = 3 mA. The other diode sees 2 − 3 = −1 V, which supports the off assumption. The higher source alone feeds the resistor in this ideal model."
+    ],
+    [
+      "A source feeds a node through 2 kΩ. An ideal diode has its anode at the node and cathode at a 1 V reference that can absorb current. Sketch the result for source values −2, 0 and 5 V.",
+      "With the diode off, zero current means zero resistor drop, so the node follows the source. This works at −2 and 0 V because both are below the reference. At 5 V the off assumption would forward bias the diode. It now fixes the node at 1 V, with (5 − 1)/2 kΩ = 2 mA flowing into the reference. Draw a rising line up to 1 V and a horizontal line thereafter."
+    ],
+    [
+      "Two ordinary diodes share their cathodes, with their anodes at opposite ends of a series path. Why does the ideal path block either applied polarity?",
+      "Suppose 4 V is applied to the left end and 0 V to the right. A left-to-right current would pass from anode to cathode through the first device and from cathode to anode through the second. That second direction is blocked. Reversing the voltage exchanges the roles. The only current allowed by both ideal inequalities I ≥ 0 and −I ≥ 0 is zero. The model omits leakage and breakdown."
+    ],
+    [
+      "In the exponential diode model let Iₛ = 8 nA and ηVₜ = 25 mV. What voltage gives a forward current of only 8 nA? Why keep the minus one?",
+      "Divide I = Iₛ[exp(V/25 mV) − 1] by Iₛ. Here 1 = exp(V/25 mV) − 1, so the exponential must be 2. Taking the natural logarithm gives V = 25 ln 2 mV ≈ 17.3 mV. Dropping the minus one would instead predict zero volts. Substituting zero into the original model gives zero net current, revealing the error at this low current."
+    ],
+    [
+      "At V = −5ηVₜ a model diode has a saturation current of 12 nA. How close is its signed current to the reverse plateau before breakdown?",
+      "Use V/(ηVₜ) = −5. Since exp(−5) ≈ 0.00674, the current is 12(0.00674 − 1) nA ≈ −11.92 nA. The limiting value of this model at more negative voltage is −12 nA. The difference is about 0.081 nA, or 0.67% of the plateau magnitude. The small model current does not justify extrapolating through reverse breakdown."
+    ],
+    [
+      "Two identical forward junctions in series each have small-change resistance 12 Ω at the bias current. Their contacts add 6 Ω in total. What part of a 3 mV signal falls on the contacts?",
+      "The bias sets a local slope for each junction. For a small change the three series resistances add to 12 + 12 + 6 = 30 Ω. The current change is 0.003/30 = 0.0001 A. The contacts take 6 × 0.0001 V = 0.6 mV, one fifth of the signal. Each junction takes 1.2 mV. These are changes around a bias point, so adding a fixed forward drop to them would mix DC and signal quantities."
+    ]
+  ],
+  [
+    [
+      "A repeating source holds +6 V for 1 ms and −2 V for 3 ms. What means do ideal half-wave and full-wave rectifiers give across a resistor?",
+      "Use the duration of each level as its weight. The positive half-wave circuit gives +6 V for 1 ms and zero for the remaining 3 ms. Its mean is 6 × 1/4 = 1.5 V. A bridge turns the negative part to +2 V, giving (6 × 1 + 2 × 3)/4 = 3 V. The familiar sine-wave factors contain π because they average a sine. This signal uses rectangles instead."
+    ],
+    [
+      "An ideal full-wave rectified sine has a peak of 10 V. How much of its mean-square voltage comes from the varying part?",
+      "Split the voltage into its mean plus a variation whose own mean is zero. Squaring and averaging removes the cross term. Total mean square is (10/√2)² = 50 V². The steady part contributes (20/π)² ≈ 40.53 V². The varying part contributes 50 − 40.53 = 9.47 V², or about 3.08 V RMS. Subtracting the two RMS voltages directly would miss this square-law relation."
+    ],
+    [
+      "A bridge has two fixed 0.5 V drops in each conducting path. For a 2 V peak sine and an unfiltered resistor, during what fraction of a cycle can current flow?",
+      "Conduction requires the input magnitude to exceed 1 V. Divide by the peak to obtain |sin θ| > 1/2. In the first half-cycle the threshold crossings are at 30° and 150°. That leaves 120° of conduction. The negative half provides another 120°. Altogether current flows for 240°/360° = 2/3 of the cycle. The constant-drop model neglects the rounded turn-on of a real diode."
+    ],
+    [
+      "A centre-tapped source makes opposite end voltages +8 V and −8 V relative to the tap at one instant. With ideal diodes feeding a positive load node, what reverse voltage appears on the idle diode?",
+      "The positive end feeds the load node through its conducting diode, so the node is at +8 V. The idle diode has its cathode at that node and its anode at the opposite end, −8 V. Its signed voltage is −8 − 8 = −16 V. Thus the reverse magnitude is 16 V, twice the active half-winding peak if these are the extrema. The reference tap is at zero throughout."
+    ],
+    [
+      "An isolated reservoir capacitor starts at 10 V and discharges through a resistor for 5 ms. Its RC time constant is 20 ms. How close is a straight-line droop estimate?",
+      "For resistor discharge the current falls as the voltage falls. The exponential law gives V = 10 exp(−5/20) ≈ 7.79 V, a fall of 2.21 V. Holding the initial current constant would give a fall of 10 × 5/20 = 2.50 V. The line overestimates the fall by about 0.29 V. The interval here is a quarter of a time constant, long enough for the current change to matter."
+    ],
+    [
+      "A filtered rectifier supplies 30 mA continuously. Each 10 ms period includes a 1.5 ms recharge window. What average source current is needed during this window if the source is off for the rest?",
+      "At the end of each period the capacitor returns to its starting charge. The source must replace all the charge used by the load, 30 mA × 10 ms = 300 μC. It supplies that charge in only 1.5 ms, so its mean during conduction is 300 μC/1.5 ms = 200 mA. Of this, 30 mA serves the load and 170 mA on average replenishes the capacitor. The peak can exceed the window average."
+    ]
+  ],
+  [
+    [
+      "In a sketch both junctions sustain 4 V across a depleted layer. The layers are 0.08 μm and 0.8 μm wide. Which favours tunnelling, and why is this comparison only a clue?",
+      "Estimate average field magnitude by voltage divided by width. For the thin layer it is 4/0.08 = 50 V/μm. The thicker layer gives 5 V/μm. The higher field and short barrier in a heavily doped narrow junction favour tunnelling. In a wider region a carrier can gain energy before knocking another electron free, the avalanche mechanism. Average fields omit the actual field profile, so the two numbers alone cannot identify the mechanism conclusively."
+    ],
+    [
+      "A 5 V shunt regulator needs diode current between 2 and 20 mA. The source spans 8 to 11 V and load current spans 2 to 8 mA. What range of series resistance works in this model?",
+      "At 8 V and maximum load the series path must supply at least 8 + 2 = 10 mA. This requires R ≤ (8 − 5)/0.010 = 300 Ω. At 11 V and minimum load the series path must supply at most 2 + 20 = 22 mA. Thus R ≥ 6/0.022 ≈ 272.73 Ω. Intersect the two conditions. A value such as 280 Ω lies inside the interval. This calculation assumes a fixed clamp voltage and exact components."
+    ],
+    [
+      "For a regulating diode of local resistance 10 Ω behind a 490 Ω series resistor, how much of a small 0.25 V source change reaches the output with constant load current?",
+      "Separate the small changes from the steady currents. Because the load current stays fixed, the entire extra series current goes into the diode. That change sees 490 + 10 = 500 Ω, so ΔI = 0.25/500 = 0.5 mA. The output changes by 10 Ω × 0.5 mA = 5 mV. This is 2% of the source change. It assumes the bias stays in the same regulating region."
+    ],
+    [
+      "A load draws 2 mA more at fixed source voltage. The series resistor is 180 Ω and the regulating diode’s local resistance is 20 Ω. How is the extra current shared?",
+      "A fixed source is a fixed voltage for small changes. Both the 180 Ω path and the 20 Ω diode path therefore connect the output to fixed reference levels in the incremental model. Their parallel resistance is 180 × 20/200 = 18 Ω. The output falls by 2 mA × 18 Ω = 36 mV. Series current rises by 36 mV/180 Ω = 0.2 mA. Diode current falls by 36 mV/20 Ω = 1.8 mA. Together these changes free 2 mA for the load, provided regulation continues."
+    ],
+    [
+      "A model regulator has a dissipation allowance of 200 mW at 25 °C. The allowance falls by 2 mW per degree above 25 °C. At what temperature would a constant 130 mW just equal the allowance?",
+      "The available margin at 25 °C is 200 − 130 = 70 mW. Each additional degree uses 2 mW of that margin. The permitted increase in this linear example is 70/2 = 35 °C, so equality occurs at 60 °C. At 65 °C the model allows only 120 mW. A quoted room-temperature allowance therefore cannot be applied unchanged. These are hypothetical data for reading a graph."
+    ],
+    [
+      "A reverse-biased model diode and load share 6 V. The load draws 12 mA from a circuit whose 9 V source supplies 20 mA. Where does the input power go?",
+      "The source provides 9 × 20 = 180 mW. The series part drops 3 V at 20 mA, accounting for 60 mW. The load receives 6 × 12 = 72 mW. The diode takes the remaining 8 mA at 6 V, or 48 mW. Check the sum, 60 + 72 + 48 = 180 mW. Only 72/180 = 40% of the supplied power reaches the load even though the output voltage is steady."
+    ]
+  ],
+  [
+    [
+      "An LED carries 8 mA. One photon escapes on average for every five elementary charges passing through it. How many photons leave each second? Use q = 1.6 × 10⁻¹⁹ C.",
+      "Current is charge per second. Divide 0.008 C/s by the charge of one electron to get 5 × 10¹⁶ elementary charges each second. The escaping fraction is 1/5, so the outgoing photon rate is 10¹⁶ per second. This is a photon count per second. To turn it into optical watts, multiply by energy per photon in joules, which depends on the emission spectrum."
+    ],
+    [
+      "An LED receives 2.4 V at 15 mA and emits 9 mW of optical power. What fraction of the input energy leaves as light over ten seconds?",
+      "Electrical power is 2.4 × 15 = 36 mW. In ten seconds the input energy is 360 mJ and the emitted light carries 90 mJ. The fraction is 90/360 = 0.25, or 25%. With no net energy storage and no other useful output, the remaining 270 mJ becomes heat. This energy ratio compares joules, whereas a photon-per-electron ratio compares counts."
+    ],
+    [
+      "A pulsed LED emits 6 mW while on for 0.4 ms and no light for 1.6 ms. What optical energy reaches a detector in 1 s if it captures 5% of the light?",
+      "Each cycle lasts 2 ms, so 500 cycles fit in one second. The LED is on for one fifth of the time. Its mean emitted power is 6/5 = 1.2 mW, giving 1.2 mJ of light in one second. The detector receives 0.05 × 1.2 mJ = 0.060 mJ, or 60 μJ. This assumes the stated on-power is constant and the collection fraction is unchanged."
+    ],
+    [
+      "At 620 nm, each incident photon has about 3.2 × 10⁻¹⁹ J. If a photodiode collects one electron for 80% of incident photons, what responsivity follows?",
+      "Imagine one joule of light. It contains 1/(3.2 × 10⁻¹⁹) photons. Multiply by 0.8 and then by 1.6 × 10⁻¹⁹ C per collected electron to obtain 0.40 C per joule. Since 1 A/W = (1 C/s)/(1 J/s), this is 0.40 A/W. The result assumes no internal charge multiplication and ignores dark current. Fewer collected electrons per photon would lower the response."
+    ],
+    [
+      "An illuminated detector reads 18 μA. A filter transmitting one quarter of the light reduces the reading to 6 μA. Can we separate a constant background current without a dark reading?",
+      "Let S be the original light signal and B the unchanged background, in μA. The readings give S + B = 18 and S/4 + B = 6. Subtract to remove B. Then 3S/4 = 12, so S = 16 and B = 2 μA. Check the filtered case, 16/4 + 2 = 6. This method needs a linear detector and a filter that affects only the measured light."
+    ],
+    [
+      "A detector returns 2, 5, 8 and 10 μA at equal 5 μW steps in power beginning at zero. Can one constant responsivity describe all four exact readings?",
+      "Read the changes between neighbouring points to remove any constant dark contribution. The first two changes are 3 μA per 5 μW, or 0.6 A/W. The last is 2 μA per 5 μW, or 0.4 A/W. Continuing the first line would predict 11 μA at the last point, 1 μA above the reading. One linear rule therefore fails for these exact data. In an experiment, measurement uncertainty and the readout range would need checking before attributing this to the diode."
+    ]
+  ]
+]

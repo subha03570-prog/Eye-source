@@ -1,0 +1,90 @@
+[
+  [
+    [
+      "Charges +Q and +4Q are 30 cm apart. Where on the line between them could a positive test charge balance?",
+      "Call the distance from +Q to the test point x in cm. The fields point in opposite directions between like charges. Equal magnitudes require 1/x² = 4/(30 − x)² after cancelling the common factors. Both distances are positive, so 30 − x = 2x. The answer is 10 cm from +Q. Outside this interval the fields point the same way."
+    ],
+    [
+      "At one point two sources give perpendicular fields of 30 N/C east and 40 N/C north. How could a third field cancel both?",
+      "Add components before taking a magnitude. The total vector is (30,40) N/C with east and north positive. Cancellation needs (−30,−40) N/C, directed southwest. Its length is √(30² + 40²) = 50 N/C. A field of 70 N/C would result from adding the magnitudes as if the two arrows were parallel."
+    ],
+    [
+      "Two concentric Gaussian spheres give outward flux Φ₁ through the inner sphere and Φ₂ through the outer sphere, with ε₀Φ₁ = 7 nC and ε₀Φ₂ = 2 nC. What is the net charge in the layer between them?",
+      "The outer surface counts both the central region and the layer. Subtract the inner measurement using Gauss’s law. The layer contains 2 − 7 = −5 nC. Its inner boundary points towards the centre when viewed as a boundary of the layer. That reversed normal explains the subtraction. No assumption about uniform charge density is needed."
+    ],
+    [
+      "Potential drops from 12 V to 6 V between x = 0 and x = 3 cm. If the variation is linear, how much work does the field do on a −2 μC charge moving right by 1 cm?",
+      "The slope is −6/0.03 = −200 V/m. The field equals minus this slope, or +200 V/m. A negative charge feels force (−2 × 10⁻⁶) × 200 = −4 × 10⁻⁴ N. Over +0.01 m the work is −4 × 10⁻⁶ J. The negative sign means the field opposes the stated displacement."
+    ],
+    [
+      "A field has components (2x, −y, 0) in N/C when coordinates are in metres. Does the outward flux of a 2 m by 1 m by 1 m box starting at the origin agree with the local divergence?",
+      "Only the two positive x and y faces contribute. At x = 2 the field contributes 4 × 1 = 4 N m²/C. At y = 1 it contributes −1 × 2 = −2 N m²/C. The total is 2 N m²/C. The divergence is 2 − 1 = 1 N/(C m). Multiplying by the volume 2 m³ gives the same flux."
+    ]
+  ],
+  [
+    [
+      "Can a charged particle travel straight through nonzero perpendicular electric and magnetic fields?",
+      "Let a positive charge move east in an upward magnetic field of 0.020 T. The right-hand rule gives a southward magnetic force. A northward electric field of 600 V/m balances it when qE = qvB, so v = E/B = 30,000 m/s. For a negative charge both forces reverse together. The balance speed stays the same."
+    ],
+    [
+      "A pair of long parallel wires 12 cm apart carry currents of 1 A and 3 A in the same direction. At which point between them does the magnetic field vanish?",
+      "Curl the fingers of your right hand around each current. Between the wires the two contributions oppose. The field magnitude is proportional to I/r. With x measured in cm from the 1 A wire, set 1/x = 3/(12 − x). This gives x = 3 cm. The stronger current needs three times the distance to give the same field magnitude."
+    ],
+    [
+      "A particle circles in a uniform magnetic field. If its speed doubles without becoming relativistic, how does the time for one orbit change?",
+      "Balance the inward force for perpendicular entry. From |q|vB = mv²/r, radius r is proportional to v. The distance around the orbit doubles when speed doubles. Their ratio T = 2πr/v = 2πm/(|q|B) is unchanged. A faster particle therefore travels farther in the same time."
+    ],
+    [
+      "A closed box has a total magnetic flux of +12 μWb through five faces. Its sixth face has area 4 cm². What is the average outward field component there?",
+      "No net magnetic flux can leave the complete surface. The missing face must contribute −12 μWb. Divide by 4 × 10⁻⁴ m² to obtain −0.030 T. The minus sign means that the mean normal component points into the box. A tangential component cannot be recovered from these readings."
+    ],
+    [
+      "An ideal coaxial line has a steady 6 A in its centre and −6 A in its surrounding cylindrical return layer. Can the magnetic field be nonzero between the two conductors?",
+      "A circular path in the gap encloses just the central current. Cylindrical symmetry gives B(2πr) = μ₀ × 6. At r = 3 mm this is about 4.0 × 10⁻⁴ T using μ₀ ≈ 4π × 10⁻⁷ T m/A. Outside both conductors the enclosed current cancels. Only the assumed long, concentric geometry lets zero circulation imply zero field there."
+    ]
+  ],
+  [
+    [
+      "A single loop has flux 0, 6 and 0 mWb at 0, 2 and 5 ms, respectively. The graph is straight between readings. How can the average emf over 5 ms be zero?",
+      "Use the negative slope of flux versus time. During the first 2 ms the emf is −6/2 = −3 V. In the next 3 ms it is +6/3 = +2 V. Weight by time. The average is (−3 × 2 + 2 × 3)/5 = 0 V. Averaging just the two voltages would give the wrong result because the intervals differ."
+    ],
+    [
+      "Two equal single loops have opposite winding senses and share one series path. What happens if their magnetic fluxes change at 8 and 5 mWb/s in a common reference direction?",
+      "Choose the first winding as positive. The linked flux in this path is Φ₁ − Φ₂, so its rate is 8 − 5 = 3 mWb/s. Faraday’s minus sign gives −3 mV. If the changes were identical they would cancel. This arrangement responds to the difference between the two changes."
+    ],
+    [
+      "An ideal circular capacitor has plate radius R. During charging the displacement current over the entire gap is 12 mA. How much lies inside a concentric circle of radius R/3?",
+      "Assume the electric field changes uniformly over the plate and ignore the edge. The displacement current through any patch is ε₀ times the field’s rate of change times the patch area. The inner area fraction is (R/3)²/R² = 1/9. Thus 12/9 = 1.33 mA is enclosed. Using a radius ratio alone would give three times too much."
+    ],
+    [
+      "A simplified material region has current density 5 A/m² east and a displacement term 2 A/m² west. What does the local Maxwell–Ampère equation predict for the curl of B?",
+      "Use the microscopic form with east positive. The x component of J + ε₀∂E/∂t is 5 − 2 = 3 A/m². Multiply by μ₀ ≈ 4π × 10⁻⁷ T m/A to get about 3.77 × 10⁻⁶ T/m east. Curl measures local circulation per area. This result alone does not give the field B at that point."
+    ],
+    [
+      "A magnetic field perpendicular to a circular region of radius 2 cm grows uniformly at 3 T/s inside and is zero outside. Find the induced electric field magnitude on a circle of radius 6 cm.",
+      "Use the rotationally symmetric induced field. The larger circle encloses changing flux only over the smaller disc. Faraday’s law gives 2π(0.06)E = π(0.02)² × 3 in magnitude. Therefore E = 0.010 V/m. A changing inner flux produces circulation even along the outer path where the local magnetic field vanishes."
+    ]
+  ],
+  [
+    [
+      "A proposed vacuum wave travels along +z. Its electric field is (3,4,0) V/m at an instant. What magnetic components are required?",
+      "For a single plane wave, rotate the transverse electric vector through a right angle about the travel direction and divide by c. The rule is B = (ẑ × E)/c. Here it gives (−4,3,0)/c tesla. The dot product is (−12 + 12)/c = 0 and the z component of E × B is 25/c, positive as required."
+    ],
+    [
+      "Does reversing both the electric and magnetic arrows after half a cycle reverse the power flow?",
+      "The energy flow per area is S = (E × B)/μ₀. A half-cycle later a sinusoidal travelling wave has −E and −B at the same point. The two minus signs multiply to plus, so the direction remains unchanged. If both field magnitudes fall to half their peak values at another instant, the instantaneous power per area falls to one quarter of its peak."
+    ],
+    [
+      "How is the energy shared by the two fields in a plane wave in vacuum?",
+      "Electric energy per volume is ε₀E²/2 and magnetic energy per volume is B²/(2μ₀). Replace B by E/c and use 1/c² = μ₀ε₀. The magnetic expression becomes ε₀E²/2 as well. If the total instantaneous density is 12 nJ/m³, each field accounts for 6 nJ/m³. This equality relies on a single travelling plane wave."
+    ],
+    [
+      "A vacuum wave has electric amplitude 30 V/m. What average power crosses a 0.020 m² patch normal to its travel?",
+      "The instantaneous power per area is ε₀cE². For a sinusoid, the mean square is half the squared amplitude. With ε₀ = 8.85 × 10⁻¹² F/m and c = 3.0 × 10⁸ m/s, the average intensity is about 1.195 W/m². Multiply by the patch area to get about 0.0239 W or 23.9 mW. Using the peak field as an RMS reading doubles the answer."
+    ],
+    [
+      "An electric field is written as Eᵧ = E₀ cos(kx − ωt). Can the companion magnetic field of the same travelling wave use sin(kx − ωt) instead?",
+      "Set the phase kx − ωt to zero. The proposed pair has maximum E but zero B. A single plane wave in vacuum must have B = E/c in magnitude at every instant. The magnetic field must therefore use the same cosine, with the appropriate sign and direction. A zero average of each field over time does not justify a quarter-cycle delay."
+    ]
+  ]
+]

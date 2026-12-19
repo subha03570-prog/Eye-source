@@ -1,0 +1,700 @@
+{
+  "original": "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf",
+  "lessons": {
+    "IC1": [
+      "purpose",
+      "origins",
+      "meeting",
+      "president",
+      "dates",
+      "draft",
+      "debate",
+      "preamble",
+      "start",
+      "head",
+      "voters",
+      "equal",
+      "vote",
+      "ratify",
+      "basic",
+      "limits"
+    ],
+    "IC2": [
+      "equal",
+      "speech",
+      "restrict",
+      "school",
+      "labour",
+      "faith",
+      "enforce",
+      "high",
+      "remedies",
+      "excess",
+      "policy",
+      "health",
+      "duties"
+    ],
+    "IC3": [
+      "head",
+      "union",
+      "house",
+      "bill",
+      "consent",
+      "governor",
+      "advice",
+      "state",
+      "council",
+      "chambers",
+      "original",
+      "appeal",
+      "review",
+      "lists",
+      "defence",
+      "police",
+      "education",
+      "conflict",
+      "vote",
+      "ratify",
+      "basic"
+    ],
+    "IC4": [
+      "rural",
+      "village",
+      "urban",
+      "except",
+      "powers",
+      "city",
+      "eleven",
+      "twelve",
+      "eci",
+      "k",
+      "za",
+      "commission",
+      "recruit",
+      "audit",
+      "college"
+    ]
+  },
+  "language": {
+    "IC1": [
+      "meeting",
+      "preamble",
+      "start"
+    ],
+    "IC2": [
+      "equal",
+      "policy",
+      "health",
+      "duties"
+    ],
+    "IC3": [
+      "house"
+    ],
+    "IC4": [
+      "eci",
+      "k",
+      "za"
+    ]
+  },
+  "items": {
+    "hum-IC1-01": {
+      "sections": [
+        "meeting",
+        "dates",
+        "preamble",
+        "start"
+      ],
+      "check": "Read the event as well as the year. The first sitting opened the work. Independence, adoption and general commencement followed in that order."
+    },
+    "hum-IC1-02": {
+      "sections": [
+        "draft",
+        "president"
+      ],
+      "check": "Ask what each person chaired. Preparing a draft and presiding over the whole Assembly were separate responsibilities."
+    },
+    "hum-IC1-03": {
+      "sections": [
+        "purpose",
+        "house",
+        "voters"
+      ],
+      "check": "Imagine the election changes the representative for one seat. The next representative still occupies an office created under the same rules. That distinction explains continuity."
+    },
+    "hum-IC1-04": {
+      "sections": [
+        "preamble",
+        "start"
+      ],
+      "check": "Point to the date at the end of the Preamble. Now read “at once” in Article 394. That phrase explains why saying every provision waited until Republic Day loses precision."
+    },
+    "hum-IC1-05": {
+      "sections": [
+        "preamble",
+        "voters",
+        "equal"
+      ],
+      "check": "Build three links. The people supply authority, elections choose representatives, and constitutional safeguards restrict what those representatives may do."
+    },
+    "hum-IC1-06": {
+      "sections": [
+        "preamble",
+        "equal",
+        "jobs"
+      ],
+      "check": "Connect the barrier to opportunity and the treatment of the person to dignity. Article 16 becomes particularly relevant if the question concerns public employment. Check the facts before giving a conclusion."
+    },
+    "hum-IC1-07": {
+      "sections": [
+        "origins",
+        "debate",
+        "preamble",
+        "equal"
+      ],
+      "check": "Use the earlier provincial legislatures as an example of experience. Then give two changes, popular authority in the Preamble and limits on ordinary law in Article 13."
+    },
+    "hum-IC1-08": {
+      "sections": [
+        "preamble"
+      ],
+      "check": "Try the same council meeting three times. Who may speak? Who gets a turn? How do members treat someone who disagrees? Answering each question separately brings out three distinct ideals."
+    },
+    "hum-IC1-09": {
+      "sections": [
+        "vote",
+        "ratify",
+        "basic"
+      ],
+      "check": "Read the footnote on the second page of Article 368. Minerva Mills invalidated the change that tried to exclude review and make the power unlimited. Separate the voting procedure from the effect on a basic feature."
+    },
+    "hum-IC1-10": {
+      "sections": [
+        "president",
+        "draft",
+        "debate",
+        "preamble"
+      ],
+      "check": "Give each actor a verb. The committee drafted, the president chaired, the Assembly debated and adopted. Finish with the date of adoption."
+    },
+    "hum-IC2-01": {
+      "sections": [
+        "enforce",
+        "high"
+      ],
+      "check": "Underline the court named in the question. Article 32 puts enforcement of Part III before the Supreme Court. Article 226 gives High Courts a wider range of purposes."
+    },
+    "hum-IC2-02": {
+      "sections": [
+        "policy",
+        "duties"
+      ],
+      "check": "Look at the heading above Article 51A. The letter A after IV changes which Part you are reading and whose conduct it addresses."
+    },
+    "hum-IC2-03": {
+      "sections": [
+        "enforce",
+        "remedies"
+      ],
+      "check": "Identify what must be examined, the basis for custody. A court can test the detention. Naming the writ alone says nothing about whether custody is lawful."
+    },
+    "hum-IC2-04": {
+      "sections": [
+        "high",
+        "remedies"
+      ],
+      "check": "Separate a decision from its outcome. A public duty to decide can support an order to act even when the applicant may ultimately receive a refusal."
+    },
+    "hum-IC2-05": {
+      "sections": [
+        "equal",
+        "speech"
+      ],
+      "check": "Test the distinction with a visiting foreign national in India. Article 14 refers to persons. The freedoms in Article 19 expressly identify citizens. Read the holder before applying a protection."
+    },
+    "hum-IC2-06": {
+      "sections": [
+        "duties"
+      ],
+      "check": "Use an example with an observable action. Preserve the failed result and describe how another person can repeat the measurement. Explain why this practice supports inquiry."
+    },
+    "hum-IC2-07": {
+      "sections": [
+        "health",
+        "policy"
+      ],
+      "check": "Read the policy objective first and then Article 37. To argue that a particular benefit can be enforced, identify an independent statutory duty or right and show that its conditions apply."
+    },
+    "hum-IC2-08": {
+      "sections": [
+        "high",
+        "remedies",
+        "excess"
+      ],
+      "check": "Draw a line at the date of the order. In the first example, stop an excess still in progress. In the second, challenge the order already made. For the officeholder ask who has legal authority to occupy the post."
+    },
+    "hum-IC2-09": {
+      "sections": [
+        "school",
+        "duties"
+      ],
+      "check": "Write the same age range beside two actors. The State provides education under Article 21A. A parent or guardian who is a citizen provides an opportunity under Article 51A(k). Compare their roles explicitly."
+    },
+    "hum-IC2-10": {
+      "sections": [
+        "labour",
+        "speech",
+        "restrict",
+        "faith"
+      ],
+      "check": "Give a boundary with each answer. Check compulsory service for public purposes under Article 23(2), the grounds in Article 19(2) and the religious or linguistic basis in Article 30(1)."
+    },
+    "hum-IC3-01": {
+      "sections": [
+        "union",
+        "house"
+      ],
+      "check": "Follow the name House of the People in Article 75(3). That is the Lok Sabha. The person appointing ministers and the House holding them collectively responsible have different roles."
+    },
+    "hum-IC3-02": {
+      "sections": [
+        "police",
+        "defence",
+        "money"
+      ],
+      "check": "Locate police in List II and follow its reference to List I entry 2A. The exception explains why the question asks where the subject ordinarily belongs."
+    },
+    "hum-IC3-03": {
+      "sections": [
+        "house"
+      ],
+      "check": "Check the wording. A question about the two Houses needs two names. A question about the composition of Parliament also calls for the President."
+    },
+    "hum-IC3-04": {
+      "sections": [
+        "original",
+        "appeal"
+      ],
+      "check": "Trace the first step of each route. Under Article 131, check the parties and the legal right in dispute. For Article 133, identify a prior High Court decision and the certificate required for a civil appeal."
+    },
+    "hum-IC3-05": {
+      "sections": [
+        "advice",
+        "state"
+      ],
+      "check": "Use three verbs. The Governor appoints, a Council headed by the Chief Minister advises subject to exceptions, and the Council answers collectively to the Assembly."
+    },
+    "hum-IC3-06": {
+      "sections": [
+        "council",
+        "chambers"
+      ],
+      "check": "Read Article 168 across the page break. Compare the wording for one House and two Houses. The Governor remains part of the legislature in both arrangements."
+    },
+    "hum-IC3-07": {
+      "sections": [
+        "vote"
+      ],
+      "check": "A majority of 150 starts at 76. Divide 120 by three, then double 40. The higher requirement controls, so moving one no vote to yes would meet both if 120 still vote."
+    },
+    "hum-IC3-08": {
+      "sections": [
+        "bill",
+        "consent",
+        "equal",
+        "review"
+      ],
+      "check": "Follow one ordinary Union bill through proposal, agreement, assent, implementation and a constitutional challenge. A court tests legality. A personal preference for a different policy gives no constitutional ground by itself."
+    },
+    "hum-IC3-09": {
+      "sections": [
+        "lists",
+        "conflict"
+      ],
+      "check": "Start with competence and actual conflict. For the State exception check reservation and presidential assent, then say where the State law prevails and why later parliamentary legislation still matters."
+    },
+    "hum-IC3-10": {
+      "sections": [
+        "lists",
+        "defence",
+        "police",
+        "education"
+      ],
+      "check": "Check each clause against its entry. Police points back to Union entry 2A. Education points to Union entries 63 to 66. Those cross-references explain why sorting a whole file by its heading would be unsafe."
+    },
+    "hum-IC4-01": {
+      "sections": [
+        "za",
+        "k"
+      ],
+      "check": "Follow the cross-reference in Article 243ZA to Article 243K. It identifies the State Election Commission even when the polling place is in a large city."
+    },
+    "hum-IC4-02": {
+      "sections": [
+        "rural",
+        "urban"
+      ],
+      "check": "Compare the two amendment footnotes. Both Acts are dated 1992. The Panchayat provisions took effect on 24 April 1993 and the municipal provisions on 1 June 1993."
+    },
+    "hum-IC4-03": {
+      "sections": [
+        "rural",
+        "village"
+      ],
+      "check": "Think of a registered village voter who has never contested an election. The roll can make the person a Gram Sabha member without giving them an elected seat."
+    },
+    "hum-IC4-04": {
+      "sections": [
+        "urban",
+        "except"
+      ],
+      "check": "Look for the change from rural to urban for the first body and a larger urban area for the second. The notified classification matters. Article 243Q also provides an industrial township exception."
+    },
+    "hum-IC4-05": {
+      "sections": [
+        "rural"
+      ],
+      "check": "Try the boundary at exactly twenty lakh. The State may omit the middle tier under the population condition. It still has the option to keep it."
+    },
+    "hum-IC4-06": {
+      "sections": [
+        "commission",
+        "recruit",
+        "eci"
+      ],
+      "check": "Find the name of the appointing or examining body on the recruitment notice. An office filled through an examination calls for a different process from choosing a political representative."
+    },
+    "hum-IC4-07": {
+      "sections": [
+        "fund",
+        "spending",
+        "audit"
+      ],
+      "check": "Ask two questions. Who gives authority to withdraw funds through appropriation? Who reports on public accounts? The audit helps the legislature scrutinise spending."
+    },
+    "hum-IC4-08": {
+      "sections": [
+        "eci",
+        "k",
+        "za"
+      ],
+      "check": "Keep the polling place fixed and change the office. A vote for a State legislator still belongs with Article 324. A vote for a Panchayat representative moves to Article 243K."
+    },
+    "hum-IC4-09": {
+      "sections": [
+        "city",
+        "twelve"
+      ],
+      "check": "Use a short log of dates and missed streets. Check the service provider before contacting the ward. Compare collections in the next month with the requested interval using the same streets."
+    },
+    "hum-IC4-10": {
+      "sections": [
+        "eleven",
+        "twelve",
+        "powers",
+        "city"
+      ],
+      "check": "Match each schedule to its enabling Article. Then look for the State law and assignment of responsibility. A subject heading cannot tell you which office maintains a specific drain."
+    },
+    "hum-IC-mock-01-01": {
+      "sections": [
+        "meeting",
+        "dates",
+        "draft",
+        "preamble",
+        "start"
+      ],
+      "check": "Draw four rows for 1946, 1947, 1949 and 1950. Put independence and the formation of the Drafting Committee on separate dates in 1947. Add who prepared the draft and who adopted it."
+    },
+    "hum-IC-mock-01-02": {
+      "sections": [
+        "duties",
+        "health",
+        "policy",
+        "enforce"
+      ],
+      "check": "Label the citizen, the State and the person claiming a right. Link each to the relevant provision. Explain why Article 37 makes identifying an independent enforceable right important."
+    },
+    "hum-IC-mock-01-03": {
+      "sections": [
+        "union",
+        "advice",
+        "state"
+      ],
+      "check": "Make a Union column and a State column. Pair each formal head with the minister leading the Council, then name the elected chamber whose confidence the Council needs."
+    },
+    "hum-IC-mock-01-04": {
+      "sections": [
+        "za",
+        "recruit",
+        "audit"
+      ],
+      "check": "Use the task as the clue. Organising a local vote, examining applicants and scrutinising accounts require different powers. Check the recruitment notice before naming the agency for a particular job."
+    },
+    "hum-IC-mock-01-05": {
+      "sections": [
+        "vote",
+        "ratify",
+        "basic"
+      ],
+      "check": "Request both vote totals in each House. A change to a Seventh Schedule list also needs resolutions from at least half the State legislatures before presentation for assent. The President must assent to a duly passed bill. Basic structure review remains possible."
+    }
+  },
+  "refs": {
+    "meeting": {
+      "url": "https://sansad.in/uploads/const_Assmbly_Debates_Volume1_9_December1946_2b303d1b90.pdf?updated_at=2022-09-15T05%3A56%3A18.786Z#page=1",
+      "title": "Constituent Assembly · First sitting and temporary chair · PDF 1"
+    },
+    "president": {
+      "url": "https://sansad.in/uploads/const_Assmbly_Debates_Volume1_11_December1946_4c7e7695a9.pdf?updated_at=2022-09-15T05%3A56%3A18.802Z#page=2",
+      "title": "Constituent Assembly · 11 December 1946 · election of the Assembly chair · PDF 2"
+    },
+    "dates": {
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1489909&lang=2&reg=3",
+      "title": "PIB · Independence, drafting and adoption · paragraphs 41–42"
+    },
+    "draft": {
+      "url": "https://nja.gov.in/Concluded_Programmes/2018-19/SE-05_2019_PPTs/5.An%20overview%20%26%20architecture%20of%20Indian%20Constitutional%20Arrangements.pdf#page=9",
+      "title": "National Judicial Academy · Formation of the Drafting Committee · PDF 9"
+    },
+    "origins": {
+      "url": "https://ncert.nic.in/textbook/pdf/keps201.pdf#page=15",
+      "title": "NCERT · Provincial legislatures and the 1935 Act · PDF 15"
+    },
+    "debate": {
+      "url": "https://ncert.nic.in/textbook/pdf/keps201.pdf#page=18",
+      "title": "NCERT · Committee work and debate · PDF 18"
+    },
+    "purpose": {
+      "url": "https://ncert.nic.in/textbook/pdf/keps201.pdf#page=3",
+      "title": "NCERT · Why a community needs common rules · PDF 3"
+    },
+    "basic": {
+      "url": "https://api.sci.gov.in/supremecourt/2013/21321/21321_2013_32_1501_28728_Judgement_20-Jul-2021.pdf#page=46",
+      "title": "Supreme Court · Amending power and basic structure · paragraph 36 and preceding discussion · PDF 46"
+    },
+    "limits": {
+      "url": "https://ncert.nic.in/textbook/pdf/keps209.pdf#page=17",
+      "title": "NCERT · Basic structure in context · PDF 17"
+    },
+    "review": {
+      "url": "https://ncert.nic.in/textbook/pdf/keps206.pdf#page=16",
+      "title": "NCERT · Judicial review and constitutional limits · PDF 16"
+    },
+    "remedies": {
+      "url": "https://ncert.nic.in/textbook/pdf/keps202.pdf#page=16",
+      "title": "NCERT · How the five writs differ · PDF 16"
+    },
+    "excess": {
+      "url": "https://api.sci.gov.in/supremecourt/2008/16520/16520_2008_11_1502_16692_Judgement_12-Sep-2019.pdf#page=20",
+      "title": "Supreme Court · Certiorari and jurisdictional error · PDF 20"
+    },
+    "college": {
+      "url": "https://makautexam.net/aicte_details/Syllabusnep/sem126.pdf#page=38",
+      "title": "MAKAUT · Mandatory assessment · compare the table and decision paragraph · PDF 38"
+    },
+    "preamble": {
+      "url": "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=32",
+      "title": "Constitution of India · Preamble and the 42nd Amendment · PDF 32"
+    },
+    "start": {
+      "url": "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=283",
+      "title": "Constitution of India · Article 394 · commencement · PDF 283"
+    },
+    "equal": {
+      "url": "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=37",
+      "title": "Constitution of India · Articles 13–14 · laws and equality · PDF 37"
+    },
+    "jobs": {
+      "url": "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=39",
+      "title": "Constitution of India · Article 16 · public employment · PDF 39"
+    },
+    "speech": {
+      "url": "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=40",
+      "title": "Constitution of India · Article 19(1) · citizens and expression · PDF 40"
+    },
+    "restrict": {
+      "url": "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=41",
+      "title": "Constitution of India · Article 19(2) · grounds for restricting speech · PDF 41"
+    },
+    "school": {
+      "url": "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=42",
+      "title": "Constitution of India · Articles 21 and 21A · liberty and education · PDF 42"
+    },
+    "labour": {
+      "url": "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=45",
+      "title": "Constitution of India · Articles 23–25 · exploitation, public service and religious freedom · PDF 45"
+    },
+    "faith": {
+      "url": "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=46",
+      "title": "Constitution of India · Articles 26–30 · religious, cultural and educational rights · PDF 46"
+    },
+    "enforce": {
+      "url": "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=50",
+      "title": "Constitution of India · Article 32 · Supreme Court remedies · PDF 50"
+    },
+    "policy": {
+      "url": "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=52",
+      "title": "Constitution of India · Article 37 · status of Directive Principles · PDF 52"
+    },
+    "health": {
+      "url": "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=54",
+      "title": "Constitution of India · Articles 47 and 48A · nutrition and the environment · PDF 54"
+    },
+    "duties": {
+      "url": "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=56",
+      "title": "Constitution of India · Article 51A · citizen duties · PDF 56"
+    },
+    "head": {
+      "url": "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=57",
+      "title": "Constitution of India · Articles 52–54 · President and election · PDF 57"
+    },
+    "union": {
+      "url": "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=65",
+      "title": "Constitution of India · Articles 74–75 · Union ministers and responsibility · PDF 65"
+    },
+    "house": {
+      "url": "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=67",
+      "title": "Constitution of India · Article 79 · Parliament and its Houses · PDF 67"
+    },
+    "bill": {
+      "url": "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=79",
+      "title": "Constitution of India · Article 107 · introducing and passing bills · PDF 79"
+    },
+    "consent": {
+      "url": "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=82",
+      "title": "Constitution of India · Article 111 · assent to bills · PDF 82"
+    },
+    "fund": {
+      "url": "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=84",
+      "title": "Constitution of India · Article 114 · Union appropriations · PDF 84"
+    },
+    "original": {
+      "url": "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=92",
+      "title": "Constitution of India · Article 131 · original jurisdiction · PDF 92"
+    },
+    "appeal": {
+      "url": "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=93",
+      "title": "Constitution of India · Article 133 · civil appeals · PDF 93"
+    },
+    "audit": {
+      "url": "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=100",
+      "title": "Constitution of India · Articles 149–151 · audit responsibilities and reports · PDF 100"
+    },
+    "governor": {
+      "url": "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=101",
+      "title": "Constitution of India · Articles 153–154 · Governor and executive power · PDF 101"
+    },
+    "advice": {
+      "url": "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=103",
+      "title": "Constitution of India · Articles 163–164 · State ministers and discretion · PDF 103"
+    },
+    "state": {
+      "url": "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=104",
+      "title": "Constitution of India · Article 164(2) · responsibility to the Assembly · PDF 104"
+    },
+    "council": {
+      "url": "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=106",
+      "title": "Constitution of India · Article 168 · composition of a State legislature · PDF 106"
+    },
+    "chambers": {
+      "url": "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=107",
+      "title": "Constitution of India · Article 168 · one or two Houses · PDF 107"
+    },
+    "spending": {
+      "url": "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=124",
+      "title": "Constitution of India · Article 204 · State appropriations · PDF 124"
+    },
+    "high": {
+      "url": "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=135",
+      "title": "Constitution of India · Article 226 · High Court writs · PDF 135"
+    },
+    "rural": {
+      "url": "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=150",
+      "title": "Constitution of India · Articles 243–243C · village body, tiers and 73rd Amendment · PDF 150"
+    },
+    "village": {
+      "url": "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=151",
+      "title": "Constitution of India · Article 243C · elected seats in Panchayats · PDF 151"
+    },
+    "powers": {
+      "url": "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=154",
+      "title": "Constitution of India · Article 243G · powers of Panchayats · PDF 154"
+    },
+    "k": {
+      "url": "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=155",
+      "title": "Constitution of India · Article 243K · Panchayat elections · PDF 155"
+    },
+    "urban": {
+      "url": "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=158",
+      "title": "Constitution of India · Articles 243P–243Q · municipalities and 74th Amendment · PDF 158"
+    },
+    "city": {
+      "url": "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=162",
+      "title": "Constitution of India · Article 243W · municipal powers · PDF 162"
+    },
+    "za": {
+      "url": "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=164",
+      "title": "Constitution of India · Article 243ZA · municipal elections · PDF 164"
+    },
+    "lists": {
+      "url": "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=176",
+      "title": "Constitution of India · Article 246 · legislative competence · PDF 176"
+    },
+    "conflict": {
+      "url": "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=179",
+      "title": "Constitution of India · Article 254 · conflicting laws and the assent exception · PDF 179"
+    },
+    "commission": {
+      "url": "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=208",
+      "title": "Constitution of India · Article 315 · Public Service Commissions · PDF 208"
+    },
+    "recruit": {
+      "url": "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=211",
+      "title": "Constitution of India · Article 320 · examinations and advice · PDF 211"
+    },
+    "eci": {
+      "url": "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=217",
+      "title": "Constitution of India · Article 324 · Election Commission of India · PDF 217"
+    },
+    "voters": {
+      "url": "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=218",
+      "title": "Constitution of India · Article 326 · adult suffrage · PDF 218"
+    },
+    "vote": {
+      "url": "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=259",
+      "title": "Constitution of India · Article 368(2) · two majorities in each House · PDF 259"
+    },
+    "ratify": {
+      "url": "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=260",
+      "title": "Constitution of India · Article 368 · State ratification and the Minerva Mills footnote · PDF 260"
+    },
+    "defence": {
+      "url": "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=341",
+      "title": "Constitution of India · Union List · defence and entry 2A · PDF 341"
+    },
+    "money": {
+      "url": "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=343",
+      "title": "Constitution of India · Union List · currency · PDF 343"
+    },
+    "police": {
+      "url": "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=348",
+      "title": "Constitution of India · State List · police and the Union exception · PDF 348"
+    },
+    "education": {
+      "url": "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=354",
+      "title": "Constitution of India · Concurrent List · education and exceptions · PDF 354"
+    },
+    "eleven": {
+      "url": "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=380",
+      "title": "Constitution of India · Eleventh Schedule · Panchayat subjects · PDF 380"
+    },
+    "twelve": {
+      "url": "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=381",
+      "title": "Constitution of India · Twelfth Schedule · municipal subjects · PDF 381"
+    },
+    "except": {
+      "url": "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=159",
+      "title": "Constitution of India · Article 243Q · industrial township exception · PDF 159"
+    }
+  }
+}

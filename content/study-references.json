@@ -1,0 +1,190 @@
+{
+  "M1": {
+    "title": "OpenStax · 5.1 Double Integrals over Rectangular Regions",
+    "url": "https://openstax.org/books/calculus-volume-3/pages/5-1-double-integrals-over-rectangular-regions"
+  },
+  "M2": {
+    "title": "OpenStax · 5.2 Double Integrals over General Regions",
+    "url": "https://openstax.org/books/calculus-volume-3/pages/5-2-double-integrals-over-general-regions"
+  },
+  "M3": {
+    "title": "OpenStax · 5.3 Double Integrals in Polar Coordinates",
+    "url": "https://openstax.org/books/calculus-volume-3/pages/5-3-double-integrals-in-polar-coordinates"
+  },
+  "M4": {
+    "title": "OpenStax · 5.4 Triple Integrals",
+    "url": "https://openstax.org/books/calculus-volume-3/pages/5-4-triple-integrals"
+  },
+  "M5": {
+    "title": "OpenStax · 5.5 Triple Integrals in Cylindrical and Spherical Coordinates",
+    "url": "https://openstax.org/books/calculus-volume-3/pages/5-5-triple-integrals-in-cylindrical-and-spherical-coordinates"
+  },
+  "M6": {
+    "title": "OpenStax · 5.6 Calculating Centers of Mass and Moments of Inertia",
+    "url": "https://openstax.org/books/calculus-volume-3/pages/5-6-calculating-centers-of-mass-and-moments-of-inertia"
+  },
+  "prism": {
+    "title": "IIT Kanpur · Prism geometry and minimum deviation, pp. 16–20",
+    "url": "https://www.iitk.ac.in/phy/data/Manual-PHY-111A-2025-26-1.pdf#page=16"
+  },
+  "dispersion": {
+    "title": "OpenStax · Colour and dispersion in prisms",
+    "url": "https://openstax.org/books/college-physics-ap-courses-2e/pages/25-5-dispersion-the-rainbow-and-prisms"
+  },
+  "refraction": {
+    "title": "OpenStax · Refraction between two media",
+    "url": "https://openstax.org/books/physics/pages/16-2-refraction"
+  },
+  "scope": {
+    "title": "SLIET · Reading voltage and time divisions, p. 13",
+    "url": "https://eie.sliet.ac.in/files/2021/03/Basic-Electrical-Engg.-Lab-Manual.pdf#page=13"
+  },
+  "load": {
+    "title": "Keysight · Matching the generator output and load",
+    "url": "https://helpfiles.keysight.com/Standalone_BenchVueSoftware_PW_HelpFiles/PWFGApp/Content/Configure%20Waveforms/Waveform%20Configuration/Output%20Load%20Termination.htm"
+  },
+  "safety": {
+    "title": "Aurora · Supervision and isolation in the circuits lab, p. 62",
+    "url": "https://www.aurora.ac.in/images/pdf/departments/eee-downloads/academic-manuals/lab-manual/electrical-circuits-lab/electrical-circuits-and-simulation.pdf#page=62"
+  },
+  "molar": {
+    "title": "OpenStax · Concentration, molarity and dilution",
+    "url": "https://openstax.org/books/chemistry-2e/pages/3-3-molarity"
+  },
+  "titrate": {
+    "title": "BMSCE · Conductometric endpoints and ionic mobility, pp. 33 and 46–47",
+    "url": "https://bmsce.ac.in/Content/CHY/LABORATORY_MANUAL.pdf#page=33"
+  },
+  "titrate2": {
+    "title": "Aurora · Conductance during acid–base titration, pp. 7–8",
+    "url": "https://asti.edu.in/images/pdf/departments/humanities-and-sciences/chemistry-lab-manual-3-9-2013.pdf#page=7"
+  },
+  "equivalent": {
+    "title": "SR College · Conductivity and equivalent conductance, p. 17",
+    "url": "https://srcollege.edu.in/temp/lms/Manuals/UGPhysicalChem.pdf#page=17"
+  },
+  "PL1": {
+    "title": "University of Iowa · Reversible pendulum and pivot positions",
+    "url": "https://instructional-resources.physics.uiowa.edu/3a1570-katers-pendula"
+  },
+  "PL2": {
+    "title": "OpenStax · Restoring force and the period of a mass on a spring",
+    "url": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion"
+  },
+  "rings": {
+    "title": "BIT Mesra · Newton’s rings and diameter readings, pp. 18–19",
+    "url": "https://bitmesra.ac.in/uploadeddocuments/adminph/files/be_lab_manual%202016.pdf#page=18"
+  },
+  "PL4": {
+    "title": "IIT Delhi · Grating maxima and diffraction orders, p. 6",
+    "url": "https://physics.iitd.ac.in/uploads/manual_IudBlfxPw8.pdf#page=6"
+  },
+  "grating": {
+    "title": "OpenStax · Diffraction gratings",
+    "url": "https://openstax.org/books/university-physics-volume-3/pages/4-4-diffraction-gratings"
+  },
+  "PL6": {
+    "title": "BIT Mesra · Carey Foster bridge, p. 26",
+    "url": "https://bitmesra.ac.in/uploadeddocuments/adminph/files/be_lab_manual%202016.pdf#page=26"
+  },
+  "PL7": {
+    "title": "IIT Roorkee · Thermistor characteristics, p. 4",
+    "url": "https://www.iitr.ac.in/Academics/static/Department/Physics/Thermal%20Physics%20Laboratory/Measurement_of_temp._with_thermistor.pdf#page=4"
+  },
+  "PL8": {
+    "title": "IIT Roorkee · Resistance from a metre bridge, pp. 1–2",
+    "url": "https://www.iitr.ac.in/Academics/static/Department/Physics/Preparatory/Autumn/5._Meter_bridge.pdf#page=1"
+  },
+  "fiber": {
+    "title": "Lendi · Numerical aperture and acceptance angle, pp. 39–40",
+    "url": "https://lendi.edu.in/cloud/2025/03/29/1743240754_R20-PHYSICS%20LAB%20MANUAL-EEE.pdf#page=39"
+  },
+  "PL10": {
+    "title": "University of Alabama · Approximate LED threshold model, pp. 2–3",
+    "url": "https://pleclair.ua.edu/ph102/Labs/LED_Planck/LED_Planck.pdf#page=2"
+  },
+  "hardness": {
+    "title": "BMSCE · EDTA and total water hardness, p. 6",
+    "url": "https://bmsce.ac.in/Content/CHY/LABORATORY_MANUAL.pdf#page=6"
+  },
+  "carbonate": {
+    "title": "Chemistry LibreTexts · Carbonate reaction stages and indicators",
+    "url": "https://chem.libretexts.org/Ancillary_Materials/Laboratory_Experiments/Wet_Lab_Experiments/Analytical_Chemistry_Labs/Determination_of_the_Carbonate_Content_of_a_Soda-Ash_Sample"
+  },
+  "iron": {
+    "title": "BMSCE · Redox analysis of iron, p. 12",
+    "url": "https://bmsce.ac.in/Content/CHY/LABORATORY_MANUAL.pdf#page=12"
+  },
+  "CL4": {
+    "title": "Chemistry LibreTexts · Electron transfer in redox titration",
+    "url": "https://chem.libretexts.org/Ancillary_Materials/Demos_Techniques_and_Experiments/General_Lab_Techniques/Titration/Redox_Titration"
+  },
+  "ester": {
+    "title": "SR College · Ester hydrolysis and rate measurements, p. 13",
+    "url": "https://srcollege.edu.in/temp/lms/Manuals/UGPhysicalChem.pdf#page=13"
+  },
+  "weak": {
+    "title": "Aurora · Weak acid dissociation from pH readings, p. 14",
+    "url": "https://asti.edu.in/images/pdf/departments/humanities-and-sciences/chemistry-lab-manual-3-9-2013.pdf#page=14"
+  },
+  "absorbance": {
+    "title": "SR College · Absorbance and concentration, p. 19",
+    "url": "https://srcollege.edu.in/temp/lms/Manuals/UGPhysicalChem.pdf#page=19"
+  },
+  "flow": {
+    "title": "KIT · Flow time and viscosity in a capillary, p. 4",
+    "url": "https://www.ipc.kit.edu/download/A40_20181218.en.pdf#page=4"
+  },
+  "CL11": {
+    "title": "Chemistry LibreTexts · Coordination equilibria",
+    "url": "https://chem.libretexts.org/Bookshelves/Analytical_Chemistry/Supplemental_Modules_%28Analytical_Chemistry%29/Quantifying_Nature/Volumetric_Chemical_Analysis_%28Shiundu%29/14.4%253A_Complex_ion_Equilibria_and_Complexometric_Titrations"
+  },
+  "kcl": {
+    "title": "SLIET · Checking signed currents and voltages, pp. 10–12",
+    "url": "https://eie.sliet.ac.in/files/2021/03/Basic-Electrical-Engg.-Lab-Manual.pdf#page=10"
+  },
+  "addition": {
+    "title": "IIT Kharagpur · Superposition and contributions, pp. 3–4",
+    "url": "https://ee.iitkgp.ac.in/assets/file/TeachingLabs/SigNet/Superposition_Thevenin.pdf#page=3"
+  },
+  "thevenin": {
+    "title": "IIT Kharagpur · Equivalent networks, p. 1",
+    "url": "https://ee.iitkgp.ac.in/assets/file/TeachingLabs/SigNet/Superposition_Thevenin.pdf#page=1"
+  },
+  "matching": {
+    "title": "Southern Illinois University · Maximum DC load power, p. 1",
+    "url": "https://www.engr.siu.edu/staff/spezia/Web304A/Labs/LAB704A.pdf#page=1"
+  },
+  "resonance": {
+    "title": "OpenStax · Series resonance, bandwidth and quality factor",
+    "url": "https://openstax.org/books/university-physics-volume-2/pages/15-5-resonance-in-an-ac-circuit"
+  },
+  "power": {
+    "title": "Electrical Installation Guide · Reactive power and correction",
+    "url": "https://www.electrical-installation.org/enwiki/Theoretical_principles_to_improve_power_factor"
+  },
+  "copper": {
+    "title": "SLIET · Interpreting transformer loss measurements, pp. 17–20",
+    "url": "https://eie.sliet.ac.in/files/2021/03/Basic-Electrical-Engg.-Lab-Manual.pdf#page=17"
+  },
+  "diode": {
+    "title": "Clemson · Diode current–voltage curves, pp. 29–36",
+    "url": "https://www.clemson.edu/cecas/departments/ece/academics/documents/undergrad/labmanuals/ece_311.pdf#page=29"
+  },
+  "ripple": {
+    "title": "Clemson · Rectification and ripple, p. 41",
+    "url": "https://www.clemson.edu/cecas/departments/ece/academics/documents/undergrad/labmanuals/ece_311.pdf#page=41"
+  },
+  "bjt": {
+    "title": "Clemson · Transistor gain and characteristic curves, pp. 67–69",
+    "url": "https://www.clemson.edu/cecas/departments/ece/academics/documents/undergrad/labmanuals/ece_311.pdf#page=67"
+  },
+  "jfet": {
+    "title": "Clemson · Channel response at fixed gate voltage, p. 103",
+    "url": "https://www.clemson.edu/cecas/departments/ece/academics/documents/undergrad/labmanuals/ece_311.pdf#page=103"
+  },
+  "opamp": {
+    "title": "Analog Devices · Inverting and noninverting gains, pp. 61–62",
+    "url": "https://www.analog.com/media/en/training-seminars/design-handbooks/basic-linear-design/chapter1.pdf#page=61"
+  }
+}

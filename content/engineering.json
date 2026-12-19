@@ -1,0 +1,90 @@
+{
+  "lessons": [
+    {
+      "id": "G9",
+      "title": "Converting between pictorial and orthographic views",
+      "sections": [
+        {
+          "title": "Use the dimensions shared by two views",
+          "text": "Front and top views share width. Front and side views share height. Top and side views share depth. Pick the front that reveals the most useful outline. For first-angle drawings place the top view below the front and the right view on the left.\n\nFor the reverse problem, sketch the full enclosing box and mark removed material using all three views. A rectangle in one view may be a step, slot or cylindrical feature. Use centre lines, hidden edges and another view to distinguish them.",
+          "examples": [
+            {
+              "q": "Front shows width 60 and height 40 mm. Top shows depth 25 mm. What bounds the side view?",
+              "a": "The side view shares the 40 mm height and the 25 mm depth, so its box is 25 × 40 mm."
+            }
+          ],
+          "tip": "Each visible edge needs a physical cause such as a boundary, step or change of surface."
+        },
+        {
+          "title": "Plate check",
+          "text": "For a stepped object mark the shared width, depth and height first. Use one colour or pencil code per feature while checking the three views, then restore final line conventions.\n\nStart with a small sketch showing orientation and dimensions. Mark the projection convention, units and scale. Transfer corresponding features with light construction lines. Apply line types and dimensions using the prescribed drawing standard. Verify dimensions against the given object. A neat plate with inconsistent views still describes the wrong shape.",
+          "examples": [
+            {
+              "q": "A top view places a slot 15 mm from the front edge. Which view retains that depth offset?",
+              "a": "The side view. A front view suppresses depth and may show only the slot’s height or hidden boundary."
+            }
+          ],
+          "tip": "Keep construction evidence on board plates and editable files for CAD work."
+        }
+      ],
+      "revision": "Cross-check width, height and depth in pairs. Use additional views to resolve ambiguous features.",
+      "sources": [
+        "https://nptel.ac.in/courses/112103019"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "eng-G9-graphics-1",
+      "lesson": "G9",
+      "category": "graphics",
+      "q": "Which two principal views agree on depth?",
+      "a": "Top and side both represent the front-to-back dimension.",
+      "level": "Easy",
+      "hint": "Review “Use the dimensions shared by two views”. Each visible edge needs a physical cause such as a boundary, step or change of surface.",
+      "marks": 2,
+      "rubric": "1 mark for the conclusion and 1 for the reason, relation or evidence."
+    },
+    {
+      "id": "eng-G9-graphics-2",
+      "lesson": "G9",
+      "category": "graphics",
+      "q": "A vertical through-hole appears circular in plan. How can it appear in a solid front elevation?",
+      "a": "Two hidden vertical lines represent the hole sides, with a centre line marking its axis, unless a section exposes it.",
+      "level": "Medium",
+      "hint": "Review “Use the dimensions shared by two views”. Each visible edge needs a physical cause such as a boundary, step or change of surface.",
+      "marks": 2,
+      "rubric": "1 mark for the conclusion and 1 for the reason, relation or evidence."
+    },
+    {
+      "id": "eng-G9-graphics-3",
+      "lesson": "G9",
+      "category": "graphics",
+      "q": "An elevation is 75 mm wide and the corresponding plan 70 mm at the same scale. What should be checked?",
+      "a": "The width must agree for matching extents. Check projectors, feature correspondence and scale.",
+      "level": "Medium",
+      "hint": "Review “Use the dimensions shared by two views”. Each visible edge needs a physical cause such as a boundary, step or change of surface.",
+      "marks": 2,
+      "rubric": "1 mark for the conclusion and 1 for the reason, relation or evidence."
+    },
+    {
+      "id": "eng-G9-graphics-4",
+      "lesson": "G9",
+      "category": "graphics",
+      "q": "Can two different objects have identical front outlines?",
+      "a": "Yes. A solid block and a block with an unseen rear recess can have the same outline. Add a suitable view or section and hidden details.",
+      "level": "Hard",
+      "hint": "Review “Use the dimensions shared by two views”. Each visible edge needs a physical cause such as a boundary, step or change of surface.",
+      "marks": 3,
+      "rubric": "1 mark for the method, 1 for the reasoning and 1 for the result."
+    }
+  ],
+  "sources": [
+    {
+      "title": "IIT Guwahati • Engineering Drawing",
+      "url": "https://nptel.ac.in/courses/112103019",
+      "license": "Reference link only. No republication licence assumed.",
+      "status": "Located 2026-12-16. Topic reference, not item-level verification."
+    }
+  ]
+}

@@ -1,0 +1,271 @@
+{
+  "original": "https://digitalcommons.kennesaw.edu/oertextbooks/23/",
+  "items": {
+    "eng-EL8-lab-1": [
+      "zcurve"
+    ],
+    "eng-EL8-lab-2": [
+      "zcurve"
+    ],
+    "eng-EL8-lab-3": [
+      "regulation",
+      "slopes"
+    ],
+    "eng-EL8-viva-1": [
+      "exponential"
+    ],
+    "eng-EL8-viva-2": [
+      "breakdown"
+    ],
+    "eng-EL8-viva-3": [
+      "zcurve"
+    ],
+    "eng-EL8-viva-4": [
+      "regulation"
+    ],
+    "eng-EL10-lab-1": [
+      "beta"
+    ],
+    "eng-EL10-lab-2": [
+      "output",
+      "early"
+    ],
+    "eng-EL10-lab-3": [
+      "bias",
+      "junctions"
+    ],
+    "eng-EL10-viva-1": [
+      "junctions"
+    ],
+    "eng-EL10-viva-2": [
+      "junctions"
+    ],
+    "eng-EL10-viva-4": [
+      "bias"
+    ],
+    "eng-E5-electronics-13": [
+      "terminals"
+    ],
+    "eng-E5-electronics-14": [
+      "model"
+    ],
+    "eng-E5-electronics-15": [
+      "model"
+    ],
+    "eng-E5-electronics-16": [
+      "slopes"
+    ],
+    "eng-E5-electronics-17": [
+      "slopes",
+      "exponential"
+    ],
+    "eng-E5-electronics-18": [
+      "exponential"
+    ],
+    "eng-E5-electronics-19": [
+      "exponential"
+    ],
+    "eng-E5-electronics-27": [
+      "breakdown"
+    ],
+    "eng-E6-electronics-1": [
+      "symbol"
+    ],
+    "eng-E6-electronics-2": [
+      "junctions"
+    ],
+    "eng-E6-electronics-3": [
+      "junctions"
+    ],
+    "eng-E6-electronics-4": [
+      "junctions",
+      "beta"
+    ],
+    "eng-E6-electronics-5": [
+      "junctions",
+      "beta"
+    ],
+    "eng-E6-electronics-6": [
+      "junctions"
+    ],
+    "eng-E6-electronics-7": [
+      "bias"
+    ],
+    "eng-E6-electronics-8": [
+      "beta"
+    ],
+    "eng-E6-electronics-9": [
+      "follower"
+    ],
+    "eng-E6-electronics-10": [
+      "bias"
+    ],
+    "eng-E6-electronics-11": [
+      "follower",
+      "junctions"
+    ],
+    "eng-E6-electronics-12": [
+      "output"
+    ],
+    "eng-E6-electronics-13": [
+      "common",
+      "hybrid"
+    ],
+    "eng-E6-electronics-14": [
+      "follower"
+    ],
+    "eng-E6-electronics-15": [
+      "follower"
+    ],
+    "eng-E6-electronics-16": [
+      "hybrid"
+    ],
+    "eng-E6-electronics-17": [
+      "hybrid"
+    ],
+    "eng-E6-electronics-18": [
+      "hybrid"
+    ],
+    "eng-E6-electronics-19": [
+      "beta",
+      "hybrid"
+    ],
+    "eng-E6-electronics-20": [
+      "hybrid"
+    ],
+    "eng-E6-electronics-21": [
+      "early"
+    ],
+    "eng-ex-1-9": [
+      "terminals"
+    ],
+    "eng-ex-1-10": [
+      "junctions"
+    ],
+    "eng-ex-1-17": [
+      "emission"
+    ],
+    "eng-ex-1-19": [
+      "junctions"
+    ],
+    "eng-ex-1-20": [
+      "bias"
+    ],
+    "eng-ex-1-29": [
+      "breakdown"
+    ],
+    "eng-ex-1-50": [
+      "bias"
+    ],
+    "eng-ex-1-69": [
+      "symbol"
+    ],
+    "eng-ex-1-79": [
+      "junctions"
+    ],
+    "eng-ex-1-89": [
+      "hybrid"
+    ],
+    "eng-ex-1-110": [
+      "hybrid"
+    ],
+    "eng-ex-15-3": [
+      "exponential",
+      "slopes"
+    ],
+    "eng-ex-15-6": [
+      "beta",
+      "early",
+      "bias"
+    ],
+    "eng-ex-15-24": [
+      "bias",
+      "junctions"
+    ],
+    "eng-ex-15-30": [
+      "exponential",
+      "slopes"
+    ],
+    "eng-ex-15-33": [
+      "common",
+      "beta",
+      "early"
+    ]
+  },
+  "language": {
+    "EL8": "regulation",
+    "EL10": "beta",
+    "E5": "terminals",
+    "E6": "junctions"
+  },
+  "refs": {
+    "terminals": {
+      "url": "https://archive.nptel.ac.in/content/storage2/courses/117107095/lecturers/lecture_1/lecture1_page2.htm",
+      "title": "NPTEL · Diode terminals and bias direction"
+    },
+    "model": {
+      "url": "https://archive.nptel.ac.in/content/storage2/courses/117107095/lecturers/lecture_3/lecture3_page1.htm",
+      "title": "NPTEL · Testing an assumed diode state"
+    },
+    "emission": {
+      "url": "https://archive.nptel.ac.in/content/storage2/courses/117101054/mod%28LED%29/slides/Sec-1/3.html",
+      "title": "NPTEL · Light emission in an LED"
+    },
+    "breakdown": {
+      "url": "https://archive.nptel.ac.in/content/storage2/courses/117102061/pn/PN_3.htm",
+      "title": "NPTEL · Tunnelling and avalanche multiplication"
+    },
+    "regulation": {
+      "url": "https://archive.nptel.ac.in/content/storage2/courses/122103010/md07_experiment/module12/lectures/lect2/slides/link_zener_diode.htm",
+      "title": "IIT Guwahati · The reverse breakdown curve"
+    },
+    "exponential": {
+      "url": "https://www.clemson.edu/cecas/departments/ece/academics/documents/undergrad/labmanuals/ece_311.pdf#page=30",
+      "title": "Clemson · Diode model and current decades, pp. 30–31"
+    },
+    "slopes": {
+      "url": "https://www.clemson.edu/cecas/departments/ece/academics/documents/undergrad/labmanuals/ece_311.pdf#page=33",
+      "title": "Clemson · Static and incremental resistance, pp. 33–34"
+    },
+    "zcurve": {
+      "url": "https://www.clemson.edu/cecas/departments/ece/academics/documents/undergrad/labmanuals/ece_311.pdf#page=36",
+      "title": "Clemson · Reading a Zener curve, p. 36"
+    },
+    "junctions": {
+      "url": "https://fsp2-iiith.vlabs.ac.in/exp/bipolar-junction-transistors/theory.html",
+      "title": "IIIT Hyderabad · BJT terminals, currents and bias modes"
+    },
+    "symbol": {
+      "url": "https://www.clemson.edu/cecas/departments/ece/academics/documents/undergrad/labmanuals/ece_311.pdf#page=65",
+      "title": "Clemson · NPN and PNP symbols, pp. 65–66"
+    },
+    "beta": {
+      "url": "https://www.clemson.edu/cecas/departments/ece/academics/documents/undergrad/labmanuals/ece_311.pdf#page=67",
+      "title": "Clemson · DC and incremental gain, p. 67"
+    },
+    "output": {
+      "url": "https://www.clemson.edu/cecas/departments/ece/academics/documents/undergrad/labmanuals/ece_311.pdf#page=69",
+      "title": "Clemson · Output characteristics, pp. 69–70"
+    },
+    "early": {
+      "url": "https://www.clemson.edu/cecas/departments/ece/academics/documents/undergrad/labmanuals/ece_311.pdf#page=71",
+      "title": "Clemson · Output slope and the Early effect, p. 71"
+    },
+    "bias": {
+      "url": "https://www.clemson.edu/cecas/departments/ece/academics/documents/undergrad/labmanuals/ece_311.pdf#page=75",
+      "title": "Clemson · Bias and the DC load line, pp. 75–77"
+    },
+    "common": {
+      "url": "https://www.clemson.edu/cecas/departments/ece/academics/documents/undergrad/labmanuals/ece_311.pdf#page=72",
+      "title": "Clemson · Common-base input curves, pp. 72–73"
+    },
+    "follower": {
+      "url": "https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Electronics/Semiconductor_Devices_-_Theory_and_Application_%28Fiore%29/07%3A_BJT_Small_Signal_Amplifiers/7.4%3A_Common_Collector_Amplifier",
+      "title": "Engineering LibreTexts · The common-collector amplifier"
+    },
+    "hybrid": {
+      "url": "https://people.iitism.ac.in/~sarun/notes/nphc504/30_bjt_ac_analysis",
+      "title": "IIT Dhanbad · Two-port equations and hybrid parameters"
+    }
+  }
+}

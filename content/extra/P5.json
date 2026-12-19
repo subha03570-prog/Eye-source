@@ -1,0 +1,90 @@
+[
+  [
+    [
+      "Four representative electron velocities along a sample are +302, −298, +198 and −202 m/s. Is there a drift? What if each velocity changes by −0.2 m/s?",
+      "Average the signed components. The total initially is 302 − 298 + 198 − 202 = 0 m/s. Subtracting 0.2 from each value changes the average to −0.2 m/s. The large individual speeds barely change, yet the electrons now drift left and conventional current points right. The toy numbers illustrate averaging only."
+    ],
+    [
+      "A wire narrows from 3 mm² to 1 mm² without a branch. At steady current, can the electron drift speed be the same in both portions?",
+      "In equal times equal charge must pass the two sections, otherwise charge would accumulate. With the same carrier density, I = neA|vᵈ| makes A|vᵈ| constant. A speed of 0.12 mm/s in the wider part therefore becomes 0.36 mm/s at the neck. For the same conductivity the electric field there is also three times larger."
+    ],
+    [
+      "How far can an electron travel between collisions if its typical speed is 8 × 10⁵ m/s and its mean flight time is 2 × 10⁻¹⁴ s? Compare this with the drift distance at 10⁻⁴ m/s.",
+      "In this simple flight model the path length is roughly speed times time, or 1.6 × 10⁻⁸ m = 16 nm. The mean directed displacement in that time is only 2 × 10⁻¹⁸ m. The ratio is 8 × 10⁹. Scattering redirects the much larger random motion, so the small drift alone does not estimate the path length."
+    ],
+    [
+      "A sample has a fixed 0.20 Ω contribution from its contacts. The measured resistance is 0.80 Ω over 1 cm of uniform material. What would a measurement over 3 cm show?",
+      "Isolate the material contribution by subtracting 0.20 Ω. Its resistance per centimetre is 0.60 Ω. For unchanged cross-section and temperature, the material portion triples to 1.80 Ω. Put the shared contact term back once to get 2.00 Ω. Multiplying the whole original reading by three would also triple the contact error."
+    ],
+    [
+      "When an electric field is removed, suppose the average drift obeys dvᵈ/dt = −vᵈ/τ. A magnitude drops from 0.80 to 0.20 mm/s in 40 fs. What is the relaxation time?",
+      "The solution is vᵈ(t) = vᵈ(0) exp(−t/τ), as differentiation confirms. The measured ratio is 1/4. Take logarithms to get 40 fs/τ = ln 4, giving τ ≈ 28.9 fs. A femtosecond is 10⁻¹⁵ s. This measures the loss of the directed component, while random motion continues."
+    ]
+  ],
+  [
+    [
+      "Two allowed bands span 0 to 2.0 eV and 1.8 to 4.0 eV. How wide is the forbidden interval between them?",
+      "The second band begins 0.2 eV before the first ends. The range from 1.8 to 2.0 eV therefore belongs to both, leaving no forbidden interval between them. The overlap is 0.2 eV. To predict a current we must still know which states are occupied and which are mobile."
+    ],
+    [
+      "A diagram shows vertical arrows of energy 2.1 eV connecting bands separated by a minimum gap of 1.6 eV. Where could the extra energy go?",
+      "In this model an electron begins 0.2 eV below the valence edge and ends 0.3 eV above the conduction edge. The required energy is 0.2 + 1.6 + 0.3 = 2.1 eV. An allowed transition between these particular states costs more than the minimum separation. The gap alone does not specify both endpoints."
+    ],
+    [
+      "A drawing shows the levels crowding together as a crystal grows. Does that mean the blank interval between two bands fills in?",
+      "Take an ideal defect-free model with a true gap from 1.0 to 1.2 eV. Making a larger crystal adds levels in the allowed bands and makes them more closely spaced. The number inside the open interval 1.0 < E < 1.2 eV remains zero as long as the assumed gap persists. Impurity levels would change the model."
+    ],
+    [
+      "Can an ideal two-colour detector use different absorption edges to tell two spectral lines apart?",
+      "Suppose detector A counts all photons above 1.2 eV and detector B counts all above 2.0 eV. Split the incoming light equally into the two channels. For a mixture of 1.6 and 2.4 eV photons, A counts both kinds and B counts only the higher energy kind. If their expected counts are 90 and 35, the lower energy line contributes 90 − 35 = 55 counts in A. Its share is 55/90, about 61%. This subtraction assumes matched efficiencies and no background."
+    ],
+    [
+      "A semiconductor fails to absorb at 1.30 eV but absorbs at 1.45 eV. Can these two measurements fix the ideal direct gap exactly?",
+      "Assume a sharp absorption threshold with reliable detection and no other transitions. Failure at 1.30 eV places the gap above 1.30 eV. Absorption at 1.45 eV places it at or below 1.45 eV. The allowed interval is 0.15 eV wide. Testing 1.375 eV next would halve that width whichever result occurs."
+    ]
+  ],
+  [
+    [
+      "Two equilibrium samples of the same semiconductor at the same temperature have carrier densities (n,p) of (8,2) and (1,16), in units of 10¹² cm⁻³. Are their reported types compatible with one intrinsic density?",
+      "Compare the products before finding a square root. Both give 16 × 10²⁴ cm⁻⁶. For nondegenerate material the common intrinsic density is 4 × 10¹² cm⁻³. The first sample is n-type and the second p-type. Equality of the products is consistent with a shared material and temperature, though it cannot identify the material."
+    ],
+    [
+      "A model sample has twice as many electrons as holes. What mobility change would switch which carrier contributes more to its current?",
+      "For a common weak field compare nμₙ with pμₚ. With n = 2p the contributions match at μₚ = 2μₙ. Raising the hole mobility from 1.5μₙ to 2.5μₙ while holding the other quantities fixed crosses this boundary. The less numerous holes now carry the larger current. Majority carrier refers to number density, so the sample remains n-type."
+    ],
+    [
+      "A dopant survey finds one donor atom per million host atoms. If the host contains 5 × 10²² atoms/cm³, what is the mean spacing in a simple cubic allocation of volume per donor?",
+      "Multiply by 10⁻⁶ to get 5 × 10¹⁶ donors per cm³. The volume allocated to one donor is 2 × 10⁻¹⁷ cm³. Its cube root is about 2.71 × 10⁻⁶ cm, or 27.1 nm. This characteristic distance does not imply that randomly placed donors occupy a regular lattice or are all ionised."
+    ],
+    [
+      "A small uniformly excited region begins with 12 mobile electrons and 7 holes in a counting model. Four electron–hole pairs recombine. Has the charge imbalance changed?",
+      "One recombination event removes one mobile electron and one mobile hole. The new counts are 8 electrons and 3 holes. The initial excess was 12 − 7 = 5 electrons and the final excess is 8 − 3 = 5. Pair removal changes the total mobile population from 19 to 11 while conserving charge."
+    ],
+    [
+      "A conductivity plot at fixed carrier densities shows that the electron mobility drops by 20% and the hole mobility rises by 10%. Can the overall conductivity remain unchanged?",
+      "Let the initial electron and hole contributions be X and Y. Their changes are −0.20X and +0.10Y. For zero net change we need Y = 2X. For instance, contributions of 3 and 6 S/m become 2.4 and 6.6 S/m. Both sums are 9 S/m. A single unchanged conductivity reading cannot establish unchanged mobilities."
+    ]
+  ],
+  [
+    [
+      "A four-terminal measurement with a 1 μV detection limit shows no voltage across a sample carrying 0.10 A. Does that establish zero resistance?",
+      "The reading says only that |V| is below 10⁻⁶ V. The ratio |V|/I is therefore below 10⁻⁵ Ω, or 10 μΩ. A small positive resistance can fit that observation. To support a superconductivity claim one also studies the transition and magnetic response. This is an interpretation of recorded data."
+    ],
+    [
+      "A graph of a cooling sample shows 90% of normal resistance at 8.4 K and 10% at 8.0 K. What transition temperature should a report give?",
+      "First state a convention. The 90% to 10% transition width is 8.4 − 8.0 = 0.4 K. If the curve is straight between those readings, its 50% midpoint is 8.2 K. Report that as the resistive midpoint under the specified conditions. The temperature of zero resistance is not determined by these two readings."
+    ],
+    [
+      "A long fibre has diameter 60 nm and length 2 mm. A thin film is 40 nm thick and 1 cm wide. Are they nanoscale in the same number of directions?",
+      "The fibre length is 2 × 10⁶ nm. Its two transverse dimensions are both about 60 nm, so it is narrow in two directions. The film is thin in just one direction if both lateral dimensions are macroscopic. The dimensional distinction matters because confinement can affect motion across a small dimension."
+    ],
+    [
+      "How much of a 10 nm cube is within 1 nm of a face? Count corners and edges only once.",
+      "Remove a 1 nm layer from each face in your drawing. The remaining inner cube has edge 10 − 2 = 8 nm. Its volume is 512 nm³ out of 1,000 nm³. The surface layer occupies 488/1,000 = 48.8% of the volume. Subtracting the inner cube avoids counting overlapping layers twice."
+    ],
+    [
+      "Two batches of quantum dots have equal mean diameters of 5 nm. One contains only 5 nm dots and the other contains equal numbers of 4 and 6 nm dots. Will the two displays necessarily show the same narrow colour range?",
+      "The mixed batch also averages (4 + 6)/2 = 5 nm. Under comparable composition and strong confinement, the smaller dots tend to emit higher-energy light than the larger dots. The mixture can therefore cover a wider range of wavelengths. A mean diameter hides the spread. Exact colour also needs the material and its actual emission spectrum."
+    ]
+  ]
+]

@@ -1,0 +1,213 @@
+{
+  "refs": {
+    "ideal": {
+      "title": "Texas Instruments · Ideal amplifier and feedback conditions, p. 14",
+      "url": "https://www.ti.com/lit/an/sboa092b/sboa092b.pdf#page=14"
+    },
+    "loop": {
+      "title": "Texas Instruments · Feedback and closed-loop response, p. 16",
+      "url": "https://www.ti.com/lit/an/sboa092b/sboa092b.pdf#page=16"
+    },
+    "plus": {
+      "title": "Texas Instruments · Non-inverting gain and divider, p. 17",
+      "url": "https://www.ti.com/lit/an/sboa092b/sboa092b.pdf#page=17"
+    },
+    "minus": {
+      "title": "Texas Instruments · Inverting stage and input resistance, p. 18",
+      "url": "https://www.ti.com/lit/an/sboa092b/sboa092b.pdf#page=18"
+    },
+    "sum": {
+      "title": "Texas Instruments · Weighted voltage addition, p. 23",
+      "url": "https://www.ti.com/lit/an/sboa092b/sboa092b.pdf#page=23"
+    },
+    "difference": {
+      "title": "Texas Instruments · Matched differential output, p. 26",
+      "url": "https://www.ti.com/lit/an/sboa092b/sboa092b.pdf#page=26"
+    },
+    "range": {
+      "title": "Texas Instruments · Output limits and offset, p. 29",
+      "url": "https://www.ti.com/lit/an/sboa092b/sboa092b.pdf#page=29"
+    },
+    "speed": {
+      "title": "Texas Instruments · Frequency response, p. 31",
+      "url": "https://www.ti.com/lit/an/sboa092b/sboa092b.pdf#page=31"
+    },
+    "node": {
+      "title": "Texas Instruments · Summing point and input current, p. 41",
+      "url": "https://www.ti.com/lit/an/sboa092b/sboa092b.pdf#page=41"
+    },
+    "cmrr": {
+      "title": "Texas Instruments · Common-mode rejection, p. 44",
+      "url": "https://www.ti.com/lit/an/sboa092b/sboa092b.pdf#page=44"
+    },
+    "buffer": {
+      "title": "Texas Instruments · Voltage follower and loading, p. 49",
+      "url": "https://www.ti.com/lit/an/sboa092b/sboa092b.pdf#page=49"
+    },
+    "match": {
+      "title": "Texas Instruments · Resistor ratios and difference circuits, p. 74",
+      "url": "https://www.ti.com/lit/an/sboa092b/sboa092b.pdf#page=74"
+    },
+    "slew": {
+      "title": "Analog Devices · Sine-wave slope and slew rate, p. 68",
+      "url": "https://www.analog.com/media/en/training-seminars/design-handbooks/basic-linear-design/chapter1.pdf#page=68"
+    }
+  },
+  "items": {
+    "eng-EL12-lab-1": [
+      "minus"
+    ],
+    "eng-EL12-lab-2": [
+      "plus"
+    ],
+    "eng-EL12-lab-3": [
+      "range"
+    ],
+    "eng-EL12-viva-1": [
+      "node",
+      "minus"
+    ],
+    "eng-EL12-viva-2": [
+      "speed",
+      "slew"
+    ],
+    "eng-EL12-viva-3": [
+      "buffer"
+    ],
+    "eng-EL12-viva-4": [
+      "speed"
+    ],
+    "eng-E6-electronics-38": [
+      "plus"
+    ],
+    "eng-E6-electronics-39": [
+      "loop"
+    ],
+    "eng-E6-electronics-40": [
+      "minus"
+    ],
+    "eng-E6-electronics-41": [
+      "plus"
+    ],
+    "eng-E6-electronics-42": [
+      "minus"
+    ],
+    "eng-E6-electronics-43": [
+      "buffer"
+    ],
+    "eng-E6-electronics-44": [
+      "range"
+    ],
+    "eng-E6-electronics-45": [
+      "slew"
+    ],
+    "eng-E6-electronics-46": [
+      "difference"
+    ],
+    "eng-E6-electronics-47": [
+      "sum"
+    ],
+    "eng-E6-electronics-48": [
+      "sum"
+    ],
+    "eng-E6-electronics-49": [
+      "difference"
+    ],
+    "eng-E6-electronics-50": [
+      "match"
+    ],
+    "eng-E6-electronics-51": [
+      "cmrr"
+    ],
+    "eng-E6-electronics-52": [
+      "match",
+      "cmrr"
+    ],
+    "eng-ex-15-2": [
+      "minus",
+      "range"
+    ],
+    "eng-ex-15-5": [
+      "plus",
+      "range"
+    ],
+    "eng-ex-15-8": [
+      "sum",
+      "range"
+    ],
+    "eng-ex-15-11": [
+      "match"
+    ],
+    "eng-ex-15-14": [
+      "buffer",
+      "minus"
+    ],
+    "eng-ex-15-17": [
+      "loop",
+      "plus"
+    ],
+    "eng-ex-15-20": [
+      "minus",
+      "node"
+    ],
+    "eng-ex-15-23": [
+      "plus",
+      "minus",
+      "range"
+    ],
+    "eng-ex-15-26": [
+      "minus"
+    ],
+    "eng-ex-15-32": [
+      "sum",
+      "minus"
+    ],
+    "eng-ex-15-35": [
+      "match",
+      "node"
+    ],
+    "eng-ex-1-40": [
+      "ideal"
+    ],
+    "eng-ex-1-49": [
+      "ideal",
+      "node"
+    ],
+    "eng-ex-1-60": [
+      "buffer"
+    ],
+    "eng-ex-1-80": [
+      "slew"
+    ],
+    "eng-ex-1-90": [
+      "plus"
+    ],
+    "eng-ex-1-119": [
+      "ideal"
+    ],
+    "eng-ex-1-120": [
+      "cmrr"
+    ]
+  },
+  "lessons": {
+    "E6": [
+      "ideal",
+      "plus",
+      "minus",
+      "sum",
+      "difference",
+      "cmrr",
+      "slew"
+    ],
+    "EL12": [
+      "plus",
+      "minus",
+      "buffer",
+      "range",
+      "speed"
+    ]
+  },
+  "language": {
+    "EL12": "minus"
+  }
+}

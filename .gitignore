@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.env*
+!.env.example
+.firebase/
+*-debug.log
+cv_debug.log
+test-results/
+.cache/
+*.local
+public/library.json
+public/mathfonts/
+__pycache__/
+
+evidence/

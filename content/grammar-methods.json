@@ -1,0 +1,690 @@
+{
+  "sections": [
+    [
+      "a3",
+      "a9",
+      "a24",
+      "adjacent"
+    ],
+    [
+      "a22",
+      "numberof",
+      "a14",
+      "a5",
+      "a7",
+      "a23"
+    ],
+    [
+      "a4"
+    ],
+    [
+      "a8",
+      "suffix",
+      "adj",
+      "a17",
+      "a10"
+    ]
+  ],
+  "language": [
+    "a22",
+    "a21"
+  ],
+  "items": {
+    "hum-A1-01": {
+      "sections": [
+        "a3"
+      ],
+      "feedback": ""
+    },
+    "hum-A1-02": {
+      "sections": [
+        "a22",
+        "numberof"
+      ],
+      "feedback": ""
+    },
+    "hum-A1-03": {
+      "sections": [
+        "a14"
+      ],
+      "feedback": ""
+    },
+    "hum-A1-05": {
+      "sections": [
+        "a19"
+      ],
+      "feedback": "Make the positive version first. When you add did to carry past time, take the past ending off the main verb."
+    },
+    "hum-A1-06": {
+      "sections": [
+        "a4"
+      ],
+      "feedback": "Underline the receiving object. It will become the new subject. The action is still in progress, so look for being between the new subject’s verb and the participle."
+    },
+    "hum-A1-07": {
+      "sections": [
+        "a4"
+      ],
+      "feedback": "Identify who delayed the trial. Place that person first. Keep the connection to the present by checking for has and the participle."
+    },
+    "hum-A1-11": {
+      "sections": [
+        "a22",
+        "mass"
+      ],
+      "feedback": "Check three different things. Which word controls the verb? Is the noun countable in this meaning? Does it still make sense to put an before it?"
+    },
+    "hum-A1-15": {
+      "sections": [
+        "a23",
+        "a7",
+        "a22"
+      ],
+      "feedback": "Draw a timeline from Monday to now and mark yesterday on it. Keep the continuing observation separate from the completed repair. Attribute the prediction to its speaker because the test cannot establish future agreement."
+    },
+    "hum-A-mock-01-01": {
+      "sections": [
+        "a22"
+      ],
+      "feedback": ""
+    },
+    "hum-A-mock-01-02": {
+      "sections": [
+        "a7"
+      ],
+      "feedback": ""
+    },
+    "hum-A-mock-01-03": {
+      "sections": [
+        "a4"
+      ],
+      "feedback": ""
+    },
+    "hum-A-mock-01-04": {
+      "sections": [
+        "a3",
+        "suffix"
+      ],
+      "feedback": ""
+    },
+    "hum-A-mock-01-05": {
+      "sections": [
+        "a8"
+      ],
+      "feedback": ""
+    },
+    "hum-A-mock-01-06": {
+      "sections": [
+        "a24"
+      ],
+      "feedback": ""
+    },
+    "hum-A-mock-01-11": {
+      "sections": [
+        "a7",
+        "a5",
+        "a18"
+      ],
+      "feedback": "Mark yesterday and now before choosing any verb. Then check that the noun after three indicates more than one item."
+    },
+    "hum-A-mock-02-01": {
+      "sections": [
+        "a14"
+      ],
+      "feedback": ""
+    },
+    "hum-A-mock-02-02": {
+      "sections": [
+        "a22",
+        "a5"
+      ],
+      "feedback": ""
+    },
+    "hum-A-mock-02-03": {
+      "sections": [
+        "adj",
+        "a8"
+      ],
+      "feedback": ""
+    },
+    "hum-A-mock-02-04": {
+      "sections": [
+        "a4"
+      ],
+      "feedback": ""
+    },
+    "hum-A-mock-02-05": {
+      "sections": [
+        "a10"
+      ],
+      "feedback": ""
+    },
+    "hum-A-mock-02-11": {
+      "sections": [
+        "a22"
+      ],
+      "feedback": "Sketch one lid covering several drums, then draw one lid on each drum. Cover the phrase of the drums. The noun left in view tells you whether to write was or were."
+    },
+    "hum-A-mock-03-01": {
+      "sections": [
+        "numberof"
+      ],
+      "feedback": ""
+    },
+    "hum-A-mock-03-02": {
+      "sections": [
+        "a3"
+      ],
+      "feedback": ""
+    },
+    "hum-A-mock-03-03": {
+      "sections": [
+        "a8"
+      ],
+      "feedback": ""
+    },
+    "hum-A-mock-03-04": {
+      "sections": [
+        "comp"
+      ],
+      "feedback": ""
+    },
+    "hum-A-mock-03-05": {
+      "sections": [
+        "a17"
+      ],
+      "feedback": ""
+    },
+    "hum-A-mock-03-11": {
+      "sections": [
+        "a25"
+      ],
+      "feedback": "Place the person who was walking immediately after the opening phrase. Read the repaired sentence aloud and check who was moving."
+    },
+    "hum-A-mock-04-01": {
+      "sections": [
+        "a22"
+      ],
+      "feedback": ""
+    },
+    "hum-A-mock-04-02": {
+      "sections": [
+        "a7"
+      ],
+      "feedback": ""
+    },
+    "hum-A-mock-04-03": {
+      "sections": [
+        "a3"
+      ],
+      "feedback": ""
+    },
+    "hum-A-mock-04-04": {
+      "sections": [
+        "suffix"
+      ],
+      "feedback": ""
+    },
+    "hum-A-mock-04-05": {
+      "sections": [
+        "a6"
+      ],
+      "feedback": ""
+    },
+    "hum-A-mock-04-11": {
+      "sections": [
+        "a9",
+        "meaning"
+      ],
+      "feedback": "In one version make the delay a dependent clause. In the other, link two complete clauses with but. Keep the same closing time in both versions."
+    },
+    "hum-A-mock-05-01": {
+      "sections": [
+        "a18"
+      ],
+      "feedback": ""
+    },
+    "hum-A-mock-05-02": {
+      "sections": [
+        "a4"
+      ],
+      "feedback": ""
+    },
+    "hum-A-mock-05-03": {
+      "sections": [
+        "a3"
+      ],
+      "feedback": ""
+    },
+    "hum-A-mock-05-04": {
+      "sections": [
+        "meaning"
+      ],
+      "feedback": ""
+    },
+    "hum-A-mock-05-05": {
+      "sections": [
+        "hyphen"
+      ],
+      "feedback": ""
+    },
+    "hum-A-mock-05-11": {
+      "sections": [
+        "a4",
+        "a5"
+      ],
+      "feedback": "Draw one arrow from contractors to the installation and another from technicians to the inspections. Use a past verb for last year and a present verb for the routine."
+    },
+    "hum-A-mock-06-01": {
+      "sections": [
+        "few"
+      ],
+      "feedback": ""
+    },
+    "hum-A-mock-06-02": {
+      "sections": [
+        "a4",
+        "a22"
+      ],
+      "feedback": ""
+    },
+    "hum-A-mock-06-03": {
+      "sections": [
+        "a27"
+      ],
+      "feedback": ""
+    },
+    "hum-A-mock-06-04": {
+      "sections": [
+        "a25",
+        "a6"
+      ],
+      "feedback": ""
+    },
+    "hum-A-mock-06-05": {
+      "sections": [
+        "exportpdf"
+      ],
+      "feedback": ""
+    },
+    "hum-A-mock-06-11": {
+      "sections": [
+        "a6"
+      ],
+      "feedback": "Mark the sender and the receiver. In each version name the person who deleted the copy. Do not silently switch who emailed the draft."
+    },
+    "hum-A-mock-07-01": {
+      "sections": [
+        "a22"
+      ],
+      "feedback": ""
+    },
+    "hum-A-mock-07-02": {
+      "sections": [
+        "agree"
+      ],
+      "feedback": ""
+    },
+    "hum-A-mock-07-03": {
+      "sections": [
+        "cut"
+      ],
+      "feedback": ""
+    },
+    "hum-A-mock-07-04": {
+      "sections": [
+        "a4",
+        "numberof"
+      ],
+      "feedback": ""
+    },
+    "hum-A-mock-07-05": {
+      "sections": [
+        "a3"
+      ],
+      "feedback": ""
+    },
+    "hum-A-mock-07-11": {
+      "sections": [
+        "a22",
+        "a3"
+      ],
+      "feedback": "Connect both main verbs to student. Then find the subject inside the if clause. Finally, ask which word describes the manner of explaining."
+    },
+    "hum-A-mock-08-01": {
+      "sections": [
+        "a22",
+        "a23"
+      ],
+      "feedback": ""
+    },
+    "hum-A-mock-08-02": {
+      "sections": [
+        "suffix"
+      ],
+      "feedback": ""
+    },
+    "hum-A-mock-08-03": {
+      "sections": [
+        "a19"
+      ],
+      "feedback": ""
+    },
+    "hum-A-mock-08-04": {
+      "sections": [
+        "few"
+      ],
+      "feedback": ""
+    },
+    "hum-A-mock-08-05": {
+      "sections": [
+        "a9"
+      ],
+      "feedback": ""
+    },
+    "hum-A-mock-08-11": {
+      "sections": [
+        "a6",
+        "a22"
+      ],
+      "feedback": "Cover the possessive before duties. Check the verb against duties. Read each item after include and listen for the same grammatical form three times."
+    },
+    "hum-A-mock-09-01": {
+      "sections": [
+        "a12",
+        "a22"
+      ],
+      "feedback": ""
+    },
+    "hum-A-mock-09-02": {
+      "sections": [
+        "requests",
+        "a12"
+      ],
+      "feedback": ""
+    },
+    "hum-A-mock-09-03": {
+      "sections": [
+        "a16"
+      ],
+      "feedback": ""
+    },
+    "hum-A-mock-09-04": {
+      "sections": [
+        "a18"
+      ],
+      "feedback": ""
+    },
+    "hum-A-mock-09-05": {
+      "sections": [
+        "a3"
+      ],
+      "feedback": ""
+    },
+    "hum-A-mock-09-11": {
+      "sections": [
+        "requests",
+        "a12"
+      ],
+      "feedback": "Keep the negative attached to the instruction. Choose the demonstrative by considering where the page is when the students report the request."
+    },
+    "hum-A-mock-10-01": {
+      "sections": [
+        "a5"
+      ],
+      "feedback": ""
+    },
+    "hum-A-mock-10-02": {
+      "sections": [
+        "a22"
+      ],
+      "feedback": ""
+    },
+    "hum-A-mock-10-03": {
+      "sections": [
+        "adjacent",
+        "a3"
+      ],
+      "feedback": ""
+    },
+    "hum-A-mock-10-04": {
+      "sections": [
+        "a10"
+      ],
+      "feedback": ""
+    },
+    "hum-A-mock-10-05": {
+      "sections": [
+        "a13"
+      ],
+      "feedback": ""
+    },
+    "hum-A-mock-10-11": {
+      "sections": [
+        "a10",
+        "a9"
+      ],
+      "feedback": "Draw a box around the condition and another around the decision. Shorten each part separately. Make sure the decision still depends on the same condition."
+    },
+    "hum-A-mock-11-01": {
+      "sections": [
+        "a22"
+      ],
+      "feedback": ""
+    },
+    "hum-A-mock-11-02": {
+      "sections": [
+        "atmost"
+      ],
+      "feedback": ""
+    },
+    "hum-A-mock-11-03": {
+      "sections": [
+        "a23"
+      ],
+      "feedback": ""
+    },
+    "hum-A-mock-11-04": {
+      "sections": [
+        "spatial"
+      ],
+      "feedback": ""
+    },
+    "hum-A-mock-11-05": {
+      "sections": [
+        "a8"
+      ],
+      "feedback": ""
+    },
+    "hum-A-mock-11-11": {
+      "sections": [
+        "a16",
+        "a6"
+      ],
+      "feedback": "Ask what happened twice. Put twice immediately after the object of checked. The clause attached to chart must still tell the reader what it showed."
+    },
+    "hum-A-mock-12-01": {
+      "sections": [
+        "a7"
+      ],
+      "feedback": ""
+    },
+    "hum-A-mock-12-02": {
+      "sections": [
+        "a13"
+      ],
+      "feedback": ""
+    },
+    "hum-A-mock-12-03": {
+      "sections": [
+        "comp"
+      ],
+      "feedback": ""
+    },
+    "hum-A-mock-12-04": {
+      "sections": [
+        "a9"
+      ],
+      "feedback": ""
+    },
+    "hum-A-mock-12-05": {
+      "sections": [
+        "suffix"
+      ],
+      "feedback": ""
+    },
+    "hum-A-mock-12-11": {
+      "sections": [
+        "numberof",
+        "a19"
+      ],
+      "feedback": "Replace a number of with several as a test. Give the second clause its own subject. Once did carries the past tense, the next verb returns to its base form."
+    }
+  },
+  "refs": {
+    "a3": {
+      "url": "https://owl.purdue.edu/owl/general_writing/mechanics/parts_of_speech_overview.html",
+      "title": "Purdue OWL · Nouns, verbs, adverbs and prepositions"
+    },
+    "a22": {
+      "url": "https://owl.purdue.edu/owl/general_writing/grammar/subject_verb_agreement.html",
+      "title": "Purdue OWL · Subject–verb agreement and intervening phrases"
+    },
+    "a14": {
+      "url": "https://owl.purdue.edu/owl/general_writing/grammar/articles_a_versus_an.html",
+      "title": "Purdue OWL · Choosing an article by the first sound"
+    },
+    "a5": {
+      "url": "https://owl.purdue.edu/owl/general_writing/grammar/verb_tenses/",
+      "title": "Purdue OWL · Simple and perfect tenses"
+    },
+    "a6": {
+      "url": "https://owl.purdue.edu/owl/general_writing/mechanics/sentence_clarity.html",
+      "title": "Purdue OWL · Parallel lists and clear pronouns"
+    },
+    "a9": {
+      "url": "https://writingcenter.utah.edu/writing-resources/independent-subordinate-clauses.php",
+      "title": "University of Utah · Dependent clauses and conjunctions"
+    },
+    "a10": {
+      "url": "https://owl.purdue.edu/owl/general_writing/academic_writing/conciseness/",
+      "title": "Purdue OWL · Removing unnecessary words"
+    },
+    "a13": {
+      "url": "https://www.englishgrammar.org/infinitives/",
+      "title": "EnglishGrammar.org · The verb form after let and modal verbs"
+    },
+    "a17": {
+      "url": "https://www.ef.edu/english-resources/english-grammar/compound-nouns/",
+      "title": "EF · Making a compound noun"
+    },
+    "a18": {
+      "url": "https://www.ef.edu/english-resources/english-grammar/singular-and-plural-nouns/",
+      "title": "EF · The plurals of analysis and criterion"
+    },
+    "a24": {
+      "url": "https://owl.purdue.edu/owl/general_writing/mechanics/sentence_fragments.html",
+      "title": "Purdue OWL · How to complete a fragment"
+    },
+    "a25": {
+      "url": "https://owl.purdue.edu/owl/general_writing/mechanics/dangling_modifiers_and_how_to_correct_them.html",
+      "title": "Purdue OWL · Identifying the doer in a modifier"
+    },
+    "a27": {
+      "url": "https://owl.purdue.edu/owl/general_writing/punctuation/apostrophe_introduction.html",
+      "title": "Purdue OWL · Possession with a plural ending in s"
+    },
+    "a8": {
+      "url": "https://irrc.education.uiowa.edu/sites/irrc.education.uiowa.edu/files/2026-04/High-Frequency-Morphemes-in-ELA.pdf#page=2",
+      "title": "University of Iowa · The prefixes re- and in- · PDF 2"
+    },
+    "suffix": {
+      "url": "https://www.humanities.uci.edu/sites/default/files/document/TypicalSuffixes5.pdf#page=1",
+      "title": "UC Irvine · Noun endings and agent nouns · PDF 1"
+    },
+    "adj": {
+      "url": "https://www.humanities.uci.edu/sites/default/files/document/TypicalSuffixes5.pdf#page=2",
+      "title": "UC Irvine · Adjectives ending in -able · PDF 2"
+    },
+    "meaning": {
+      "url": "https://writingcenter.unc.edu/tips-and-tools/transitions/",
+      "title": "UNC Writing Center · Transitions for causes and results"
+    },
+    "hyphen": {
+      "url": "https://www.ef.edu/english-resources/english-grammar/hyphens-and-dashes/",
+      "title": "EF · Numbers in compound adjectives"
+    },
+    "comp": {
+      "url": "https://www.ef.edu/english-resources/english-grammar/comparative-and-superlative/",
+      "title": "EF · Comparatives with one and two syllables"
+    },
+    "adjacent": {
+      "url": "https://owl.purdue.edu/owl/general_writing/grammar/adjective_or_adverb/index.html",
+      "title": "Purdue OWL · An adjective after a verb"
+    },
+    "few": {
+      "url": "https://owl.purdue.edu/owl/general_writing/grammar/count_and_noncount_nouns/plurals_articles_and_quantity_words.html",
+      "title": "Purdue OWL · Quantity words with count and noncount nouns"
+    },
+    "numberof": {
+      "url": "https://rlo.spcollege.edu/MacDonald_SoftChalk/Subject-Verb-Agr/Subject-Verb-Agr4.html",
+      "title": "St Petersburg College · A number of, the number of and one of"
+    },
+    "exportpdf": {
+      "url": "https://help.libreoffice.org/latest/en-US/text/shared/01/ref_pdf_export_general.html?DbPAR=WRITER",
+      "title": "LibreOffice Help · Choosing PDF as the export format"
+    },
+    "atmost": {
+      "url": "https://openstax.org/books/statistics/pages/f-mathematical-phrases-symbols-and-formulas",
+      "title": "OpenStax · Mathematical statements and inclusive bounds"
+    },
+    "spatial": {
+      "url": "https://hamamatsu.magnet.fsu.edu/articles/digitalimagebasics.html",
+      "title": "FSU · Spatial resolution and fine detail"
+    },
+    "a21": {
+      "url": "https://www.ebookbou.edu.bd/Books/Text/OS/HSC/hsc_2851/Unit-05.pdf#page=22",
+      "title": "Bangladesh Open University · বাংলা · কর্তা · subject terminology only · PDF 22"
+    },
+    "a4": {
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/passives",
+      "title": "British Council · Passive forms by tense"
+    },
+    "a7": {
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/talking-about-past",
+      "title": "British Council · Completed events and past activity"
+    },
+    "a12": {
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/reported-speech-questions",
+      "title": "British Council · Word order in reported questions and requests"
+    },
+    "a16": {
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/relative-pronouns-relative-clauses",
+      "title": "British Council · Who, which and that in relative clauses"
+    },
+    "a19": {
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/questions-negatives",
+      "title": "British Council · Making a negative with did"
+    },
+    "a23": {
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/present-perfect",
+      "title": "British Council · Present perfect and since"
+    },
+    "mass": {
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/uncount-nouns",
+      "title": "British Council · Why information is uncountable"
+    },
+    "agree": {
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/verbs-followed-ing-or-infinitive?page=1",
+      "title": "British Council · Verbs followed by a to-infinitive"
+    },
+    "cut": {
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/irregular-verbs",
+      "title": "British Council · Irregular past forms and participles"
+    },
+    "requests": {
+      "url": "https://learnenglish.britishcouncil.org/comment/184503",
+      "title": "British Council · Negative instructions in reported speech"
+    }
+  }
+}

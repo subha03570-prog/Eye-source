@@ -1,0 +1,651 @@
+{
+  "original": "https://www.nptel.ac.in/courses/112102304",
+  "fallback": "https://nptel.ac.in/courses/112103019",
+  "lessons": {
+    "G1": [
+      "tools",
+      "lines",
+      "letters",
+      "scale",
+      "layout",
+      "radius"
+    ],
+    "G2": [
+      "conics",
+      "locus"
+    ],
+    "G3": [
+      "point",
+      "end",
+      "incline",
+      "true"
+    ],
+    "G4": [
+      "plane",
+      "hinge",
+      "area",
+      "disc"
+    ],
+    "G5": [
+      "prism",
+      "round",
+      "baseView",
+      "visibility"
+    ],
+    "G6": [
+      "cut",
+      "points",
+      "hatch",
+      "oblique"
+    ],
+    "G7": [
+      "unfold",
+      "seam",
+      "transfer",
+      "cone",
+      "sphere"
+    ],
+    "G8": [
+      "axes",
+      "ratio",
+      "box",
+      "ellipse"
+    ],
+    "G9": [
+      "views",
+      "angles",
+      "aux",
+      "visibility"
+    ],
+    "G10": [
+      "snap",
+      "edit"
+    ],
+    "G11": [
+      "layout",
+      "radius",
+      "datum",
+      "pattern",
+      "assoc",
+      "print"
+    ],
+    "G12": [
+      "body",
+      "change"
+    ]
+  },
+  "items": {
+    "eng-G1-graphics-1": {
+      "sections": [
+        "scale"
+      ],
+      "check": "Put both lengths in the same unit. The drawing is longer, so the scale must exceed 1."
+    },
+    "eng-G1-graphics-2": {
+      "sections": [
+        "scale"
+      ],
+      "check": "A millimetre on paper represents 50 mm on the wall. Convert the result to metres only at the end."
+    },
+    "eng-G1-graphics-3": {
+      "sections": [
+        "radius"
+      ],
+      "check": "Sketch a line across the centre. It covers two 8 mm radii."
+    },
+    "eng-G1-graphics-4": {
+      "sections": [
+        "layout"
+      ],
+      "check": "If a part is made to 35 mm, it cannot also be 36 mm. Check the approved design before removing a conflicting dimension."
+    },
+    "eng-G1-graphics-5": {
+      "sections": [
+        "layout"
+      ],
+      "check": "Trace the visible outline with your finger. The dimension text and crossing lines should leave that outline easy to follow."
+    },
+    "eng-G1-viva-1": {
+      "sections": [
+        "radius"
+      ],
+      "check": "Check the endpoints. A diameter joins two points on the circle through the centre."
+    },
+    "eng-G1-viva-2": {
+      "sections": [
+        "letters"
+      ],
+      "check": "Try a smaller print. Uneven heights and cramped spaces make similar characters hard to distinguish."
+    },
+    "eng-G1-viva-3": {
+      "sections": [
+        "tools"
+      ],
+      "check": "Both divider legs are points. A drawing compass also carries a lead, which leaves an arc."
+    },
+    "eng-G3-graphics-1": {
+      "sections": [
+        "point"
+      ],
+      "check": "Height is measured up from HP. A height of zero puts the front view on the reference line."
+    },
+    "eng-G3-graphics-2": {
+      "sections": [
+        "point"
+      ],
+      "check": "Mark +15 mm for the front view and −25 mm for the unfolded plan. The gap is 15 − (−25) mm."
+    },
+    "eng-G3-graphics-3": {
+      "sections": [
+        "incline"
+      ],
+      "check": "The length in plan is adjacent to the angle with HP. At 0° it must be the full 60 mm."
+    },
+    "eng-G3-graphics-4": {
+      "sections": [
+        "true"
+      ],
+      "check": "Check the square of the result against the sum of the three squared changes. Both give 169 mm²."
+    },
+    "eng-G3-graphics-5": {
+      "sections": [
+        "end"
+      ],
+      "check": "Looking straight down the vertical line, the nearer end hides the farther end."
+    },
+    "eng-G3-viva-1": {
+      "sections": [
+        "incline"
+      ],
+      "check": "A front view drops depth. The length survives exactly when the depth change is zero."
+    },
+    "eng-G3-viva-2": {
+      "sections": [
+        "point"
+      ],
+      "check": "A vertical guide through one view gives the horizontal position of the other. Heights and depths can differ."
+    },
+    "eng-G4-graphics-1": {
+      "sections": [
+        "plane",
+        "area"
+      ],
+      "check": "The sheet keeps its physical area. Only its image collapses to a line."
+    },
+    "eng-G4-graphics-2": {
+      "sections": [
+        "area",
+        "hinge"
+      ],
+      "check": "Keep the width fixed. At 60° the visible height halves, so the projected area halves too."
+    },
+    "eng-G4-graphics-3": {
+      "sections": [
+        "area"
+      ],
+      "check": "Divide projected area by true area. Take the inverse cosine in degrees. The acute angle fixes the choice."
+    },
+    "eng-G4-graphics-4": {
+      "sections": [
+        "hinge"
+      ],
+      "check": "Imagine a door moving on a hinge. Any point on the hinge has zero distance from the rotation axis."
+    },
+    "eng-G4-graphics-5": {
+      "sections": [
+        "disc"
+      ],
+      "check": "One diameter stays parallel to the viewing plane. A second diameter shortens. Face-on gives a circle and edge-on gives a line."
+    },
+    "eng-G4-viva-1": {
+      "sections": [
+        "hinge"
+      ],
+      "check": "Label all corners in the true shape first. The same labels tell you which distances to transfer after the tilt."
+    },
+    "eng-G4-viva-2": {
+      "sections": [
+        "plane",
+        "prism"
+      ],
+      "check": "A lamina is modelled with zero thickness. A solid encloses a volume and can hide its rear edges."
+    },
+    "eng-G5-graphics-1": {
+      "sections": [
+        "prism"
+      ],
+      "check": "Count only edges joining the two bases, one from each base vertex. Leave the edges around each rim out."
+    },
+    "eng-G5-graphics-2": {
+      "sections": [
+        "round",
+        "baseView"
+      ],
+      "check": "The axis appears at full height. The extreme generators are separated by one diameter."
+    },
+    "eng-G5-graphics-3": {
+      "sections": [
+        "prism",
+        "baseView"
+      ],
+      "check": "In a right regular pyramid the apex is directly above the base centre. Join opposite corners to locate it."
+    },
+    "eng-G5-graphics-4": {
+      "sections": [
+        "visibility"
+      ],
+      "check": "A shared elevation fixes width and height. Check the remaining coordinate, depth, from the viewing side."
+    },
+    "eng-G5-graphics-5": {
+      "sections": [
+        "round",
+        "baseView"
+      ],
+      "check": "Look along the cylinder axis. Both ends project to the same circle."
+    },
+    "eng-G5-viva-1": {
+      "sections": [
+        "prism"
+      ],
+      "check": "Use a view that shows the height. An end view alone can hide how the edges meet."
+    },
+    "eng-G5-viva-2": {
+      "sections": [
+        "round",
+        "transfer"
+      ],
+      "check": "An imagined generator gives a fixed position around the rim for transferring a cut height."
+    },
+    "eng-G6-graphics-1": {
+      "sections": [
+        "cut",
+        "prism"
+      ],
+      "check": "Each plane parallel to that face crosses four parallel edges at the same offset. The side length stays fixed."
+    },
+    "eng-G6-graphics-2": {
+      "sections": [
+        "disc",
+        "cut"
+      ],
+      "check": "Distinguish the true circular cut from its tilted image. An auxiliary view parallel to the cut recovers the circle."
+    },
+    "eng-G6-graphics-3": {
+      "sections": [
+        "hatch"
+      ],
+      "check": "Follow the cutting plane across the hole. Stop at the first wall and resume on the far wall."
+    },
+    "eng-G6-graphics-4": {
+      "sections": [
+        "oblique",
+        "cut"
+      ],
+      "check": "The complete oblique cut must stay between the two ends. A cut that meets an end rim can be clipped."
+    },
+    "eng-G6-graphics-5": {
+      "sections": [
+        "points"
+      ],
+      "check": "Label the intersection by position. Several edge calculations can return the same point."
+    },
+    "eng-G6-viva-1": {
+      "sections": [
+        "cut"
+      ],
+      "check": "Look along the normal to the cut. A plane parallel to the section shows all in-plane lengths at full scale."
+    },
+    "eng-G6-viva-2": {
+      "sections": [
+        "hatch"
+      ],
+      "check": "Imagine standing behind the arrow tail and looking along its shaft."
+    },
+    "eng-G7-graphics-2": {
+      "sections": [
+        "unfold"
+      ],
+      "check": "The unfolded faces are three rectangles of common height 80 mm. Their widths sum to 120 mm. Exclude the two ends."
+    },
+    "eng-G7-graphics-4": {
+      "sections": [
+        "sphere"
+      ],
+      "check": "A globe flattened into a map changes distances. Narrow patches approximate the surface with less distortion."
+    },
+    "eng-G7-graphics-5": {
+      "sections": [
+        "transfer"
+      ],
+      "check": "Unroll the base circumference first. Transfer heights at matching generators and check that the two copies of the seam meet."
+    },
+    "eng-G7-viva-1": {
+      "sections": [
+        "seam"
+      ],
+      "check": "Mark one generator as the start and finish. Any extra width for joining material is a separate allowance."
+    },
+    "eng-G7-viva-2": {
+      "sections": [
+        "cone"
+      ],
+      "check": "A thread stretched on the surface from tip to rim measures the sector radius. The axis lies inside."
+    },
+    "eng-G8-graphics-1": {
+      "sections": [
+        "axes"
+      ],
+      "check": "Follow the three positive rays in turn around the origin. Their three equal gaps fill a full turn."
+    },
+    "eng-G8-graphics-2": {
+      "sections": [
+        "ratio"
+      ],
+      "check": "Use the exact scale cos 45° / cos 30° = √(2/3). Rounding it to 0.816 before multiplication changes the last digit."
+    },
+    "eng-G8-graphics-3": {
+      "sections": [
+        "ellipse"
+      ],
+      "check": "Project the four points of contact of a circle with its enclosing square. They land at the midpoints of the rhombus sides."
+    },
+    "eng-G8-graphics-4": {
+      "sections": [
+        "axes",
+        "box"
+      ],
+      "check": "Measure offsets along the axes, then join the endpoints. A face diagonal can have a different shortening factor."
+    },
+    "eng-G8-graphics-5": {
+      "sections": [
+        "axes"
+      ],
+      "check": "The prompt asks for full scale. Add the vertical lengths without applying a projection factor."
+    },
+    "eng-G8-viva-1": {
+      "sections": [
+        "types"
+      ],
+      "check": "Extend two parallel receding edges. In isometry they stay parallel. A perspective view can bring them to a common vanishing point."
+    },
+    "eng-G8-viva-2": {
+      "sections": [
+        "box"
+      ],
+      "check": "Mark the maximum length, width and height before cutting away smaller features."
+    },
+    "eng-G9-graphics-1": {
+      "sections": [
+        "aux",
+        "views"
+      ],
+      "check": "Depth is the distance from front to back. It runs up the plan and across the side view."
+    },
+    "eng-G9-graphics-2": {
+      "sections": [
+        "visibility",
+        "lines"
+      ],
+      "check": "Project down from the two outer tangents of the plan circle. Draw hidden lines only where material blocks the view."
+    },
+    "eng-G9-graphics-3": {
+      "sections": [
+        "views"
+      ],
+      "check": "Line up the two left limits. The right limits should now agree for corresponding extents."
+    },
+    "eng-G9-graphics-4": {
+      "sections": [
+        "views"
+      ],
+      "check": "Imagine a pocket visible only from the back. The outside silhouette can stay the same even though the object has changed."
+    },
+    "eng-G9-graphics-5": {
+      "sections": [
+        "angles"
+      ],
+      "check": "Check the projection symbol first. The side view moves across the front view when you switch conventions."
+    },
+    "eng-G9-viva-1": {
+      "sections": [
+        "views"
+      ],
+      "check": "Try removing a view. Keep it if any size, shape or location would become ambiguous."
+    },
+    "eng-G9-viva-2": {
+      "sections": [
+        "aux"
+      ],
+      "check": "The reading uses an arc. A 45° line gives the same transfer because the two legs of a right isosceles triangle are equal."
+    },
+    "eng-G11-graphics-1": {
+      "sections": [
+        "layout",
+        "datum"
+      ],
+      "check": "Equal y coordinates make the centre distance the absolute difference in x."
+    },
+    "eng-G11-graphics-2": {
+      "sections": [
+        "radius",
+        "layout"
+      ],
+      "check": "A 10 mm diameter reaches 5 mm from its centre. The ligament is the material left between the rim and the edge."
+    },
+    "eng-G11-graphics-3": {
+      "sections": [
+        "pattern",
+        "radius"
+      ],
+      "check": "A quantity note describes size and count. The drawing still has to locate each centre. Follow the assigned drafting convention."
+    },
+    "eng-G11-graphics-4": {
+      "sections": [
+        "datum",
+        "layout"
+      ],
+      "check": "Two consecutive gaps of 10 ± 0.1 mm can give 20.2 mm overall. A direct dimension from the reference controls the endpoint independently."
+    },
+    "eng-G11-graphics-5": {
+      "sections": [
+        "print"
+      ],
+      "check": "First check that the title block fits in the printable area. Keep model dimensions at true size."
+    },
+    "eng-G11-viva-1": {
+      "sections": [
+        "assoc"
+      ],
+      "check": "Edit the geometry and regenerate the view. Confirm that the dimension is still attached and the value has changed."
+    },
+    "eng-G11-viva-2": {
+      "sections": [
+        "radius",
+        "layout"
+      ],
+      "check": "A centre mark identifies the position to measure from. The diameter alone does not locate the hole."
+    }
+  },
+  "refs": {
+    "tools": {
+      "title": "NPTEL · Compass and dividers",
+      "url": "https://archive.nptel.ac.in/content/storage2/courses/112103019/module1/lec1/5.html"
+    },
+    "lines": {
+      "title": "IIT Guwahati · Visible, hidden and construction lines (PDF 25)",
+      "url": "https://www.iitg.ac.in/rkbc/ME111/Lecture1%20Introduction.pdf#page=25"
+    },
+    "letters": {
+      "title": "Rajagiri · Lettering that survives copying (PDF 15)",
+      "url": "https://www.rajagiritech.ac.in/home/mech/Course_Content/Semester%20I%20and%20II/BE%20110%20Engineering%20Graphics/graphics.pdf#page=15"
+    },
+    "scale": {
+      "title": "BVRIT Hyderabad · Full size, reduction and enlargement (PDF 4)",
+      "url": "https://bvrithyderabad.edu.in/wp-content/uploads/2023/07/Engineering-Graphics-2.pdf#page=4"
+    },
+    "layout": {
+      "title": "University of Florida · Dimension placement and location from a datum (PDF 1)",
+      "url": "https://web.mae.ufl.edu/designlab/Lab%20Assignments/EML2322L%20Dimensioning%20Rules.pdf#page=1"
+    },
+    "radius": {
+      "title": "University of Florida · Circular holes, leader lines and radius symbols (PDF 2)",
+      "url": "https://web.mae.ufl.edu/designlab/Lab%20Assignments/EML2322L%20Dimensioning%20Rules.pdf#page=2"
+    },
+    "pattern": {
+      "title": "University of Florida · An example with four holes (PDF 4)",
+      "url": "https://web.mae.ufl.edu/designlab/Lab%20Assignments/EML2322L%20Dimensioning%20Rules.pdf#page=4"
+    },
+    "datum": {
+      "title": "IIT Guwahati · Chain and common reference dimensions (PDF 41)",
+      "url": "https://www.iitg.ac.in/rkbc/ME111/Lecture1%20Introduction.pdf#page=41"
+    },
+    "conics": {
+      "title": "IARE · Classifying conics with eccentricity (PDF 20)",
+      "url": "https://www.iare.ac.in/sites/default/files/lecture_notes/ENGINEERING%20DRAWING%20LECTURE%20NOTE.pdf#page=20"
+    },
+    "locus": {
+      "title": "IARE · Cycloids and involutes (PDF 39)",
+      "url": "https://www.iare.ac.in/sites/default/files/lecture_notes/ENGINEERING%20DRAWING%20LECTURE%20NOTE.pdf#page=39"
+    },
+    "types": {
+      "title": "NIT Calicut · Isometric and perspective views (PDF 9)",
+      "url": "https://nitc.ac.in/imgserver/uploads/attachments/Ed__5c3343c5-c3f9-468a-b114-8f33556810b4_.pdf#page=9"
+    },
+    "angles": {
+      "title": "BVRIT Hyderabad · First-angle and third-angle views (PDF 14)",
+      "url": "https://bvrithyderabad.edu.in/wp-content/uploads/2023/07/Engineering-Graphics-2.pdf#page=14"
+    },
+    "point": {
+      "title": "NIT Calicut · Unfolding the first quadrant (PDF 20)",
+      "url": "https://nitc.ac.in/imgserver/uploads/attachments/Ed__5c3343c5-c3f9-468a-b114-8f33556810b4_.pdf#page=20"
+    },
+    "end": {
+      "title": "NIT Calicut · A line perpendicular to a principal plane (PDF 30)",
+      "url": "https://nitc.ac.in/imgserver/uploads/attachments/Ed__5c3343c5-c3f9-468a-b114-8f33556810b4_.pdf#page=30"
+    },
+    "incline": {
+      "title": "NIT Calicut · A line inclined to HP and parallel to VP (PDF 34)",
+      "url": "https://nitc.ac.in/imgserver/uploads/attachments/Ed__5c3343c5-c3f9-468a-b114-8f33556810b4_.pdf#page=34"
+    },
+    "true": {
+      "title": "NIT Calicut · True length of a skew line (PDF 39)",
+      "url": "https://nitc.ac.in/imgserver/uploads/attachments/Ed__5c3343c5-c3f9-468a-b114-8f33556810b4_.pdf#page=39"
+    },
+    "plane": {
+      "title": "NIT Calicut · Plane figures and their edge views (PDF 63)",
+      "url": "https://nitc.ac.in/imgserver/uploads/attachments/Ed__5c3343c5-c3f9-468a-b114-8f33556810b4_.pdf#page=63"
+    },
+    "hinge": {
+      "title": "NIT Calicut · Tilting a rectangular lamina (PDF 68)",
+      "url": "https://nitc.ac.in/imgserver/uploads/attachments/Ed__5c3343c5-c3f9-468a-b114-8f33556810b4_.pdf#page=68"
+    },
+    "area": {
+      "title": "Stanford · How tilt changes projected area (PDF 33)",
+      "url": "https://gfxcourses.stanford.edu/cs248a/winter23content/media/radiometryreflection/10_materials.pdf#page=33"
+    },
+    "disc": {
+      "title": "NIT Calicut · A tilted circular face (PDF 72)",
+      "url": "https://nitc.ac.in/imgserver/uploads/attachments/Ed__5c3343c5-c3f9-468a-b114-8f33556810b4_.pdf#page=72"
+    },
+    "aux": {
+      "title": "NIT Calicut · Moving depth from plan to side view by an arc (PDF 83)",
+      "url": "https://nitc.ac.in/imgserver/uploads/attachments/Ed__5c3343c5-c3f9-468a-b114-8f33556810b4_.pdf#page=83"
+    },
+    "prism": {
+      "title": "NIT Calicut · Prism edges and pyramid vertices (PDF 98)",
+      "url": "https://nitc.ac.in/imgserver/uploads/attachments/Ed__5c3343c5-c3f9-468a-b114-8f33556810b4_.pdf#page=98"
+    },
+    "round": {
+      "title": "NIT Calicut · Generators of cylinders and cones (PDF 99)",
+      "url": "https://nitc.ac.in/imgserver/uploads/attachments/Ed__5c3343c5-c3f9-468a-b114-8f33556810b4_.pdf#page=99"
+    },
+    "baseView": {
+      "title": "NIT Calicut · Axis normal to a principal plane (PDF 100)",
+      "url": "https://nitc.ac.in/imgserver/uploads/attachments/Ed__5c3343c5-c3f9-468a-b114-8f33556810b4_.pdf#page=100"
+    },
+    "visibility": {
+      "title": "BVRIT Hyderabad · Visibility and hidden details (PDF 30)",
+      "url": "https://bvrithyderabad.edu.in/wp-content/uploads/2023/07/Engineering-Graphics-2.pdf#page=30"
+    },
+    "cut": {
+      "title": "NIT Calicut · Cutting plane and true section (PDF 128)",
+      "url": "https://nitc.ac.in/imgserver/uploads/attachments/Ed__5c3343c5-c3f9-468a-b114-8f33556810b4_.pdf#page=128"
+    },
+    "points": {
+      "title": "NIT Calicut · Transferring intersection points (PDF 130)",
+      "url": "https://nitc.ac.in/imgserver/uploads/attachments/Ed__5c3343c5-c3f9-468a-b114-8f33556810b4_.pdf#page=130"
+    },
+    "hatch": {
+      "title": "Texas A&M · Viewing arrows and hatching cut material (PDF 8)",
+      "url": "https://retmanufacturing.engr.tamu.edu/wp-content/uploads/sites/183/2019/06/RET19_project1_handout_2.pdf#page=8"
+    },
+    "oblique": {
+      "title": "Brown University · Oblique slices of a cylinder",
+      "url": "https://www.math.brown.edu/tbanchof/Beyond3D.new/chapter3/s3_5.html"
+    },
+    "unfold": {
+      "title": "IIT Guwahati · Perimeter, height and seam of a prism (PDF 13)",
+      "url": "https://www.iitg.ac.in/rkbc/ME111/Lecture14%20Development%20of%20surfaces%20-%20pkghosh.pdf#page=13"
+    },
+    "sphere": {
+      "title": "IIT Guwahati · Limits of flat patterns for double curvature (PDF 7)",
+      "url": "https://www.iitg.ac.in/rkbc/ME111/Lecture14%20Development%20of%20surfaces%20-%20pkghosh.pdf#page=7"
+    },
+    "seam": {
+      "title": "IIT Guwahati · Cylinder stretch-out and seam (PDF 15)",
+      "url": "https://www.iitg.ac.in/rkbc/ME111/Lecture14%20Development%20of%20surfaces%20-%20pkghosh.pdf#page=15"
+    },
+    "transfer": {
+      "title": "NIT Calicut · Transferring cut heights to a cylinder pattern (PDF 152)",
+      "url": "https://nitc.ac.in/imgserver/uploads/attachments/Ed__5c3343c5-c3f9-468a-b114-8f33556810b4_.pdf#page=152"
+    },
+    "cone": {
+      "title": "IIT Guwahati · True generator length for a cone (PDF 18)",
+      "url": "https://www.iitg.ac.in/rkbc/ME111/Lecture14%20Development%20of%20surfaces%20-%20pkghosh.pdf#page=18"
+    },
+    "axes": {
+      "title": "BVRIT Hyderabad · Axes and full-size isometric views (PDF 48)",
+      "url": "https://bvrithyderabad.edu.in/wp-content/uploads/2023/07/Engineering-Graphics-2.pdf#page=48"
+    },
+    "ratio": {
+      "title": "NIT Calicut · Constructing the reduced isometric scale (PDF 159)",
+      "url": "https://nitc.ac.in/imgserver/uploads/attachments/Ed__5c3343c5-c3f9-468a-b114-8f33556810b4_.pdf#page=159"
+    },
+    "box": {
+      "title": "NIT Calicut · From several views to isometry (PDF 160)",
+      "url": "https://nitc.ac.in/imgserver/uploads/attachments/Ed__5c3343c5-c3f9-468a-b114-8f33556810b4_.pdf#page=160"
+    },
+    "ellipse": {
+      "title": "NIT Calicut · Isometric circle inside a rhombus (PDF 164)",
+      "url": "https://nitc.ac.in/imgserver/uploads/attachments/Ed__5c3343c5-c3f9-468a-b114-8f33556810b4_.pdf#page=164"
+    },
+    "views": {
+      "title": "MIT OpenCourseWare · Selecting views, hidden detail and sections",
+      "url": "https://ocw.mit.edu/courses/2-007-design-and-manufacturing-i-spring-2009/pages/related-resources/drawing_and_sketching/"
+    },
+    "snap": {
+      "title": "BVRIT Hyderabad · Object snaps and tracking (PDF 53)",
+      "url": "https://bvrithyderabad.edu.in/wp-content/uploads/2023/07/Engineering-Graphics-2.pdf#page=53"
+    },
+    "edit": {
+      "title": "BVRIT Hyderabad · Offset, trim and extend (PDF 55)",
+      "url": "https://bvrithyderabad.edu.in/wp-content/uploads/2023/07/Engineering-Graphics-2.pdf#page=55"
+    },
+    "print": {
+      "title": "Autodesk · Page setup and plot area",
+      "url": "https://help.autodesk.com/cloudhelp/2026/ENU/AutoCAD-Core/files/GUID-264D3513-0D22-4461-82D6-14F391BC5CDE.htm"
+    },
+    "assoc": {
+      "title": "Autodesk · Associative dimensions and updates",
+      "url": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-LT/files/GUID-8B7E8C96-C30D-409E-881E-7942871E80DA.htm"
+    },
+    "body": {
+      "title": "Autodesk · Making a solid from a profile",
+      "url": "https://help.autodesk.com/cloudhelp/ENU/Fusion-Model/files/GUID-02F9ADA3-7556-42A9-8AD1-552728D537AB.htm"
+    },
+    "change": {
+      "title": "Autodesk · Fillets and chamfers",
+      "url": "https://help.autodesk.com/cloudhelp/ENU/Fusion-Model/files/SLD-MODIFY-SOLID-BODY.htm"
+    }
+  }
+}

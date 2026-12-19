@@ -1,0 +1,90 @@
+[
+  [
+    [
+      "How closely do four tiles estimate the volume under z = x² + y² on the square 0 ≤ x,y ≤ 2?",
+      "Split each side at 1. Each tile has area 1. The first centre is (0.5, 0.5), so its sampled height is 0.5. The other three centre heights are 2.5, 2.5 and 4.5. The four boxes give 10 cubic units. For an exact check, integrate x² + y² in y from 0 to 2. This gives 2x² + 8/3. Integrating in x from 0 to 2 gives 32/3. The four-tile estimate falls short by 2/3 of a cubic unit because each tile uses just one height."
+    ],
+    [
+      "A flat panel covers 0 ≤ x ≤ 3 and 0 ≤ y ≤ 2 in metres. A rectangular corner with 1 ≤ x ≤ 3 and 1 ≤ y ≤ 2 is missing. Pressure normal to the panel is 2 + y pascals. What force acts on it?",
+      "One pascal is one newton per square metre. Multiply pressure by each tiny area and add. It is easier to include the missing corner briefly. The whole rectangle gives 3 times the integral of 2 + y from 0 to 2, or 3 × 6 = 18 N. The missing corner is 2 m wide. Its hypothetical force is 2 × [2y + y²/2] from 1 to 2, or 7 N. Subtraction leaves 11 N. Removing one third of the area removes more than one third of the force because the cut is in the high-pressure part."
+    ],
+    [
+      "A coating has density a + bxy in g/cm², using the numerical coordinates in cm. On 0 ≤ x ≤ 2 and 0 ≤ y ≤ 1 the left half contains 2 g and the right half contains 4 g. Can you recover both constants?",
+      "One total mass would give only one equation. Use each half separately. Integrating a + bxy in y from 0 to 1 gives a + bx/2. Over the left half, x runs from 0 to 1, so the mass is a + b/4 = 2. Over the right half, x runs from 1 to 2, giving a + 3b/4 = 4. Subtracting eliminates a and gives b/2 = 2, so b = 4 and a = 1. Check the whole plate by integrating 1 + 2x from 0 to 2. It gives 6 g, the sum of the two observations."
+    ],
+    [
+      "A quantity accumulates over 0 ≤ x ≤ t, 0 ≤ y ≤ 2 with contribution 1 + xy per unit area. At what nonnegative t does the total reach 8, and how fast is it growing then?",
+      "The upper edge t is a parameter. Keep it in the answer until the last step. A vertical strip contributes [y + xy²/2] from y = 0 to 2, giving 2 + 2x per unit width. Integrating from x = 0 to t gives F(t) = 2t + t². The equation F(t) = 8 factors as (t − 2)(t + 4) = 0, so t = 2 is allowed. The rate F′(t) = 2 + 2t is 6 there. This is exactly the contribution per unit width of the strip at the moving edge."
+    ],
+    [
+      "The surfaces z = x and z = y cross above the unit square 0 ≤ x,y ≤ 1. How much space lies between them?",
+      "Above each floor point the thickness is the larger height minus the smaller, so it is |x − y|. On the half below the diagonal y = x, the upper surface is z = x. Integrating x − y from y = 0 to x gives x²/2. Then integrate x²/2 from 0 to 1 to get 1/6. Exchanging x and y reflects this half into the other without changing the thickness. Double 1/6 to get 1/3 cubic unit. A signed difference over the entire square would cancel the two halves."
+    ]
+  ],
+  [
+    [
+      "For −1 ≤ x ≤ 1 and x⁴ ≤ y ≤ 1, integrate y using horizontal slices. How do you keep the left half of the region?",
+      "The lowest y is 0 and the highest is 1. At fixed y the condition x⁴ ≤ y allows negative and positive x. The endpoints are −y^(1/4) and +y^(1/4). For instance y = 1/16 gives a slice from −1/2 to 1/2. Since y stays fixed along that slice, its integral in x is y times the width, or 2y^(5/4). Integrating from 0 to 1 gives [8y^(9/4)/9] from 0 to 1 = 8/9. Keeping just the positive fourth root as the right end and starting at zero would halve the result."
+    ],
+    [
+      "A region has 0 ≤ x ≤ ln 3 and 1 ≤ y ≤ eˣ. Which side of x = ln y belongs to a reversed slice, and what is the area?",
+      "The exponential increases with x. Thus y ≤ eˣ means ln y ≤ x. At height y = 2 the allowed x values begin at ln 2 and go right to ln 3. Over all heights, 1 ≤ y ≤ 3. A horizontal strip has width ln 3 − ln y. Its integral in y is y ln 3 − y ln y + y, since the derivative of y ln y is ln y + 1. Substituting 3 and 1 gives 2 − ln 3. As a check, vertical strips give the same result by integrating eˣ − 1."
+    ],
+    [
+      "Can one horizontal interval describe the region −1 ≤ x ≤ 1, 0 ≤ y ≤ |x|? Reverse the order and integrate x².",
+      "At y = 1/2, the middle interval −1/2 < x < 1/2 is absent. In general, for 0 ≤ y ≤ 1 use two pieces, from −1 to −y and from y to 1. The values of x² match across the y-axis, so both pieces contribute equally. Twice the integral of x² from y to 1 is 2(1 − y³)/3. Integrating in y from 0 to 1 gives (2/3)(1 − 1/4) = 1/2. A single interval from −1 to 1 at every height would fill the missing gap."
+    ],
+    [
+      "Two vertical descriptions cover one region. For −1 ≤ x ≤ 0 the roof is y = 1 + x, and for 0 ≤ x ≤ 1 it is y = 1 − x². Both start at y = 0. Can one reversed integral give the integral of x?",
+      "The roof pieces meet at (0, 1). For any y from 0 to 1, the left edge comes from the line, x = y − 1. The right edge comes from the nonnegative branch of the parabola, x = √(1 − y). The two pieces touch at x = 0, so no gap remains. The integral of x across that strip is half the difference of the squared endpoints, [(1 − y) − (1 − y)²]/2. This simplifies to (y − y²)/2. Its integral from 0 to 1 is (1/2 − 1/3)/2 = 1/12."
+    ],
+    [
+      "For 1 ≤ x ≤ 2, an inner integral of y runs from y = 1/x down to 0. Reverse the integration order without losing the sign.",
+      "First put 0 below 1/x and keep a minus sign outside. The region now satisfies xy ≤ 1. At heights from 0 to 1/2 every x from 1 to 2 works. Above 1/2 the right edge becomes 1/y, ending at y = 1. Integrating y in x first gives y times the width. The first piece contributes the integral of y from 0 to 1/2, or 1/8. The second contributes the integral of 1 − y from 1/2 to 1, also 1/8. Restore the outside minus sign. The original integral equals −1/4."
+    ]
+  ],
+  [
+    [
+      "A circular garden of radius 6 m needs two equal-area watering zones, a central disc and an outer ring. Why is the dividing radius larger than 3 m?",
+      "Call the dividing radius b. A very thin ring at radius r has area about 2πr times its thickness. Integrating 2πr from 0 to b gives πb², while the entire garden has area 36π. The inner target is 18π, so b² = 18 and b = 3√2 m, about 4.24 m. At 3 m the central disc would have just 9π m², one quarter of the total. Wider rings farther out account for the difference."
+    ],
+    [
+      "Find the common area of the unit discs centred at (0, 0) and (1, 0). Where does the radial boundary switch?",
+      "On a ray from the origin the first disc ends at r = 1. Expanding (x − 1)² + y² ≤ 1 gives r² ≤ 2r cos θ. The second disc therefore ends at 2 cos θ on the right half-plane. Use the shorter radius. In the upper half it switches where 2 cos θ = 1, at π/3. Integrating r from 0 to the chosen radius gives half its square. Doubling for the lower half cancels that half. The area is π/3 plus the integral of 4 cos²θ from π/3 to π/2. Using 4 cos²θ = 2 + 2 cos(2θ) gives 2π/3 − √3/2."
+    ],
+    [
+      "On a curved strip 1 ≤ r ≤ 2, 0 ≤ θ ≤ π/4 the height is 1 + cos(2θ). How does direction affect the volume?",
+      "At a fixed angle the height is the same all along the ray. Add the radial tiles first. Integrating r from 1 to 2 gives (4 − 1)/2 = 3/2. Now integrate the height over the angles in radians. An antiderivative is θ + sin(2θ)/2, giving π/4 + 1/2. Multiply to get 3π/8 + 3/4 cubic units. The same strip at constant height 1 would give only 3π/8. The extra 3/4 comes entirely from the direction-dependent term."
+    ],
+    [
+      "A triangular region lies between the rays θ = 0 and θ = π/3 and stops at the vertical wall x = 1. Does the wall mean r = 1?",
+      "Only on the first ray. Since x = r cos θ, the wall gives r = 1/cos θ, also called sec θ. It reaches 2 on the last ray. The area from r = 0 to this wall contributes half of sec²θ per radian. Integrate from 0 to π/3 to get [(tan θ)/2] at those endpoints, or √3/2. For a separate check the triangle has base 1 along the x-axis and height tan(π/3) = √3 at the wall. Half the product agrees."
+    ],
+    [
+      "An ideal signal has intensity 1/r per unit area for 0 < r ≤ 2. Can its total be finite even though the formula grows without bound near the centre?",
+      "Leave a tiny circular hole of radius ε, where 0 < ε < 2. Everywhere left, multiplying 1/r by the area factor r gives 1. Integrating in r from ε to 2 contributes 2 − ε per radian. The whole turn gives 2π(2 − ε). Let ε approach zero through positive values to get 4π. This limiting calculation is called an improper integral. The central value was never evaluated. The missing contribution shrinks like 2π ε even as the intensity near the hole increases."
+    ]
+  ],
+  [
+    [
+      "A trough is 3 m wide and extends from x = 0 to 4 m. Its bottom is at z = x/2 and the water surface is at z = 1.5 m. What volume of water is actually present?",
+      "The wet floor ends where x/2 = 1.5, at x = 3. Beyond this the bottom is higher than the water. For each x from 0 to 3, let y run from 0 to 3 across the width. For each pair (x, y), integrate 1 from z = x/2 up to 1.5. This gives depth 1.5 − x/2. The y integral gives 3(1.5 − x/2). Integrating in x gives 3[1.5x − x²/4] from 0 to 3, or 6.75 m³. The final metre contributes no water."
+    ],
+    [
+      "A solid has 0 ≤ y ≤ 2, 0 ≤ z ≤ 1 and yz ≤ x ≤ yz + 2. Why does multiplying the full coordinate ranges overestimate its volume?",
+      "The overall x range is 0 to 4, but at y = 1 and z = 1/2 the allowed x values run only from 1/2 to 5/2. Use x as the innermost coordinate. Its interval moves, yet integrating 1 along it always gives (yz + 2) − yz = 2. The y integral from 0 to 2 gives 4, and the z integral from 0 to 1 leaves 4 cubic units. The enclosing box has volume 4 × 2 × 1 = 8. Half of that box lies outside the solid."
+    ],
+    [
+      "A solid unit ball centred at the origin has density 1 + z in consistent units. Does its mass centre lie at the geometric centre?",
+      "The upper half is denser. At height z, the circular slice has radius √(1 − z²), so integrating over that slice gives area π(1 − z²). For mass, multiply by 1 + z and integrate from −1 to 1. Odd powers cancel, leaving π times the integral of 1 − z², or 4π/3. To weight each mass by height, include one more factor z. Only z² − z⁴ survives, giving π(2/3 − 2/5) = 4π/15. Divide this height moment by mass to get z̄ = 1/5. Left-right and front-back symmetry put the other coordinates at zero."
+    ],
+    [
+      "A unit cube carries the value of the largest of x, y and z at each point. How can symmetry give the average without sorting all six possible orders?",
+      "Use 0 ≤ x,y,z ≤ 1. There are three equal contributions according to which coordinate is largest. Ties occur on planes of zero volume. In the part where z is largest, x and y each run independently from 0 to z. The value there is z. Integrating it in x gives z², then in y gives z³. Integrating z³ from 0 to 1 gives 1/4. All three parts together give 3/4. The cube volume is 1, so this is also the average. It exceeds 1/2, the average of any one coordinate."
+    ],
+    [
+      "Two perpendicular cylinders of radius 1 overlap where x² + z² ≤ 1 and y² + z² ≤ 1. Why do horizontal slices look square, and what is the common volume?",
+      "Choose a height z between −1 and 1. The first inequality confines x between −√(1 − z²) and +√(1 − z²). The second gives the same bounds for y independently. Each side is 2√(1 − z²), so integrating 1 in x and then y gives square area 4(1 − z²). Integrate that area in z to get 4[z − z³/3] from −1 to 1 = 16/3 cubic units. At z = 0 the side is 2. At both ends it shrinks to zero, as the geometry requires."
+    ]
+  ]
+]

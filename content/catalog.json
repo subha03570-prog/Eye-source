@@ -1,0 +1,982 @@
+[
+  {
+    "id": "M",
+    "code": "26-BS-M101",
+    "name": "Mathematics I",
+    "kind": "Theory",
+    "group": "AB",
+    "credit": 3,
+    "page": 10,
+    "units": [
+      {
+        "id": "M1",
+        "title": "Calculus of a Single Variable",
+        "topics": [
+          "Review in brief of limits, continuity and differentiation",
+          "successive differentiation and Leibnitz’s theorem",
+          "Rolle’s and the mean-value theorems",
+          "Taylor’s and Maclaurin’s series with elementary applications",
+          "maxima and minima of a function of one variable",
+          "definite and improper integrals and the reduction formulae in outline."
+        ],
+        "hours": 9
+      },
+      {
+        "id": "M2",
+        "title": "Calculus of Several Variables",
+        "topics": [
+          "Functions of two and more variables",
+          "partial derivatives",
+          "the total differential and its use in error estimation",
+          "the chain rule",
+          "Euler’s theorem on homogeneous functions",
+          "maxima and minima of a function of two variables and the method of Lagrange multipliers in outline."
+        ],
+        "hours": 9
+      },
+      {
+        "id": "M3",
+        "title": "Multiple Integrals",
+        "topics": [
+          "Double integrals in Cartesian and polar coordinates",
+          "change of order of integration",
+          "computation of area and volume",
+          "the idea of the triple integral."
+        ],
+        "hours": 8
+      },
+      {
+        "id": "M4",
+        "title": "Matrices and Linear Algebra",
+        "topics": [
+          "Rank of a matrix by elementary transformation",
+          "consistency and solution of a linear system",
+          "eigenvalues and eigenvectors",
+          "the Cayley–Hamilton theorem and its use",
+          "diagonalisation in outline. The linear-algebra content is generic",
+          "discipline-specific extensions are left to Mathematics-III."
+        ],
+        "hours": 10
+      }
+    ]
+  },
+  {
+    "id": "P",
+    "code": "26-BS-PH101",
+    "name": "Physics",
+    "kind": "Theory",
+    "group": "A",
+    "credit": 3,
+    "page": 12,
+    "units": [
+      {
+        "id": "P1",
+        "title": "Oscillations and Waves",
+        "topics": [
+          "Simple harmonic motion from the differential equation",
+          "damped and forced oscillations, resonance and the quality factor",
+          "coupled oscillators in outline",
+          "the wave equation, travelling and standing waves",
+          "superposition, beats and the Doppler effect."
+        ],
+        "hours": 8
+      },
+      {
+        "id": "P2",
+        "title": "Wave Optics",
+        "topics": [
+          "Interference — Young’s experiment, thin films, Newton’s rings",
+          "diffraction — single slit, the grating and its resolving power",
+          "polarisation — Malus’ law, double refraction, the quarter- and half-wave plate",
+          "the elements of the laser and of optical fibre."
+        ],
+        "hours": 8
+      },
+      {
+        "id": "P3",
+        "title": "Electromagnetism",
+        "topics": [
+          "Electrostatics and magnetostatics in review",
+          "the laws of Gauss, Faraday and Ampère",
+          "the displacement current",
+          "Maxwell’s equations in integral and differential form (statement and meaning)",
+          "the electromagnetic wave in vacuum in outline."
+        ],
+        "hours": 8
+      },
+      {
+        "id": "P4",
+        "title": "Quantum Physics",
+        "topics": [
+          "The failure of classical physics",
+          "the photoelectric and Compton effects",
+          "the de Broglie hypothesis and wave–particle duality",
+          "the uncertainty principle",
+          "the Schrödinger equation and the particle in a box",
+          "the quantum numbers in outline."
+        ],
+        "hours": 7
+      },
+      {
+        "id": "P5",
+        "title": "Solid-State and Modern Physics",
+        "topics": [
+          "Free-electron theory of metals in outline",
+          "the band theory of solids and the distinction of conductor, semiconductor and insulator",
+          "intrinsic and extrinsic semiconductors",
+          "superconductivity in brief",
+          "an introduction to nanomaterials and their engineering use."
+        ],
+        "hours": 5
+      }
+    ]
+  },
+  {
+    "id": "C",
+    "code": "26-BS-CH101",
+    "name": "Chemistry",
+    "kind": "Theory",
+    "group": "B",
+    "credit": 3,
+    "page": 14,
+    "units": [
+      {
+        "id": "C1",
+        "title": "Atomic and Molecular Structure",
+        "topics": [
+          "The Schrödinger equation and the particle in a box as a model",
+          "atomic and molecular orbitals",
+          "molecular-orbital theory of diatomic molecules, bond order and magnetic behaviour",
+          "π-molecular orbitals of conjugated systems",
+          "band theory of solids in outline",
+          "crystal-field splitting and the colour of transition-metal complexes."
+        ],
+        "hours": 8
+      },
+      {
+        "id": "C2",
+        "title": "Thermodynamics, Equilibrium and Kinetics",
+        "topics": [
+          "The laws of thermodynamics in review",
+          "entropy, free energy and the criteria of spontaneity",
+          "chemical potential",
+          "chemical and phase equilibrium, the phase rule and simple phase diagrams",
+          "chemical kinetics — order, molecularity, the rate law, the Arrhenius equation and catalysis."
+        ],
+        "hours": 8
+      },
+      {
+        "id": "C3",
+        "title": "Electrochemistry and Corrosion",
+        "topics": [
+          "Electrode potential and the electrochemical series",
+          "the Nernst equation",
+          "galvanic and concentration cells",
+          "conductance",
+          "batteries — primary, secondary and the lithium-ion cell — and fuel cells",
+          "corrosion — mechanism, factors, and protection by coatings, cathodic protection and inhibitors."
+        ],
+        "hours": 7
+      },
+      {
+        "id": "C4",
+        "title": "Engineering Materials and Water",
+        "topics": [
+          "Polymers — addition and condensation polymerisation, thermoplastics and thermosets, elastomers, conducting and biodegradable polymers",
+          "composites and nanomaterials in outline. Water — hardness and its determination, boiler troubles, softening by lime–soda, zeolite and ion-exchange methods, and municipal treatment."
+        ],
+        "hours": 8
+      },
+      {
+        "id": "C5",
+        "title": "Instrumental Methods of Analysis",
+        "topics": [
+          "The basis of spectroscopy and the Beer–Lambert law",
+          "ultraviolet–visible, infrared and, in outline, nuclear magnetic resonance spectroscopy",
+          "elementary chromatography",
+          "the accuracy and precision of a measurement and the reporting of a result with its uncertainty."
+        ],
+        "hours": 5
+      }
+    ]
+  },
+  {
+    "id": "E",
+    "code": "26-ES-EE101",
+    "name": "Electrical & Electronics",
+    "kind": "Theory",
+    "group": "AB",
+    "credit": 4,
+    "page": 16,
+    "units": [
+      {
+        "id": "E1",
+        "title": "Basics of Electrical Wiring and Safety",
+        "topics": [
+          "Electrical safety — the effect of current on the body",
+          "earthing",
+          "the residual-current device",
+          "the Switch-Fuse Unit (SFU), MCB, ELCB and MCCB",
+          "types of wires and cables",
+          "the elements of the Indian wiring practice",
+          "types of batteries and their important characteristics."
+        ],
+        "hours": 3
+      },
+      {
+        "id": "E2",
+        "title": "Direct-Current Circuits",
+        "topics": [
+          "Circuit elements and their voltage–current relations",
+          "independent and dependent sources",
+          "Kirchhoff’s voltage and current laws",
+          "mesh and nodal analysis",
+          "star–delta transformation",
+          "superposition, Thevenin, Norton and maximum-power-transfer theorems",
+          "transient response of RL and RC circuits in outline."
+        ],
+        "hours": 9
+      },
+      {
+        "id": "E3",
+        "title": "Alternating-Current Circuits",
+        "topics": [
+          "Generation of alternating voltage",
+          "average and root-mean-square values, form and peak factors",
+          "phasor representation",
+          "analysis of R, L, C and series and parallel RLC circuits",
+          "impedance and admittance",
+          "real, reactive and apparent power, power factor and its improvement",
+          "series and parallel resonance",
+          "balanced three-phase systems, star and delta connection, and three-phase power measurement in outline."
+        ],
+        "hours": 8
+      },
+      {
+        "id": "E4",
+        "title": "Transformers and Rotating Machines",
+        "topics": [
+          "Single-phase transformer — construction, principle, equivalent circuit, losses, efficiency and regulation",
+          "the auto-transformer in outline. Direct-current machines — construction, e.m.f. and torque equations, types of excitation, characteristics and starting. Introduction to alternating-current motors (three-phase and single-phase), with the stepper motor and the brushless direct-current motor and a note on their use in automation."
+        ],
+        "hours": 6
+      },
+      {
+        "id": "E5",
+        "title": "Semiconductor Fundamentals and Diode Applications",
+        "topics": [
+          "Energy bands in solids",
+          "valence and conduction bands",
+          "insulators, semiconductors and conductors",
+          "intrinsic and extrinsic semiconductors",
+          "current in semiconductors by diffusion and drift",
+          "the p–n junction diode under forward and reverse bias and its current–voltage characteristic",
+          "breakdown — Zener and avalanche",
+          "rectifiers — half-wave and full-wave with filters",
+          "the Zener diode as a voltage regulator",
+          "the light-emitting diode and the photodiode."
+        ],
+        "hours": 7
+      },
+      {
+        "id": "E6",
+        "title": "Transistors and Operational Amplifiers",
+        "topics": [
+          "Bipolar junction transistor — structure and symbol, operation, modes, the CB, CE and CC characteristics and current-gain expressions, the Early effect, and the hybrid (h-parameter) model in outline. Field-effect transistor — the junction FET: circuit, symbol, drain and transfer characteristics, and the saturation drain current",
+          "the MOSFET — construction, operation and drain characteristics. The operational amplifier — the ideal op-amp, open-loop characteristics and parameters",
+          "the inverting, non-inverting, summing and difference amplifier."
+        ],
+        "hours": 11
+      }
+    ]
+  },
+  {
+    "id": "A",
+    "code": "26-AEC-101",
+    "name": "English for Communication Skills",
+    "kind": "Theory",
+    "group": "AB",
+    "credit": 2,
+    "page": 18,
+    "units": [
+      {
+        "id": "A1",
+        "title": "The Grammar and Vocabulary of Technical English",
+        "topics": [
+          "Parts of speech and sentence structure in review",
+          "common errors and their correction",
+          "tense, voice and concord",
+          "the vocabulary of technical English — word-formation, technical and sub-technical vocabulary, and precision of usage."
+        ],
+        "hours": 6
+      },
+      {
+        "id": "A2",
+        "title": "Reading and Comprehension",
+        "topics": [
+          "Reading strategies — skimming, scanning and intensive reading",
+          "comprehension of a technical passage",
+          "note-making and summarising",
+          "interpreting data presented in a table or figure. (May be carried partly by guided assignment in a short session.)"
+        ],
+        "hours": 6
+      },
+      {
+        "id": "A3",
+        "title": "Technical Writing",
+        "topics": [
+          "The technical paragraph and its coherence",
+          "the formal letter and the e-mail",
+          "the memorandum",
+          "the structure of the technical report",
+          "the description of a process and of an object",
+          "the abstract."
+        ],
+        "hours": 8
+      },
+      {
+        "id": "A4",
+        "title": "Listening, Speaking and Employability",
+        "topics": [
+          "Listening comprehension",
+          "pronunciation and stress in outline",
+          "the group discussion and the interview",
+          "the presentation",
+          "the résumé and the covering letter",
+          "communication for the workplace."
+        ],
+        "hours": 6
+      }
+    ]
+  },
+  {
+    "id": "PL",
+    "code": "26-BS-PH191",
+    "name": "Physics Lab",
+    "kind": "Practical",
+    "group": "A",
+    "credit": 1.5,
+    "page": 21,
+    "units": [
+      {
+        "id": "PL1",
+        "title": "Determination of the acceleration due to gravity by the bar or Kater’s pendulum",
+        "topics": [
+          "Determination of the acceleration due to gravity by the bar or Kater’s pendulum."
+        ],
+        "outcomes": "CO1, CO2"
+      },
+      {
+        "id": "PL2",
+        "title": "Determination of the spring constant and the acceleration due to gravity by a helical spring",
+        "topics": [
+          "Determination of the spring constant and the acceleration due to gravity by a helical spring."
+        ],
+        "outcomes": "CO2, CO3"
+      },
+      {
+        "id": "PL3",
+        "title": "Determination of the wavelength of light by Newton’s rings",
+        "topics": [
+          "Determination of the wavelength of light by Newton’s rings."
+        ],
+        "outcomes": "CO2, CO3"
+      },
+      {
+        "id": "PL4",
+        "title": "Determination of the wavelength of the spectral lines by a diffraction grating and the spectrometer",
+        "topics": [
+          "Determination of the wavelength of the spectral lines by a diffraction grating and the spectrometer."
+        ],
+        "outcomes": "CO2, CO3"
+      },
+      {
+        "id": "PL5",
+        "title": "Determination of the refractive index of the material of a prism by the spectrometer",
+        "topics": [
+          "Determination of the refractive index of the material of a prism by the spectrometer."
+        ],
+        "outcomes": "CO1, CO2"
+      },
+      {
+        "id": "PL6",
+        "title": "Determination of an unknown resistance by the Carey Foster bridge",
+        "topics": [
+          "Determination of an unknown resistance by the Carey Foster bridge."
+        ],
+        "outcomes": "CO2, CO3"
+      },
+      {
+        "id": "PL7",
+        "title": "Study of the characteristics of a p–n junction diode / the variation of a thermistor resistance with temperature",
+        "topics": [
+          "Study of the characteristics of a p–n junction diode / the variation of a thermistor resistance with temperature."
+        ],
+        "outcomes": "CO2, CO3"
+      },
+      {
+        "id": "PL8",
+        "title": "Determination of the specific resistance of a wire by the metre bridge",
+        "topics": [
+          "Determination of the specific resistance of a wire by the metre bridge."
+        ],
+        "outcomes": "CO2, CO4"
+      },
+      {
+        "id": "PL9",
+        "title": "Determination of the numerical aperture of an optical fibre / the wavelength of a laser by a grating",
+        "topics": [
+          "Determination of the numerical aperture of an optical fibre / the wavelength of a laser by a grating."
+        ],
+        "outcomes": "CO2, CO3"
+      },
+      {
+        "id": "PL10",
+        "title": "Determination of the Planck constant using light-emitting diodes",
+        "topics": [
+          "Determination of the Planck constant using light-emitting diodes."
+        ],
+        "outcomes": "CO2, CO3, CO4"
+      }
+    ]
+  },
+  {
+    "id": "CL",
+    "code": "26-BS-CH191",
+    "name": "Chemistry Lab",
+    "kind": "Practical",
+    "group": "B",
+    "credit": 1.5,
+    "page": 23,
+    "units": [
+      {
+        "id": "CL1",
+        "title": "Laboratory safety, the handling of reagents and glassware, measurement, significant figures and uncertainty; preparation of a standard solution",
+        "topics": [
+          "Laboratory safety, the handling of reagents and glassware, measurement, significant figures and uncertainty; preparation of a standard solution."
+        ],
+        "outcomes": "CO1, CO4"
+      },
+      {
+        "id": "CL2",
+        "title": "Determination of the total, permanent and temporary hardness of water by the EDTA method",
+        "topics": [
+          "Determination of the total, permanent and temporary hardness of water by the EDTA method."
+        ],
+        "outcomes": "CO1, CO2"
+      },
+      {
+        "id": "CL3",
+        "title": "Estimation of a carbonate–bicarbonate mixture by double-indicator titration",
+        "topics": [
+          "Estimation of a carbonate–bicarbonate mixture by double-indicator titration."
+        ],
+        "outcomes": "CO1, CO2"
+      },
+      {
+        "id": "CL4",
+        "title": "Determination of iron in a sample by a redox titration (permanganometry or dichromatometry)",
+        "topics": [
+          "Determination of iron in a sample by a redox titration (permanganometry or dichromatometry)."
+        ],
+        "outcomes": "CO1, CO2"
+      },
+      {
+        "id": "CL5",
+        "title": "Determination of the rate constant of the acid-catalysed hydrolysis of an ester",
+        "topics": [
+          "Determination of the rate constant of the acid-catalysed hydrolysis of an ester."
+        ],
+        "outcomes": "CO2, CO4"
+      },
+      {
+        "id": "CL6",
+        "title": "Determination of the strength of an acid by conductometric titration",
+        "topics": [
+          "Determination of the strength of an acid by conductometric titration."
+        ],
+        "outcomes": "CO2, CO3"
+      },
+      {
+        "id": "CL7",
+        "title": "Determination of the strength or dissociation constant of a weak acid by pH-metric titration",
+        "topics": [
+          "Determination of the strength or dissociation constant of a weak acid by pH-metric titration."
+        ],
+        "outcomes": "CO2, CO3"
+      },
+      {
+        "id": "CL8",
+        "title": "Verification of the Beer–Lambert law and colorimetric determination of a coloured species",
+        "topics": [
+          "Verification of the Beer–Lambert law and colorimetric determination of a coloured species."
+        ],
+        "outcomes": "CO2, CO3"
+      },
+      {
+        "id": "CL9",
+        "title": "Determination of the viscosity of a liquid and its variation with concentration",
+        "topics": [
+          "Determination of the viscosity of a liquid and its variation with concentration."
+        ],
+        "outcomes": "CO2"
+      },
+      {
+        "id": "CL10",
+        "title": "Determination of the cell constant and equivalent conductance of a strong electrolyte",
+        "topics": [
+          "Determination of the cell constant and equivalent conductance of a strong electrolyte."
+        ],
+        "outcomes": "CO2, CO3"
+      },
+      {
+        "id": "CL11",
+        "title": "Preparation of a simple polymer (phenol–formaldehyde or urea–formaldehyde) or of a metal complex",
+        "topics": [
+          "Preparation of a simple polymer (phenol–formaldehyde or urea–formaldehyde) or of a metal complex."
+        ],
+        "outcomes": "CO1"
+      }
+    ]
+  },
+  {
+    "id": "EL",
+    "code": "26-ES-EE191",
+    "name": "Electrical & Electronics Lab",
+    "kind": "Practical",
+    "group": "AB",
+    "credit": 1.5,
+    "page": 25,
+    "units": [
+      {
+        "id": "EL1",
+        "title": "Familiarisation with electrical safety, the multimeter, the oscilloscope, the function generator and the regulated power supply",
+        "topics": [
+          "Familiarisation with electrical safety, the multimeter, the oscilloscope, the function generator and the regulated power supply."
+        ],
+        "outcomes": "CO1"
+      },
+      {
+        "id": "EL2",
+        "title": "Verification of Kirchhoff’s voltage and current laws",
+        "topics": [
+          "Verification of Kirchhoff’s voltage and current laws."
+        ],
+        "outcomes": "CO1"
+      },
+      {
+        "id": "EL3",
+        "title": "Verification of the superposition theorem",
+        "topics": [
+          "Verification of the superposition theorem."
+        ],
+        "outcomes": "CO1"
+      },
+      {
+        "id": "EL4",
+        "title": "Verification of the Thevenin and Norton theorems / the maximum-power-transfer theorem",
+        "topics": [
+          "Verification of the Thevenin and Norton theorems / the maximum-power-transfer theorem."
+        ],
+        "outcomes": "CO1"
+      },
+      {
+        "id": "EL5",
+        "title": "Study of the series RLC circuit",
+        "topics": [
+          "Study of the series RLC circuit — resonance, the resonant frequency and the quality factor."
+        ],
+        "outcomes": "CO2"
+      },
+      {
+        "id": "EL6",
+        "title": "Measurement of power and power factor in a single-phase circuit and improvement of the power factor by a capacitor",
+        "topics": [
+          "Measurement of power and power factor in a single-phase circuit and improvement of the power factor by a capacitor."
+        ],
+        "outcomes": "CO2"
+      },
+      {
+        "id": "EL7",
+        "title": "Open-circuit and short-circuit test on a single-phase transformer / study of a DC machine",
+        "topics": [
+          "Open-circuit and short-circuit test on a single-phase transformer / study of a DC machine."
+        ],
+        "outcomes": "CO4"
+      },
+      {
+        "id": "EL8",
+        "title": "Study of the characteristics of the p–n junction diode and the Zener diode",
+        "topics": [
+          "Study of the characteristics of the p–n junction diode and the Zener diode."
+        ],
+        "outcomes": "CO3"
+      },
+      {
+        "id": "EL9",
+        "title": "Study of the half-wave and full-wave rectifier with and without a filter, and the Zener voltage regulator",
+        "topics": [
+          "Study of the half-wave and full-wave rectifier with and without a filter, and the Zener voltage regulator."
+        ],
+        "outcomes": "CO3"
+      },
+      {
+        "id": "EL10",
+        "title": "Study of the input and output characteristics of a bipolar junction transistor in the CE configuration",
+        "topics": [
+          "Study of the input and output characteristics of a bipolar junction transistor in the CE configuration."
+        ],
+        "outcomes": "CO3"
+      },
+      {
+        "id": "EL11",
+        "title": "Study of the JFET characteristics",
+        "topics": [
+          "Study of the JFET characteristics."
+        ],
+        "outcomes": "CO3"
+      },
+      {
+        "id": "EL12",
+        "title": "Study of the inverting and non-inverting mode of the operational amplifier",
+        "topics": [
+          "Study of the inverting and non-inverting mode of the operational amplifier."
+        ],
+        "outcomes": "CO5"
+      }
+    ]
+  },
+  {
+    "id": "G",
+    "code": "26-ES-ME191",
+    "name": "Engineering Graphics & Design",
+    "kind": "Practical",
+    "group": "A",
+    "credit": 2,
+    "page": 27,
+    "units": [
+      {
+        "id": "G1",
+        "title": "Introduction to engineering drawing",
+        "topics": [
+          "Introduction to engineering drawing — instruments, the BIS code (SP 46), lettering, lines and dimensioning; scales."
+        ],
+        "outcomes": "CO1"
+      },
+      {
+        "id": "G2",
+        "title": "Conic sections",
+        "topics": [
+          "Conic sections — the ellipse, parabola and hyperbola; the cycloid and the involute."
+        ],
+        "outcomes": "CO1"
+      },
+      {
+        "id": "G3",
+        "title": "Orthographic projection",
+        "topics": [
+          "Orthographic projection — projection of points and of straight lines."
+        ],
+        "outcomes": "CO2"
+      },
+      {
+        "id": "G4",
+        "title": "Projection of planes",
+        "topics": [
+          "Projection of planes."
+        ],
+        "outcomes": "CO2"
+      },
+      {
+        "id": "G5",
+        "title": "Projection of solids",
+        "topics": [
+          "Projection of solids — prism, pyramid, cylinder and cone in simple position."
+        ],
+        "outcomes": "CO2"
+      },
+      {
+        "id": "G6",
+        "title": "Section of solids and the true shape of the section",
+        "topics": [
+          "Section of solids and the true shape of the section."
+        ],
+        "outcomes": "CO3"
+      },
+      {
+        "id": "G7",
+        "title": "Development of surfaces of simple solids",
+        "topics": [
+          "Development of surfaces of simple solids."
+        ],
+        "outcomes": "CO3"
+      },
+      {
+        "id": "G8",
+        "title": "Isometric projection and isometric view of simple solids and their combinations",
+        "topics": [
+          "Isometric projection and isometric view of simple solids and their combinations."
+        ],
+        "outcomes": "CO3"
+      },
+      {
+        "id": "G9",
+        "title": "Conversion of a pictorial view to orthographic views and vice versa",
+        "topics": [
+          "Conversion of a pictorial view to orthographic views and vice versa."
+        ],
+        "outcomes": "CO3"
+      },
+      {
+        "id": "G10",
+        "title": "Introduction to a CAD package",
+        "topics": [
+          "Introduction to a CAD package — the drawing environment, drawing and editing commands."
+        ],
+        "outcomes": "CO4"
+      },
+      {
+        "id": "G11",
+        "title": "Two-dimensional drawing of a simple engineering component in CAD, with dimensioning",
+        "topics": [
+          "Two-dimensional drawing of a simple engineering component in CAD, with dimensioning."
+        ],
+        "outcomes": "CO4"
+      },
+      {
+        "id": "G12",
+        "title": "Introduction to three-dimensional modelling of a simple part in CAD",
+        "topics": [
+          "Introduction to three-dimensional modelling of a simple part in CAD."
+        ],
+        "outcomes": "CO4"
+      }
+    ]
+  },
+  {
+    "id": "W",
+    "code": "26-ES-ME192",
+    "name": "Workshop Practice",
+    "kind": "Practical",
+    "group": "B",
+    "credit": 2,
+    "page": 29,
+    "units": [
+      {
+        "id": "W1",
+        "title": "Workshop safety, the layout of the shops, and the common engineering materials and their uses",
+        "topics": [
+          "Workshop safety, the layout of the shops, and the common engineering materials and their uses."
+        ],
+        "outcomes": "CO1"
+      },
+      {
+        "id": "W2",
+        "title": "Fitting",
+        "topics": [
+          "Fitting — marking, filing, sawing, drilling and tapping to make a job to a drawing."
+        ],
+        "outcomes": "CO2, CO4"
+      },
+      {
+        "id": "W3",
+        "title": "Carpentry",
+        "topics": [
+          "Carpentry — planing, marking and making a simple joint (lap or mortise-and-tenon)."
+        ],
+        "outcomes": "CO2, CO4"
+      },
+      {
+        "id": "W4",
+        "title": "Sheet-metal work",
+        "topics": [
+          "Sheet-metal work — development, cutting, bending and making a simple article."
+        ],
+        "outcomes": "CO2, CO4"
+      },
+      {
+        "id": "W5",
+        "title": "Welding",
+        "topics": [
+          "Welding — arc and gas welding; making a simple butt or lap joint."
+        ],
+        "outcomes": "CO3"
+      },
+      {
+        "id": "W6",
+        "title": "Machining",
+        "topics": [
+          "Machining — introduction to the lathe; plain and step turning of a job."
+        ],
+        "outcomes": "CO3, CO4"
+      },
+      {
+        "id": "W7",
+        "title": "Foundry / smithy",
+        "topics": [
+          "Foundry / smithy — mould-making, or the forging of a simple shape."
+        ],
+        "outcomes": "CO3"
+      },
+      {
+        "id": "W8",
+        "title": "Introduction to modern manufacturing",
+        "topics": [
+          "Introduction to modern manufacturing — a demonstration of 3D printing / CNC."
+        ],
+        "outcomes": "CO1, CO3"
+      }
+    ]
+  },
+  {
+    "id": "V",
+    "code": "26-VAC-181",
+    "name": "NCC, NSS, Yoga & Sports",
+    "kind": "Sessional",
+    "group": "AB",
+    "credit": 2,
+    "page": 32,
+    "units": [
+      {
+        "id": "V1",
+        "title": "NCC, NSS, Yoga & Sports",
+        "topics": [
+          "NCC stream — drill, discipline, national-security awareness, and camp / social-service activity, per the NCC syllabus.",
+          "NSS stream — orientation, regular activity, and a special camp of community service, per the NSS framework.",
+          "Yoga and Sports stream — yoga practice (āsana, prāṇāyāma) and its documented basis, and participation in a chosen sport.",
+          "A record / log of activity across the semester, and a short reflective report."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "S",
+    "code": "26-SEC-181",
+    "name": "Skill Enhancement",
+    "kind": "Sessional",
+    "group": "AB",
+    "credit": 1,
+    "page": 35,
+    "units": [
+      {
+        "id": "S1",
+        "title": "Skill Enhancement",
+        "topics": [
+          "An indicative basket — digital productivity and office tools; an introduction to Python; computer-aided drafting; an introduction to the Internet of Things; a communication, entrepreneurship or financial-literacy skill.",
+          "Completion of the chosen course with its certificate or the institutional assessment.",
+          "A small applied task, artefact or portfolio demonstrating the skill.",
+          "A short reflective note relating the skill to the programme."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "IC",
+    "code": "26-MC-181",
+    "name": "Indian Constitution",
+    "kind": "Mandatory",
+    "group": "A",
+    "credit": 0,
+    "page": 38,
+    "units": [
+      {
+        "id": "IC1",
+        "title": "The Making and Framework of the Constitution",
+        "topics": [
+          "The historical background and the Constituent Assembly",
+          "the Preamble and its ideals",
+          "the salient features of the Constitution",
+          "the idea of the basic structure."
+        ],
+        "hours": 6
+      },
+      {
+        "id": "IC2",
+        "title": "Fundamental Rights, Duties and Directive Principles",
+        "topics": [
+          "The fundamental rights and the writs",
+          "the fundamental duties",
+          "the directive principles of State policy and their relation to the rights."
+        ],
+        "hours": 7
+      },
+      {
+        "id": "IC3",
+        "title": "The Union and the States",
+        "topics": [
+          "The Union executive, the Parliament and the judiciary",
+          "the State executive and legislature",
+          "the relation between the Union and the States in outline",
+          "the amendment of the Constitution."
+        ],
+        "hours": 6
+      },
+      {
+        "id": "IC4",
+        "title": "Local Government and Constitutional Bodies",
+        "topics": [
+          "The Panchayati Raj and the municipalities",
+          "the principal constitutional bodies — the Election Commission, the Union and State Public Service Commissions, the Comptroller and Auditor-General — in outline",
+          "the citizen and the Constitution."
+        ],
+        "hours": 5
+      }
+    ]
+  },
+  {
+    "id": "IK",
+    "code": "26-MC-182",
+    "name": "Indian Knowledge System",
+    "kind": "Mandatory",
+    "group": "B",
+    "credit": 0,
+    "page": 40,
+    "units": [
+      {
+        "id": "IK1",
+        "title": "Introduction to the Indian Knowledge System",
+        "topics": [
+          "The classification of the Indian knowledge traditions",
+          "the vidyāsthāna scheme",
+          "the primary sources and the vocabulary",
+          "the sūtra–vṛtti–bhāṣya form of recording knowledge",
+          "the oral and the manuscript tradition and their preservation."
+        ],
+        "hours": 5
+      },
+      {
+        "id": "IK2",
+        "title": "Mathematics and Astronomy",
+        "topics": [
+          "The Indian number system and the place-value notation",
+          "śulba-sūtra geometry",
+          "the algorithmic tradition — Āryabhaṭa, Brahmagupta, Bhāskara",
+          "Piṅgala’s combinatorics and binary enumeration",
+          "Indian astronomy and the yantras of the observatories, in outline."
+        ],
+        "hours": 7
+      },
+      {
+        "id": "IK3",
+        "title": "Materials, Construction and Technology",
+        "topics": [
+          "Metallurgy — wootz (crucible) steel and the corrosion-resistant iron",
+          "construction — the Śilpa-and Vāstu-śāstra, temple and civic architecture, lime mortars and standardised brick",
+          "water — stepwells, tanks and traditional harvesting",
+          "the craft traditions and the śreṇī (guild) system."
+        ],
+        "hours": 7
+      },
+      {
+        "id": "IK4",
+        "title": "Health, Environment and the Engineering Connection",
+        "topics": [
+          "Āyurveda and the traditions of health in outline",
+          "the environmental and sustainability logic of the Indian traditions",
+          "the connection of the Indian knowledge tradition to the student’s own branch, previewing the discipline-embedded modules of the later years."
+        ],
+        "hours": 5
+      }
+    ]
+  }
+]

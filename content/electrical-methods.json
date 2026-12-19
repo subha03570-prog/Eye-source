@@ -1,0 +1,429 @@
+{
+  "original": "https://www.ndl.iitkgp.ac.in/he_document/faculty_contribution/123456789_FACCON/IN__L_S_o_B_E_E_E_101__5_6",
+  "fallback": "https://nptel.ac.in/courses/108105112",
+  "items": {
+    "eng-E2-electrical-1": [
+      "watts"
+    ],
+    "eng-E2-electrical-2": [
+      "passive"
+    ],
+    "eng-E2-electrical-3": [
+      "mixed"
+    ],
+    "eng-E2-electrical-4": [
+      "dependent"
+    ],
+    "eng-E2-electrical-5": [
+      "series"
+    ],
+    "eng-E2-electrical-6": [
+      "series",
+      "watts"
+    ],
+    "eng-E2-electrical-14": [
+      "mesh"
+    ],
+    "eng-E2-electrical-15": [
+      "mesh",
+      "watts"
+    ],
+    "eng-E2-electrical-16": [
+      "mesh"
+    ],
+    "eng-E2-electrical-17": [
+      "supermesh"
+    ],
+    "eng-E2-electrical-18": [
+      "mesh"
+    ],
+    "eng-E2-electrical-19": [
+      "delta"
+    ],
+    "eng-E2-electrical-20": [
+      "wye"
+    ],
+    "eng-E2-electrical-21": [
+      "delta"
+    ],
+    "eng-E2-electrical-22": [
+      "delta"
+    ],
+    "eng-E2-electrical-23": [
+      "delta",
+      "mixed"
+    ],
+    "eng-E2-electrical-32": [
+      "continuity"
+    ],
+    "eng-E2-electrical-33": [
+      "tau"
+    ],
+    "eng-E2-electrical-35": [
+      "tau"
+    ],
+    "eng-E2-electrical-37": [
+      "charge"
+    ],
+    "eng-E2-electrical-38": [
+      "tau"
+    ],
+    "eng-E3-electrical-1": [
+      "period"
+    ],
+    "eng-E3-electrical-2": [
+      "omega"
+    ],
+    "eng-E3-electrical-3": [
+      "rms"
+    ],
+    "eng-E3-electrical-4": [
+      "crest"
+    ],
+    "eng-E3-electrical-5": [
+      "crest"
+    ],
+    "eng-E3-electrical-6": [
+      "coil",
+      "period"
+    ],
+    "eng-E3-electrical-7": [
+      "reactance"
+    ],
+    "eng-E3-electrical-8": [
+      "reactance"
+    ],
+    "eng-E3-electrical-9": [
+      "impedance"
+    ],
+    "eng-E3-electrical-10": [
+      "phasor",
+      "parallelAC"
+    ],
+    "eng-E3-electrical-11": [
+      "phase"
+    ],
+    "eng-E3-electrical-12": [
+      "admittance"
+    ],
+    "eng-E3-electrical-25": [
+      "line"
+    ],
+    "eng-E3-electrical-26": [
+      "line"
+    ],
+    "eng-E3-electrical-27": [
+      "line"
+    ],
+    "eng-E3-electrical-28": [
+      "phases",
+      "phasor"
+    ],
+    "eng-E3-electrical-29": [
+      "line",
+      "balanced"
+    ],
+    "eng-E3-electrical-32": [
+      "balanced",
+      "line"
+    ],
+    "eng-ex-1-2": [
+      "watts"
+    ],
+    "eng-ex-1-3": [
+      "continuity"
+    ],
+    "eng-ex-1-4": [
+      "admittance"
+    ],
+    "eng-ex-1-5": [
+      "omega"
+    ],
+    "eng-ex-5-2": [
+      "impedance",
+      "powerAC"
+    ],
+    "eng-ex-1-12": [
+      "watts"
+    ],
+    "eng-ex-1-13": [
+      "magnetic"
+    ],
+    "eng-ex-1-14": [
+      "reactance"
+    ],
+    "eng-ex-5-4": [
+      "wye",
+      "mixed"
+    ],
+    "eng-ex-5-5": [
+      "rms",
+      "watts"
+    ],
+    "eng-ex-1-22": [
+      "units"
+    ],
+    "eng-ex-1-24": [
+      "rms"
+    ],
+    "eng-ex-5-8": [
+      "line",
+      "powerAC"
+    ],
+    "eng-ex-1-33": [
+      "dependent"
+    ],
+    "eng-ex-1-34": [
+      "delta"
+    ],
+    "eng-ex-1-35": [
+      "reactance"
+    ],
+    "eng-ex-5-10": [
+      "tau",
+      "continuity"
+    ],
+    "eng-ex-15-10": [
+      "matchLoad"
+    ],
+    "eng-ex-1-42": [
+      "conductance"
+    ],
+    "eng-ex-1-43": [
+      "charge"
+    ],
+    "eng-ex-1-44": [
+      "rms"
+    ],
+    "eng-ex-1-45": [
+      "admittance"
+    ],
+    "eng-ex-1-52": [
+      "sourceModel"
+    ],
+    "eng-ex-1-53": [
+      "passive"
+    ],
+    "eng-ex-1-54": [
+      "rms"
+    ],
+    "eng-ex-1-55": [
+      "impedance"
+    ],
+    "eng-ex-1-62": [
+      "mixed"
+    ],
+    "eng-ex-1-65": [
+      "line"
+    ],
+    "eng-ex-1-72": [
+      "banks"
+    ],
+    "eng-ex-1-73": [
+      "impedance"
+    ],
+    "eng-ex-5-22": [
+      "mesh",
+      "watts"
+    ],
+    "eng-ex-5-23": [
+      "line",
+      "balanced"
+    ],
+    "eng-ex-1-84": [
+      "reactance"
+    ],
+    "eng-ex-1-85": [
+      "omega"
+    ],
+    "eng-ex-5-26": [
+      "impedance",
+      "powerAC"
+    ],
+    "eng-ex-1-93": [
+      "nodal"
+    ],
+    "eng-ex-1-94": [
+      "powerAC"
+    ],
+    "eng-ex-5-28": [
+      "delta",
+      "mixed"
+    ],
+    "eng-ex-5-29": [
+      "admittance",
+      "parallelAC"
+    ],
+    "eng-ex-1-102": [
+      "tau"
+    ],
+    "eng-ex-1-104": [
+      "phase"
+    ],
+    "eng-ex-1-105": [
+      "admittance"
+    ],
+    "eng-ex-5-32": [
+      "impedance",
+      "phasor"
+    ],
+    "eng-ex-1-112": [
+      "mesh"
+    ],
+    "eng-ex-1-114": [
+      "phases"
+    ],
+    "eng-ex-1-115": [
+      "rms"
+    ],
+    "eng-ex-5-35": [
+      "balanced",
+      "correction"
+    ]
+  },
+  "language": {
+    "E3": "period"
+  },
+  "refs": {
+    "units": {
+      "url": "https://www2.mvcc.edu/~jfiore/books/DCElectricalCircuitAnalysis.pdf#page=16",
+      "title": "Fiore · DC · Metric prefixes, pp. 16–17"
+    },
+    "watts": {
+      "url": "https://www2.mvcc.edu/~jfiore/books/DCElectricalCircuitAnalysis.pdf#page=79",
+      "title": "Fiore · DC · Resistor current and power, pp. 79–80"
+    },
+    "conductance": {
+      "url": "https://www2.mvcc.edu/~jfiore/books/DCElectricalCircuitAnalysis.pdf#page=47",
+      "title": "Fiore · DC · Resistance and conductance, p. 47"
+    },
+    "series": {
+      "url": "https://www2.mvcc.edu/~jfiore/books/DCElectricalCircuitAnalysis.pdf#page=75",
+      "title": "Fiore · DC · How to recognise a series connection, pp. 75–77"
+    },
+    "mixed": {
+      "url": "https://www2.mvcc.edu/~jfiore/books/DCElectricalCircuitAnalysis.pdf#page=139",
+      "title": "Fiore · DC · Reduction of resistor networks, pp. 139–141"
+    },
+    "sourceModel": {
+      "url": "https://www2.mvcc.edu/~jfiore/books/DCElectricalCircuitAnalysis.pdf#page=171",
+      "title": "Fiore · DC · Ideal independent sources, p. 171"
+    },
+    "matchLoad": {
+      "url": "https://www2.mvcc.edu/~jfiore/books/DCElectricalCircuitAnalysis.pdf#page=188",
+      "title": "Fiore · DC · Peak power and efficiency, pp. 188–191"
+    },
+    "delta": {
+      "url": "https://www2.mvcc.edu/~jfiore/books/DCElectricalCircuitAnalysis.pdf#page=191",
+      "title": "Fiore · DC · Three terminals and delta to star, pp. 191–192"
+    },
+    "wye": {
+      "url": "https://www2.mvcc.edu/~jfiore/books/DCElectricalCircuitAnalysis.pdf#page=193",
+      "title": "Fiore · DC · Star to delta, p. 193"
+    },
+    "nodal": {
+      "url": "https://www2.mvcc.edu/~jfiore/books/DCElectricalCircuitAnalysis.pdf#page=215",
+      "title": "Fiore · DC · Choosing the reference node, p. 215"
+    },
+    "mesh": {
+      "url": "https://www2.mvcc.edu/~jfiore/books/DCElectricalCircuitAnalysis.pdf#page=229",
+      "title": "Fiore · DC · Mesh orientation and shared branches, pp. 229–231"
+    },
+    "supermesh": {
+      "url": "https://www2.mvcc.edu/~jfiore/books/DCElectricalCircuitAnalysis.pdf#page=235",
+      "title": "Fiore · DC · Shared current source, pp. 235–237"
+    },
+    "dependent": {
+      "url": "https://www2.mvcc.edu/~jfiore/books/DCElectricalCircuitAnalysis.pdf#page=238",
+      "title": "Fiore · DC · Controlled sources and units, p. 238"
+    },
+    "charge": {
+      "url": "https://www2.mvcc.edu/~jfiore/books/DCElectricalCircuitAnalysis.pdf#page=261",
+      "title": "Fiore · DC · Capacitance, charge and energy, pp. 261–262"
+    },
+    "banks": {
+      "url": "https://www2.mvcc.edu/~jfiore/books/DCElectricalCircuitAnalysis.pdf#page=267",
+      "title": "Fiore · DC · Parallel capacitors, p. 267"
+    },
+    "continuity": {
+      "url": "https://www2.mvcc.edu/~jfiore/books/DCElectricalCircuitAnalysis.pdf#page=270",
+      "title": "Fiore · DC · Capacitor current and voltage continuity, pp. 270–272"
+    },
+    "tau": {
+      "url": "https://www2.mvcc.edu/~jfiore/books/DCElectricalCircuitAnalysis.pdf#page=275",
+      "title": "Fiore · DC · Time constant and exponential response, pp. 275–277"
+    },
+    "magnetic": {
+      "url": "https://www2.mvcc.edu/~jfiore/books/DCElectricalCircuitAnalysis.pdf#page=297",
+      "title": "Fiore · DC · Inductor field energy, p. 297"
+    },
+    "period": {
+      "url": "https://www2.mvcc.edu/~jfiore/books/ACElectricalCircuitAnalysis.pdf#page=12",
+      "title": "Fiore · AC · Frequency and period, p. 12"
+    },
+    "phase": {
+      "url": "https://www2.mvcc.edu/~jfiore/books/ACElectricalCircuitAnalysis.pdf#page=15",
+      "title": "Fiore · AC · Phase relative to a reference, pp. 15–16"
+    },
+    "rms": {
+      "url": "https://www2.mvcc.edu/~jfiore/books/ACElectricalCircuitAnalysis.pdf#page=23",
+      "title": "Fiore · AC · Mean square and equivalent heating, pp. 23–24"
+    },
+    "reactance": {
+      "url": "https://www2.mvcc.edu/~jfiore/books/ACElectricalCircuitAnalysis.pdf#page=31",
+      "title": "Fiore · AC · Component phase and reactance, pp. 31–33"
+    },
+    "phasor": {
+      "url": "https://www2.mvcc.edu/~jfiore/books/ACElectricalCircuitAnalysis.pdf#page=37",
+      "title": "Fiore · AC · Phasor addition, p. 37"
+    },
+    "impedance": {
+      "url": "https://www2.mvcc.edu/~jfiore/books/ACElectricalCircuitAnalysis.pdf#page=45",
+      "title": "Fiore · AC · Series impedance, pp. 45–47"
+    },
+    "parallelAC": {
+      "url": "https://www2.mvcc.edu/~jfiore/books/ACElectricalCircuitAnalysis.pdf#page=85",
+      "title": "Fiore · AC · Current in parallel branches, pp. 85–87"
+    },
+    "powerAC": {
+      "url": "https://www2.mvcc.edu/~jfiore/books/ACElectricalCircuitAnalysis.pdf#page=273",
+      "title": "Fiore · AC · Real, reactive and apparent power, pp. 273–275"
+    },
+    "phases": {
+      "url": "https://www2.mvcc.edu/~jfiore/books/ACElectricalCircuitAnalysis.pdf#page=339",
+      "title": "Fiore · AC · Phase separation and connections, pp. 339–341"
+    },
+    "line": {
+      "url": "https://www2.mvcc.edu/~jfiore/books/ACElectricalCircuitAnalysis.pdf#page=344",
+      "title": "Fiore · AC · Line and phase quantities in star and delta, pp. 344–346"
+    },
+    "balanced": {
+      "url": "https://www2.mvcc.edu/~jfiore/books/ACElectricalCircuitAnalysis.pdf#page=347",
+      "title": "Fiore · AC · Total three-phase power, p. 347"
+    },
+    "correction": {
+      "url": "https://www2.mvcc.edu/~jfiore/books/ACElectricalCircuitAnalysis.pdf#page=354",
+      "title": "Fiore · AC · Power factor correction, pp. 354–357"
+    },
+    "passive": {
+      "url": "https://web.engr.oregonstate.edu/~webbky/ENGR201_files/SECTION%201%20Electrical%20Fundamentals.pdf#page=39",
+      "title": "Oregon State · Absorbed and supplied power, slide 39"
+    },
+    "omega": {
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/mit8_01scs22_chapter23.pdf#page=3",
+      "title": "MIT · One cycle, frequency and angular frequency, p. 3"
+    },
+    "coil": {
+      "url": "https://courses.umass.edu/physlabs/labresources/P184/manuals/Ex5_184_Faraday.pdf#page=1",
+      "title": "UMass · Rotating coil and peak emf, equation 2"
+    },
+    "crest": {
+      "url": "https://mite.ac.in/wp-content/uploads/2025/10/23ESCC112_Fundmentals-of-Electrical-Engg_Module-2.pdf#page=13",
+      "title": "MITE · Sine-wave mean and peak factor, p. 13"
+    },
+    "admittance": {
+      "url": "https://www.ecs.csun.edu/aims2/documents/ECE240L-12-2011-RevisedLabManual.pdf#page=69",
+      "title": "CSUN · Conductance and susceptance, equations 9.7–9.10"
+    }
+  }
+}

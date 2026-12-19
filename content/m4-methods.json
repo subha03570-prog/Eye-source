@@ -1,0 +1,645 @@
+{
+  "originals": [
+    "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/",
+    "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/4d876a9159e32543eb0d73b4d4382f4c_MIT18_06S10ZoomNotes.pdf"
+  ],
+  "topics": [
+    {
+      "title": "Read a system as a matrix",
+      "sections": [
+        "m4-size",
+        "m4-add",
+        "m4-vector",
+        "m4-product",
+        "m4-remove",
+        "m4-row",
+        "m4-rank"
+      ]
+    },
+    {
+      "title": "One answer, infinitely many, or none",
+      "sections": [
+        "m4-free",
+        "m4-null",
+        "m4-same",
+        "m4-count",
+        "m4-dim",
+        "m4-det",
+        "m4-tri",
+        "m4-area",
+        "m4-inv"
+      ]
+    },
+    {
+      "title": "Directions that keep their line",
+      "sections": [
+        "m4-eigen",
+        "m4-roots",
+        "m4-rotation",
+        "m4-trace",
+        "m4-polynomial"
+      ]
+    },
+    {
+      "title": "Reducing powers and diagonalising",
+      "sections": [
+        "m4-identity",
+        "m4-reduce",
+        "m4-diagonal",
+        "m4-repeated",
+        "m4-power"
+      ]
+    }
+  ],
+  "chapters": {
+    "M4": [
+      "m4-size",
+      "m4-add",
+      "m4-vector",
+      "m4-product",
+      "m4-remove",
+      "m4-row",
+      "m4-rank",
+      "m4-free",
+      "m4-null",
+      "m4-same",
+      "m4-count",
+      "m4-dim",
+      "m4-det",
+      "m4-tri",
+      "m4-area",
+      "m4-inv",
+      "m4-eigen",
+      "m4-roots",
+      "m4-rotation",
+      "m4-trace",
+      "m4-polynomial",
+      "m4-identity",
+      "m4-reduce",
+      "m4-diagonal",
+      "m4-repeated",
+      "m4-power"
+    ]
+  },
+  "language": {
+    "M4": "m4-size"
+  },
+  "items": {
+    "sci-M4-01": [
+      "m4-size",
+      "m4-product"
+    ],
+    "sci-M4-02": [
+      "m4-product"
+    ],
+    "sci-M4-03": [
+      "m4-det"
+    ],
+    "sci-M4-04": [
+      "m4-tri",
+      "m4-cofactor"
+    ],
+    "sci-M4-05": [
+      "m4-det"
+    ],
+    "sci-M4-06": [
+      "m4-remove",
+      "m4-row"
+    ],
+    "sci-M4-07": [
+      "m4-row",
+      "m4-basis"
+    ],
+    "sci-M4-08": [
+      "m4-rank"
+    ],
+    "sci-M4-09": [
+      "m4-det",
+      "m4-rank"
+    ],
+    "sci-M4-10": [
+      "m4-rank",
+      "m4-remove"
+    ],
+    "sci-M4-11": [
+      "m4-remove",
+      "m4-rank"
+    ],
+    "sci-M4-12": [
+      "m4-free",
+      "m4-dim"
+    ],
+    "sci-M4-13": [
+      "m4-count",
+      "m4-dim"
+    ],
+    "sci-M4-14": [
+      "m4-remove",
+      "m4-back"
+    ],
+    "sci-M4-15": [
+      "m4-same"
+    ],
+    "sci-M4-16": [
+      "m4-back"
+    ],
+    "sci-M4-17": [
+      "m4-free",
+      "m4-null"
+    ],
+    "sci-M4-18": [
+      "m4-same",
+      "m4-count"
+    ],
+    "sci-M4-19": [
+      "m4-count"
+    ],
+    "sci-M4-20": [
+      "m4-inv"
+    ],
+    "sci-M4-21": [
+      "m4-eigen"
+    ],
+    "sci-M4-22": [
+      "m4-vector",
+      "m4-eigen"
+    ],
+    "sci-M4-23": [
+      "m4-vector",
+      "m4-eigen"
+    ],
+    "sci-M4-24": [
+      "m4-polynomial",
+      "m4-det"
+    ],
+    "sci-M4-25": [
+      "m4-rotation"
+    ],
+    "sci-M4-26": [
+      "m4-trace",
+      "m4-polynomial"
+    ],
+    "sci-M4-27": [
+      "m4-rotation"
+    ],
+    "sci-M4-28": [
+      "m4-roots"
+    ],
+    "sci-M4-29": [
+      "m4-trace",
+      "m4-power"
+    ],
+    "sci-M4-30": [
+      "m4-eigen",
+      "m4-inverse"
+    ],
+    "sci-M4-31": [
+      "m4-row",
+      "m4-roots"
+    ],
+    "sci-M4-32": [
+      "m4-identity",
+      "m4-polynomial"
+    ],
+    "sci-M4-33": [
+      "m4-identity",
+      "m4-product"
+    ],
+    "sci-M4-34": [
+      "m4-reduce"
+    ],
+    "sci-M4-35": [
+      "m4-identity",
+      "m4-reduce"
+    ],
+    "sci-M4-36": [
+      "m4-repeated"
+    ],
+    "sci-M4-37": [
+      "m4-diagonal"
+    ],
+    "sci-M4-38": [
+      "m4-diagonal",
+      "m4-roots"
+    ],
+    "sci-M4-39": [
+      "m4-power",
+      "m4-product"
+    ],
+    "sci-M4-40": [
+      "m4-repeated",
+      "m4-null"
+    ],
+    "sci-M-paper-01-09": [
+      "m4-dim",
+      "m4-count"
+    ],
+    "sci-M-paper-01-13": [
+      "m4-remove",
+      "m4-back"
+    ],
+    "sci-M-paper-02-08": [
+      "m4-rank"
+    ],
+    "sci-M-paper-02-16": [
+      "m4-same",
+      "m4-count"
+    ],
+    "sci-M-paper-03-08": [
+      "m4-same"
+    ],
+    "sci-M-paper-04-09": [
+      "m4-inverse"
+    ],
+    "sci-M-paper-05-10": [
+      "m4-same",
+      "m4-count"
+    ],
+    "sci-M-paper-05-13": [
+      "m4-same",
+      "m4-remove"
+    ],
+    "sci-M-paper-07-09": [
+      "m4-add"
+    ],
+    "sci-M-paper-08-08": [
+      "m4-basis"
+    ],
+    "sci-M-paper-08-16": [
+      "m4-same",
+      "m4-particular"
+    ],
+    "sci-M-paper-09-09": [
+      "m4-rank",
+      "m4-same"
+    ],
+    "sci-M-paper-10-08": [
+      "m4-add"
+    ],
+    "sci-M-paper-10-10": [
+      "m4-count",
+      "m4-same"
+    ],
+    "sci-M-paper-11-10": [
+      "m4-add"
+    ],
+    "sci-M-paper-12-09": [
+      "m4-inverse",
+      "m4-dim"
+    ],
+    "sci-M-paper-01-08": [
+      "m4-trace"
+    ],
+    "sci-M-paper-01-10": [
+      "m4-inverse"
+    ],
+    "sci-M-paper-01-16": [
+      "m4-diagonal",
+      "m4-power"
+    ],
+    "sci-M-paper-02-09": [
+      "m4-trace"
+    ],
+    "sci-M-paper-02-10": [
+      "m4-diagonal",
+      "m4-eigen"
+    ],
+    "sci-M-paper-02-13": [
+      "m4-reduce"
+    ],
+    "sci-M-paper-03-09": [
+      "m4-column",
+      "m4-det"
+    ],
+    "sci-M-paper-03-10": [
+      "m4-eigen"
+    ],
+    "sci-M-paper-04-08": [
+      "m4-tri"
+    ],
+    "sci-M-paper-04-10": [
+      "m4-polynomial"
+    ],
+    "sci-M-paper-04-13": [
+      "m4-rank",
+      "m4-null"
+    ],
+    "sci-M-paper-04-16": [
+      "m4-identity",
+      "m4-repeated"
+    ],
+    "sci-M-paper-05-08": [
+      "m4-rank",
+      "m4-basis"
+    ],
+    "sci-M-paper-05-09": [
+      "m4-eigen"
+    ],
+    "sci-M-paper-05-16": [
+      "m4-same",
+      "m4-particular"
+    ],
+    "sci-M-paper-06-08": [
+      "m4-det",
+      "m4-tri"
+    ],
+    "sci-M-paper-06-09": [
+      "m4-inverse"
+    ],
+    "sci-M-paper-06-10": [
+      "m4-trace"
+    ],
+    "sci-M-paper-06-13": [
+      "m4-roots"
+    ],
+    "sci-M-paper-07-08": [
+      "m4-tri",
+      "m4-det"
+    ],
+    "sci-M-paper-07-10": [
+      "m4-trace",
+      "m4-power"
+    ],
+    "sci-M-paper-07-13": [
+      "m4-det",
+      "m4-rank"
+    ],
+    "sci-M-paper-08-09": [
+      "m4-size",
+      "m4-add"
+    ],
+    "sci-M-paper-08-10": [
+      "m4-eigen"
+    ],
+    "sci-M-paper-09-08": [
+      "m4-column"
+    ],
+    "sci-M-paper-09-10": [
+      "m4-trace",
+      "m4-eigen"
+    ],
+    "sci-M-paper-09-13": [
+      "m4-roots",
+      "m4-det"
+    ],
+    "sci-M-paper-09-16": [
+      "m4-rotation",
+      "m4-power"
+    ],
+    "sci-M-paper-10-09": [
+      "m4-trace"
+    ],
+    "sci-M-paper-10-13": [
+      "m4-identity",
+      "m4-reduce"
+    ],
+    "sci-M-paper-10-16": [
+      "m4-diagonal",
+      "m4-power"
+    ],
+    "sci-M-paper-11-08": [
+      "m4-row",
+      "m4-rank"
+    ],
+    "sci-M-paper-11-09": [
+      "m4-eigen"
+    ],
+    "sci-M-paper-12-08": [
+      "m4-det"
+    ],
+    "sci-M-paper-12-10": [
+      "m4-inverse"
+    ],
+    "sci-M-paper-12-13": [
+      "m4-repeated",
+      "m4-inv"
+    ],
+    "sci-M-paper-12-16": [
+      "m4-power",
+      "m4-null"
+    ]
+  },
+  "refs": {
+    "m4-size": {
+      "title": "OpenStax · Matrix size and operations",
+      "url": "https://openstax.org/books/college-algebra-2e/pages/7-5-matrices-and-matrix-operations"
+    },
+    "m4-add": {
+      "title": "Nicholson · LibreTexts · Addition, transpose and zero matrices",
+      "url": "https://math.libretexts.org/Bookshelves/Linear_Algebra/Linear_Algebra_with_Applications_%28Nicholson%29/02%3A_Matrix_Algebra/2.01%3A_Matrix_Addition_Scalar_Multiplication_and_Transposition"
+    },
+    "m4-vector": {
+      "title": "Strang · ZoomNotes · Multiplying a matrix by a vector (PDF 10)",
+      "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/4d876a9159e32543eb0d73b4d4382f4c_MIT18_06S10ZoomNotes.pdf#page=10"
+    },
+    "m4-product": {
+      "title": "Strang · ZoomNotes · Products by rows and columns (PDF 13)",
+      "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/4d876a9159e32543eb0d73b4d4382f4c_MIT18_06S10ZoomNotes.pdf#page=13"
+    },
+    "m4-row": {
+      "title": "Strang · ZoomNotes · Column spaces and row spaces (PDF 11)",
+      "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/4d876a9159e32543eb0d73b4d4382f4c_MIT18_06S10ZoomNotes.pdf#page=11"
+    },
+    "m4-basis": {
+      "title": "Strang · ZoomNotes · Basis and dimension (PDF 25)",
+      "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/4d876a9159e32543eb0d73b4d4382f4c_MIT18_06S10ZoomNotes.pdf#page=25"
+    },
+    "m4-rank": {
+      "title": "Strang · ZoomNotes · Pivot columns and rank (PDF 26)",
+      "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/4d876a9159e32543eb0d73b4d4382f4c_MIT18_06S10ZoomNotes.pdf#page=26"
+    },
+    "m4-remove": {
+      "title": "Strang · ZoomNotes · Eliminating entries below a pivot (PDF 19)",
+      "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/4d876a9159e32543eb0d73b4d4382f4c_MIT18_06S10ZoomNotes.pdf#page=19"
+    },
+    "m4-back": {
+      "title": "Strang · ZoomNotes · Back substitution (PDF 18)",
+      "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/4d876a9159e32543eb0d73b4d4382f4c_MIT18_06S10ZoomNotes.pdf#page=18"
+    },
+    "m4-inv": {
+      "title": "Strang · ZoomNotes · Two by two inverses (PDF 17)",
+      "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/4d876a9159e32543eb0d73b4d4382f4c_MIT18_06S10ZoomNotes.pdf#page=17"
+    },
+    "m4-inverse": {
+      "title": "MIT OCW · When an inverse works on both sides (PDF 1)",
+      "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/0550c89b69c99e97dcbf52074e293308_MIT18_06SCF11_Ses3.8sum.pdf#page=1"
+    },
+    "m4-free": {
+      "title": "MIT OCW · Pivots and free variables (PDF 1)",
+      "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/dddb31dfe72d2e2e2fd09e74713b7775_MIT18_06SCF11_Ses1.7sum.pdf#page=1"
+    },
+    "m4-null": {
+      "title": "MIT OCW · Basis vectors for the null space (PDF 2)",
+      "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/dddb31dfe72d2e2e2fd09e74713b7775_MIT18_06SCF11_Ses1.7sum.pdf#page=2"
+    },
+    "m4-same": {
+      "title": "MIT OCW · Which right sides give solutions? (PDF 1)",
+      "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/f5a74578196a8afc2fd2ba8581acb17f_MIT18_06SCF11_Ses1.8sum.pdf#page=1"
+    },
+    "m4-particular": {
+      "title": "MIT OCW · A particular solution plus the null space (PDF 2)",
+      "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/f5a74578196a8afc2fd2ba8581acb17f_MIT18_06SCF11_Ses1.8sum.pdf#page=2"
+    },
+    "m4-count": {
+      "title": "MIT OCW · Rank and number of solutions (PDF 3)",
+      "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/f5a74578196a8afc2fd2ba8581acb17f_MIT18_06SCF11_Ses1.8sum.pdf#page=3"
+    },
+    "m4-dim": {
+      "title": "Strang · ZoomNotes · Dimension of the kernel (PDF 28)",
+      "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/4d876a9159e32543eb0d73b4d4382f4c_MIT18_06S10ZoomNotes.pdf#page=28"
+    },
+    "m4-det": {
+      "title": "MIT OCW · Row swaps, scaling and determinants (PDF 1)",
+      "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/5dd3f8ec0a398fd74264fef3fd591f81_MIT18_06SCF11_Ses2.5sum.pdf#page=1"
+    },
+    "m4-tri": {
+      "title": "MIT OCW · Triangular matrices and determinant rules (PDF 2)",
+      "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/5dd3f8ec0a398fd74264fef3fd591f81_MIT18_06SCF11_Ses2.5sum.pdf#page=2"
+    },
+    "m4-column": {
+      "title": "MIT OCW · Transposes and the effect of scaling a matrix (PDF 3)",
+      "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/5dd3f8ec0a398fd74264fef3fd591f81_MIT18_06SCF11_Ses2.5sum.pdf#page=3"
+    },
+    "m4-cofactor": {
+      "title": "Strang · ZoomNotes · Cofactors and determinants (PDF 39)",
+      "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/4d876a9159e32543eb0d73b4d4382f4c_MIT18_06S10ZoomNotes.pdf#page=39"
+    },
+    "m4-area": {
+      "title": "Strang · ZoomNotes · Area, volume and determinant (PDF 41)",
+      "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/4d876a9159e32543eb0d73b4d4382f4c_MIT18_06S10ZoomNotes.pdf#page=41"
+    },
+    "m4-eigen": {
+      "title": "MIT OCW · Eigenvectors, zero and projection (PDF 1)",
+      "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/1999c9f4accdbef05571a1014438f8dd_MIT18_06SCF11_Ses2.8sum.pdf#page=1"
+    },
+    "m4-roots": {
+      "title": "MIT OCW · Finding the eigenvectors for each root (PDF 2)",
+      "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/1999c9f4accdbef05571a1014438f8dd_MIT18_06SCF11_Ses2.8sum.pdf#page=2"
+    },
+    "m4-rotation": {
+      "title": "MIT OCW · Rotation, complex roots and triangular matrices (PDF 3)",
+      "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/1999c9f4accdbef05571a1014438f8dd_MIT18_06SCF11_Ses2.8sum.pdf#page=3"
+    },
+    "m4-trace": {
+      "title": "Strang · ZoomNotes · Eigenvalues, trace and determinant (PDF 43)",
+      "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/4d876a9159e32543eb0d73b4d4382f4c_MIT18_06S10ZoomNotes.pdf#page=43"
+    },
+    "m4-polynomial": {
+      "title": "Haber · UC Santa Cruz · The characteristic polynomial (PDF 1)",
+      "url": "https://scipp.ucsc.edu/~haber/webpage/charpoly.pdf#page=1"
+    },
+    "m4-identity": {
+      "title": "Haber · UC Santa Cruz · The Cayley–Hamilton theorem (PDF 4)",
+      "url": "https://scipp.ucsc.edu/~haber/webpage/charpoly.pdf#page=4"
+    },
+    "m4-reduce": {
+      "title": "Haber · UC Santa Cruz · Powers and the inverse formula (PDF 5)",
+      "url": "https://scipp.ucsc.edu/~haber/webpage/charpoly.pdf#page=5"
+    },
+    "m4-diagonal": {
+      "title": "MIT OCW · Building a diagonalisation (PDF 1)",
+      "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/d05795355f5cbe35356a4a1b39658336_MIT18_06SCF11_Ses2.9sum.pdf#page=1"
+    },
+    "m4-repeated": {
+      "title": "MIT OCW · What happens at a repeated root? (PDF 2)",
+      "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/d05795355f5cbe35356a4a1b39658336_MIT18_06SCF11_Ses2.9sum.pdf#page=2"
+    },
+    "m4-power": {
+      "title": "Strang · ZoomNotes · Powers in an eigenvector basis (PDF 44)",
+      "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/4d876a9159e32543eb0d73b4d4382f4c_MIT18_06S10ZoomNotes.pdf#page=44"
+    }
+  },
+  "checks": {
+    "sci-M4-11": [
+      "Subtract the first row from each later row before dividing. Check both possible values of the pivot expression. At the exceptional value all three rows coincide. A nonzero first row rules out rank zero."
+    ],
+    "sci-M4-18": [
+      "After subtraction, test the case where the coefficient of y vanishes. Compare the remaining right side with zero before you divide. To check your other case, add the original first equation to the difference."
+    ],
+    "sci-M4-31": [
+      "Check both vectors by multiplication, then check that one is not a multiple of the other. Two distinct directions account for the whole plane. A zero eigenvalue still needs a nonzero eigenvector."
+    ],
+    "sci-M4-33": [
+      "Square the matrix by row and column multiplication. The off-diagonal entries must agree before adding a multiple of I. A scalar term changes only the diagonal."
+    ],
+    "sci-M4-35": [
+      "Multiply each reduced expression by A once, then replace A². Start from A and A + I. Keeping the coefficients in separate columns helps prevent a missing identity term."
+    ],
+    "sci-M4-38": [
+      "The order of the columns of P matters. Check AP = PD before finding the inverse. You can swap the eigenvectors if you also swap the corresponding diagonal entries."
+    ],
+    "sci-M4-39": [
+      "Try a vector with unequal entries. One multiplication exchanges its entries. A second multiplication restores both. Split the exponent into even pairs and a possible leftover factor."
+    ],
+    "sci-M4-40": [
+      "For a triple root in three dimensions, count the free variables of the shifted system. The condition on the third coordinate leaves only a plane of eigenvectors together with zero."
+    ],
+    "sci-M-paper-01-13": [
+      "Add equations one and two to isolate x. Use that value in either one to compare y and z. Check the result in all three original rows, including the row you did not use in the final step."
+    ],
+    "sci-M-paper-02-16": [
+      "Subtract the first augmented row from rows two and three. Carry the right sides through both operations.",
+      "At the exceptional parameter value both new coefficient rows vanish. Test both right sides. If both vanish, name the two free variables.",
+      "For the regular case solve the last two rows before solving for x. With the given numbers the three left sides must give 3, 5 and 7 in order."
+    ],
+    "sci-M-paper-05-13": [
+      "The second coefficient row is twice the first, including its signs. Check what this requires of its right side. The remaining independent equations let you solve for every real value of b."
+    ],
+    "sci-M-paper-08-16": [
+      "Record both row replacements, including which row vanishes for every parameter value.",
+      "Separate the case in which the remaining z coefficient vanishes. Classify it by the right side and count the free variables in both consistent cases.",
+      "Substitute the stated parameters. Use one free variable and test the result in all three equations for an arbitrary value of that variable."
+    ],
+    "sci-M-paper-01-16": [
+      "Use trace and determinant as a second check on the two roots.",
+      "Multiply A by each column of P. Check that each factor occupies the same position in D and verify the proposed inverse.",
+      "Raise the two diagonal entries separately. Test your final matrix on the sum and difference directions. Their factors should be 256 and 16."
+    ],
+    "sci-M-paper-02-13": [
+      "After replacing the polynomial variable by A, rewrite the constant as a multiple of I. Isolate a product equal to I and multiply your proposed inverse by the original matrix as a check."
+    ],
+    "sci-M-paper-04-13": [
+      "Find two independent rows. Count the free variables and substitute the proposed basis vector into all three equations. Any nonzero multiple of that vector spans the same kernel."
+    ],
+    "sci-M-paper-04-16": [
+      "Find the monic quadratic and then multiply A by itself. Verify the identity entry by entry.",
+      "A double root gives two independent eigenvectors only if its eigenspace is the whole plane. Determine the dimension from the shifted matrix.",
+      "Write N = A − I and expand (I + N)ⁿ. The binomial rule applies because I and N commute. Explain why every term with N² or a higher power vanishes."
+    ],
+    "sci-M-paper-05-16": [
+      "Find a dependent pair and show the third row adds a pivot.",
+      "Keep one parameter and check that its coefficient vector maps to zero.",
+      "Apply the same row relation to b. Show that there is no other restriction by solving with the remaining two pivots. Test one particular solution on the given right side."
+    ],
+    "sci-M-paper-06-13": [
+      "For each root choose a nonzero vector and multiply it by A. The output must be the same scalar times both entries. A different nonzero multiple earns the same credit."
+    ],
+    "sci-M-paper-07-13": [
+      "Take out the independent last diagonal entry before solving for the two roots. Substitute each value and count the remaining independent rows. Singularity alone does not give an exact rank."
+    ],
+    "sci-M-paper-09-13": [
+      "The homogeneous system has a nonzero solution only when its determinant vanishes. Check both signs by substituting the proposed vector into both rows. Its first coordinate stays nonzero."
+    ],
+    "sci-M-paper-09-16": [
+      "Write the characteristic equation. Identify the field in which its roots exist.",
+      "Check the squared length of a general real vector before and after the map. State why no real eigenvector direction exists.",
+      "Compute the second and fourth powers first. Reduce the exponent modulo four and check the proposed inverse by multiplication."
+    ],
+    "sci-M-paper-10-13": [
+      "Compute A² from the characteristic identity and multiply by A to reduce the cubic. Remember the subtraction in the question. Direct multiplication should give the same four entries."
+    ],
+    "sci-M-paper-10-16": [
+      "Check that your trace is 5 and your determinant is 6. Test each eigenvector against its own root.",
+      "Use those vectors as columns. Confirm the matching order in D and verify the inverse independently.",
+      "First write the input as a sum of the two eigenvectors. Cube their factors, then add the two scaled vectors. As a second check multiply the original matrix by the input three times."
+    ],
+    "sci-M-paper-12-13": [
+      "Check your inverse by multiplication. Next shift by the repeated eigenvalue. Compare the dimension of that kernel with two. Invertibility and diagonalisation have different tests."
+    ],
+    "sci-M-paper-12-16": [
+      "Check all three eigenvector equations. Use independence or orthogonality to justify that the vectors form a basis.",
+      "Name the direction that maps to zero. Check that the dimensions of the image and the kernel add to three.",
+      "Raise each eigenvalue to the fifth power. Test the final matrix on all three basis vectors. In the top block the row sums are 32 and the difference direction maps to zero."
+    ]
+  }
+}

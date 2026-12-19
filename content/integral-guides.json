@@ -1,0 +1,828 @@
+{
+  "sci-M-paper-01-07": {
+    "sections": [
+      "M6"
+    ],
+    "check": "The density is constant, so seven unit squares each contribute 2 kg. If the area doubled at this density, the mass would double too.",
+    "points": [
+      {
+        "marks": 1,
+        "text": "Give 14. The question asks for kilograms."
+      }
+    ]
+  },
+  "sci-M-paper-02-07": {
+    "sections": [
+      "M6"
+    ],
+    "check": "The units of dx, dy and dz multiply to m³. Cancelling that factor leaves the unit of mass.",
+    "points": [
+      {
+        "marks": 1,
+        "text": "Accept kg or kilograms."
+      }
+    ]
+  },
+  "sci-M-paper-02-12": {
+    "sections": [
+      "M2"
+    ],
+    "check": "Switch the inner variable as a check. For each y from 0 to 2, x runs from 0 to 2 − y. The two letters swap roles and the same polynomial returns.",
+    "points": [
+      {
+        "marks": 1,
+        "text": "Identify the intercepts on the axes at 2."
+      },
+      {
+        "marks": 1,
+        "text": "Use 0 ≤ x ≤ 2 and 0 ≤ y ≤ 2 − x, or the reversed limits."
+      },
+      {
+        "marks": 1,
+        "text": "Obtain x(2 − x)²/2 after the inner integral, or its equivalent."
+      },
+      {
+        "marks": 1,
+        "text": "Integrate the remaining polynomial and obtain 2/3."
+      },
+      {
+        "marks": 1,
+        "text": "Check the bounds by reversing the roles of x and y or verify the calculation another way."
+      }
+    ]
+  },
+  "sci-M-paper-02-15": {
+    "sections": [
+      "M2",
+      "M6"
+    ],
+    "check": "A uniform plate would have x̄ = 2/3. Extra weight near the right shifts the centre to 4/5. The unknown k must cancel from this coordinate.",
+    "points": [
+      {
+        "marks": 1,
+        "text": "Find the sloping edge x + 2y = 2."
+      },
+      {
+        "marks": 2,
+        "text": "Give the x range and the two y limits."
+      },
+      {
+        "marks": 2,
+        "text": "Give the y range and the two x limits."
+      },
+      {
+        "marks": 1,
+        "text": "Integrate density over the triangle."
+      },
+      {
+        "marks": 2,
+        "text": "Evaluate the constant part k and the variable part 2k/3."
+      },
+      {
+        "marks": 2,
+        "text": "Combine to 5k/3 and retain mass units or the stated consistent-unit convention."
+      },
+      {
+        "marks": 1,
+        "text": "Use the lever arm x for the moment about the y-axis."
+      },
+      {
+        "marks": 2,
+        "text": "Evaluate the moment as 4k/3."
+      },
+      {
+        "marks": 2,
+        "text": "Divide by the mass to obtain 4/5 and identify it as an x-coordinate."
+      }
+    ]
+  },
+  "sci-M-paper-03-07": {
+    "sections": [
+      "M4"
+    ],
+    "check": "A layer of unit thickness has nine cubic centimetres of volume. Three such layers fill the cube.",
+    "points": [
+      {
+        "marks": 1,
+        "text": "Give 27 in the requested cubic centimetres."
+      }
+    ]
+  },
+  "sci-M-paper-03-13": {
+    "sections": [
+      "M3",
+      "M6"
+    ],
+    "check": "Check with horizontal slices. At height y the strip has width 2√(1 − y²). Integrate 2y√(1 − y²) from 0 to 1. Substituting u = 1 − y² gives 2/3.",
+    "points": [
+      {
+        "marks": 1,
+        "text": "Choose the upper semicircle, 0 ≤ θ ≤ π and 0 ≤ r ≤ 1."
+      },
+      {
+        "marks": 1,
+        "text": "Replace the density by r sin θ and include the area factor r, or use the correct Cartesian strip."
+      },
+      {
+        "marks": 1,
+        "text": "Compute the factors 1/3 and 2 or equivalent intermediate values."
+      },
+      {
+        "marks": 1,
+        "text": "Obtain 2/3 kg."
+      },
+      {
+        "marks": 1,
+        "text": "Check the mass by a second slicing method or compare with the unit-density mass π/2 kg."
+      }
+    ]
+  },
+  "sci-M-paper-03-16": {
+    "sections": [
+      "M3",
+      "M6"
+    ],
+    "check": "An area check uses two half-discs. Their areas are 2π and π/2. The centre of mass can fall inside the empty hole, since a centroid need not be a point of the material.",
+    "points": [
+      {
+        "marks": 2,
+        "text": "Use a half-turn with inner radius 1 and outer radius 2."
+      },
+      {
+        "marks": 2,
+        "text": "Integrate r or subtract the half-disc areas."
+      },
+      {
+        "marks": 1,
+        "text": "Obtain 3π/2."
+      },
+      {
+        "marks": 2,
+        "text": "Use y = r sin θ and include the area factor r."
+      },
+      {
+        "marks": 2,
+        "text": "Evaluate the radial and angular factors as 7/3 and 2."
+      },
+      {
+        "marks": 1,
+        "text": "Obtain the first moment 14/3."
+      },
+      {
+        "marks": 1,
+        "text": "Use left-right symmetry to set x̄ = 0."
+      },
+      {
+        "marks": 2,
+        "text": "Divide the first moment by the area for constant density."
+      },
+      {
+        "marks": 2,
+        "text": "Give the point (0, 28/(9π))."
+      }
+    ]
+  },
+  "sci-M-paper-04-06": {
+    "sections": [
+      "M4"
+    ],
+    "check": "When using Cartesian coordinates, integrating once removes one of x, y, z. It takes three integrations to remove all three variables.",
+    "points": [
+      {
+        "marks": 1,
+        "text": "Accept 3 or three."
+      }
+    ]
+  },
+  "sci-M-paper-04-12": {
+    "sections": [
+      "M2"
+    ],
+    "check": "An independent check keeps the original order. Integrating in x first gives e − eʸ. Integrating that from 0 to 1 gives e − (e − 1) = 1.",
+    "points": [
+      {
+        "marks": 1,
+        "text": "Identify the triangle bounded by y = 0, x = 1 and x = y."
+      },
+      {
+        "marks": 1,
+        "text": "Reverse correctly to 0 ≤ x ≤ 1 and 0 ≤ y ≤ x."
+      },
+      {
+        "marks": 1,
+        "text": "Reduce to the integral of xeˣ."
+      },
+      {
+        "marks": 1,
+        "text": "Use (x − 1)eˣ to obtain 1."
+      },
+      {
+        "marks": 1,
+        "text": "Verify the result by differentiation or the original order."
+      }
+    ]
+  },
+  "sci-M-paper-05-06": {
+    "sections": [
+      "M1"
+    ],
+    "check": "Spread the total evenly over six equal units of area. Multiplying the resulting height by six must recover 30.",
+    "points": [
+      {
+        "marks": 1,
+        "text": "Accept the average 5."
+      }
+    ]
+  },
+  "sci-M-paper-05-07": {
+    "sections": [
+      "M2"
+    ],
+    "check": "A vertical strip ends at y = 5 and starts at y = x. Its length falls to zero at x = 5, which checks the subtraction order.",
+    "points": [
+      {
+        "marks": 1,
+        "text": "Give 5 − x or an algebraically equivalent expression for x ≤ 5."
+      }
+    ]
+  },
+  "sci-M-paper-05-12": {
+    "sections": [
+      "M3",
+      "M2"
+    ],
+    "check": "Check by slicing horizontally. From z = 0 to 1 the cross-sectional area is πz. From z = 1 to 2 it is π(2 − z). The two equal volumes add to π.",
+    "points": [
+      {
+        "marks": 1,
+        "text": "Equate the two surfaces to obtain r = 1."
+      },
+      {
+        "marks": 1,
+        "text": "Use nonnegative height 2 − 2r² on the unit disc."
+      },
+      {
+        "marks": 1,
+        "text": "Include r in the polar element and cover a full turn, or use correct horizontal slices."
+      },
+      {
+        "marks": 1,
+        "text": "Evaluate the volume as π cubic units."
+      },
+      {
+        "marks": 1,
+        "text": "Verify with symmetry, a separate integral or a bound on the height."
+      }
+    ]
+  },
+  "sci-M-paper-05-15": {
+    "sections": [
+      "M2",
+      "M1"
+    ],
+    "check": "For a pyramid with a triangular base the volume is one third of base area times maximum height. Here that gives 4 × 4/3, in agreement with the integration.",
+    "points": [
+      {
+        "marks": 1,
+        "text": "Set z = 0 to find the boundary line."
+      },
+      {
+        "marks": 2,
+        "text": "Locate all three vertices including both intercepts."
+      },
+      {
+        "marks": 2,
+        "text": "Supply correct limits for the first-quadrant triangle."
+      },
+      {
+        "marks": 1,
+        "text": "Use the roof height 4 − x − 2y."
+      },
+      {
+        "marks": 2,
+        "text": "Integrate once to get (4 − x)²/4 or an equivalent expression."
+      },
+      {
+        "marks": 2,
+        "text": "Complete the integration and obtain 16/3 cubic units."
+      },
+      {
+        "marks": 2,
+        "text": "Compute the projected area 4."
+      },
+      {
+        "marks": 2,
+        "text": "Divide the volume by this area."
+      },
+      {
+        "marks": 1,
+        "text": "Report mean height 4/3 in length units."
+      }
+    ]
+  },
+  "sci-M-paper-06-06": {
+    "sections": [
+      "M1"
+    ],
+    "check": "Use differences between endpoints for both sides. A lower limit of 1 means the second side has length 3, even though its upper endpoint is 4.",
+    "points": [
+      {
+        "marks": 1,
+        "text": "Give 6 square units."
+      }
+    ]
+  },
+  "sci-M-paper-06-07": {
+    "sections": [
+      "M4"
+    ],
+    "check": "Picture a set of vertical segments. Collapsing each segment to its footprint leaves its x and y coordinates.",
+    "points": [
+      {
+        "marks": 1,
+        "text": "Accept the xy-plane or the plane z = 0 for the projection."
+      }
+    ]
+  },
+  "sci-M-paper-06-16": {
+    "sections": [
+      "M5",
+      "M6"
+    ],
+    "check": "The inner radius is half the full radius. The inner area is a quarter, but the density also increases outwards, so the mass fraction must be smaller than a quarter.",
+    "points": [
+      {
+        "marks": 2,
+        "text": "Cover 0 ≤ r ≤ 2, a complete turn and 0 ≤ z ≤ 3."
+      },
+      {
+        "marks": 2,
+        "text": "Multiply kr² by the volume factor r."
+      },
+      {
+        "marks": 1,
+        "text": "State the iterated mass integral with matching differentials."
+      },
+      {
+        "marks": 2,
+        "text": "Obtain 24πk by integrating the radial, angular and height factors."
+      },
+      {
+        "marks": 1,
+        "text": "Find the volume 12π."
+      },
+      {
+        "marks": 2,
+        "text": "Divide to obtain mean density 2k."
+      },
+      {
+        "marks": 2,
+        "text": "Show that mass within radius R scales as R⁴."
+      },
+      {
+        "marks": 2,
+        "text": "Form the ratio at radii 1 and 2."
+      },
+      {
+        "marks": 1,
+        "text": "Obtain 1/16 of the total mass."
+      }
+    ]
+  },
+  "sci-M-paper-07-07": {
+    "sections": [
+      "M3"
+    ],
+    "check": "A unit disc has radii from zero to one. The area contribution per radian is 1/2. A full turn contributes 2π such radians.",
+    "points": [
+      {
+        "marks": 1,
+        "text": "Give π or the equivalent unit-disc area."
+      }
+    ]
+  },
+  "sci-M-paper-07-12": {
+    "sections": [
+      "M2"
+    ],
+    "check": "Use horizontal strips to check. For 0 ≤ y ≤ 1 the width is the cube root of y minus y². Its integral is 3/4 − 1/3 = 5/12.",
+    "points": [
+      {
+        "marks": 1,
+        "text": "Find both intersections at x = 0 and 1."
+      },
+      {
+        "marks": 1,
+        "text": "Place √x above x³ between the intersections."
+      },
+      {
+        "marks": 1,
+        "text": "Integrate both powers with the correct signs."
+      },
+      {
+        "marks": 1,
+        "text": "Obtain 5/12 square units."
+      },
+      {
+        "marks": 1,
+        "text": "Check the result with reversed slices or a justified area bound."
+      }
+    ]
+  },
+  "sci-M-paper-07-16": {
+    "sections": [
+      "M2",
+      "M1"
+    ],
+    "check": "The vertical width 2x − x² equals 1 − (x − 1)². Equal widths at x = 1 − t and x = 1 + t explain why the mean x is 1.",
+    "points": [
+      {
+        "marks": 1,
+        "text": "Find intersections at (0,0) and (2,4)."
+      },
+      {
+        "marks": 2,
+        "text": "Give the x range and vertical slice limits."
+      },
+      {
+        "marks": 2,
+        "text": "Give the y range and horizontal slice limits."
+      },
+      {
+        "marks": 1,
+        "text": "Integrate the positive width or height."
+      },
+      {
+        "marks": 2,
+        "text": "Evaluate the antiderivative at both endpoints."
+      },
+      {
+        "marks": 2,
+        "text": "Obtain area 4/3 with a consistent sign."
+      },
+      {
+        "marks": 2,
+        "text": "Weight each strip by x or show equal widths around x = 1."
+      },
+      {
+        "marks": 2,
+        "text": "Obtain the moment 4/3 and divide by area, or justify the symmetry argument fully."
+      },
+      {
+        "marks": 1,
+        "text": "Give mean x = 1."
+      }
+    ]
+  },
+  "sci-M-paper-08-06": {
+    "sections": [
+      "M1",
+      "M6"
+    ],
+    "check": "Multiplying the mean density by 8 m² must give 24 kg again. For a nonuniform plate the mean density need not equal any specific point reading.",
+    "points": [
+      {
+        "marks": 1,
+        "text": "Give 3 in the requested kilograms per square metre."
+      }
+    ]
+  },
+  "sci-M-paper-08-13": {
+    "sections": [
+      "M3",
+      "M1"
+    ],
+    "check": "Use u = r². Then 2r dr = du, so the area is uniformly weighted in u. The mean lies halfway between a² and b².",
+    "points": [
+      {
+        "marks": 1,
+        "text": "Use the concentric annulus with a full turn and a ≤ r ≤ b."
+      },
+      {
+        "marks": 1,
+        "text": "Integrate r² with area weight r."
+      },
+      {
+        "marks": 1,
+        "text": "Compute the integral and area in a consistent coordinate system."
+      },
+      {
+        "marks": 1,
+        "text": "Divide and simplify to (a² + b²)/2."
+      },
+      {
+        "marks": 1,
+        "text": "Check the thin-ring limit b → a or show the result lies between a² and b²."
+      }
+    ]
+  },
+  "sci-M-paper-09-07": {
+    "sections": [
+      "M3"
+    ],
+    "check": "The full circle has area 4π. A half-circle therefore has area 2π. Report the number multiplying π.",
+    "points": [
+      {
+        "marks": 1,
+        "text": "Give the coefficient 2."
+      }
+    ]
+  },
+  "sci-M-paper-09-12": {
+    "sections": [
+      "M1"
+    ],
+    "check": "Pair every point (x,y) with (y,x). The diagonal contributes zero, and each off-diagonal pair cancels. Both the symmetry argument and the requested direct integral matter.",
+    "points": [
+      {
+        "marks": 1,
+        "text": "Show the square is unchanged when x and y are interchanged."
+      },
+      {
+        "marks": 1,
+        "text": "Show the integrand changes sign and infer zero."
+      },
+      {
+        "marks": 1,
+        "text": "Use correct limits on both variables."
+      },
+      {
+        "marks": 1,
+        "text": "Integrate once to obtain 2x − 2 or 2 − 2y."
+      },
+      {
+        "marks": 1,
+        "text": "Complete the direct calculation and compare the two zero results."
+      }
+    ]
+  },
+  "sci-M-paper-09-15": {
+    "sections": [
+      "M4",
+      "M2",
+      "M1"
+    ],
+    "check": "Check by setting x = 3u and y = 3v. Both the product xy and the area element grow by a factor of 9. The unit-triangle integral of uv is 1/24, so the volume is 81/24.",
+    "points": [
+      {
+        "marks": 2,
+        "text": "Describe the full triangle in x and y."
+      },
+      {
+        "marks": 2,
+        "text": "Use 0 ≤ z ≤ xy above each projected point."
+      },
+      {
+        "marks": 1,
+        "text": "Write a triple integral of 1 with matching differentials."
+      },
+      {
+        "marks": 1,
+        "text": "Integrate out z to get xy."
+      },
+      {
+        "marks": 2,
+        "text": "Obtain x(3 − x)²/2 or an equivalent one-variable integrand."
+      },
+      {
+        "marks": 2,
+        "text": "Evaluate to 27/8 cubic units."
+      },
+      {
+        "marks": 2,
+        "text": "Find projected area 9/2."
+      },
+      {
+        "marks": 2,
+        "text": "Divide volume by area."
+      },
+      {
+        "marks": 1,
+        "text": "Conclude that average height is 3/4."
+      }
+    ]
+  },
+  "sci-M-paper-10-06": {
+    "sections": [
+      "M2"
+    ],
+    "check": "The x-axis consists of points with y = 0. Keeping the boundary requires the equality sign as well as the positive side.",
+    "points": [
+      {
+        "marks": 1,
+        "text": "Give y ≥ 0 along with the disc condition."
+      }
+    ]
+  },
+  "sci-M-paper-10-07": {
+    "sections": [
+      "M6"
+    ],
+    "check": "Density tells you the mass in each unit of volume. A constant density can be taken outside a volume integral.",
+    "points": [
+      {
+        "marks": 1,
+        "text": "Accept constant volume mass density or its symbol with the correct meaning."
+      }
+    ]
+  },
+  "sci-M-paper-11-06": {
+    "sections": [
+      "M3"
+    ],
+    "check": "With radius fixed at one, replacing a full turn of 2π radians by one radian leaves 1/(2π) of the disc area.",
+    "points": [
+      {
+        "marks": 1,
+        "text": "Give 1/2 or 0.5 square units."
+      }
+    ]
+  },
+  "sci-M-paper-11-07": {
+    "sections": [
+      "M2"
+    ],
+    "check": "At a fixed y the interval runs from the left curve to the right curve. Subtracting the endpoints gives its horizontal width.",
+    "points": [
+      {
+        "marks": 1,
+        "text": "Explain that x-limits are already specified by the given functions of y."
+      }
+    ]
+  },
+  "sci-M-paper-11-13": {
+    "sections": [
+      "M3"
+    ],
+    "check": "The quarter-disc is symmetric on swapping x and y. The two integrals of their squares are equal. Together they give the integral of r², which is 2π, so each equals π.",
+    "points": [
+      {
+        "marks": 1,
+        "text": "Set a first-quadrant quarter-disc with r ≤ 2."
+      },
+      {
+        "marks": 1,
+        "text": "Replace y² by r² sin²θ."
+      },
+      {
+        "marks": 1,
+        "text": "Include the polar factor r and evaluate the radial part as 4."
+      },
+      {
+        "marks": 1,
+        "text": "Use the angular value π/4 to obtain π."
+      },
+      {
+        "marks": 1,
+        "text": "Check by symmetry or by evaluating the angular identity separately."
+      }
+    ]
+  },
+  "sci-M-paper-11-16": {
+    "sections": [
+      "M3",
+      "M6"
+    ],
+    "check": "Translate the origin to the centre. Write x = 1 + u. The integral of u over a centred disc vanishes by reflection, leaving the unit-disc area.",
+    "points": [
+      {
+        "marks": 2,
+        "text": "Complete the square to locate the centre (1,0) and radius 1."
+      },
+      {
+        "marks": 2,
+        "text": "Give radial bounds 0 ≤ r ≤ 2cos θ."
+      },
+      {
+        "marks": 1,
+        "text": "Choose an interval with cos θ nonnegative covering the disc once."
+      },
+      {
+        "marks": 2,
+        "text": "Use r dr dθ over the stated region."
+      },
+      {
+        "marks": 2,
+        "text": "Integrate 2cos²θ over the angular interval."
+      },
+      {
+        "marks": 1,
+        "text": "Obtain π square units."
+      },
+      {
+        "marks": 1,
+        "text": "Use x = r cos θ with the radial area factor."
+      },
+      {
+        "marks": 2,
+        "text": "Reduce to (8/3) times the integral of cos⁴θ and evaluate, or use an equivalent calculation."
+      },
+      {
+        "marks": 1,
+        "text": "Obtain first moment π."
+      },
+      {
+        "marks": 1,
+        "text": "Check independently that the mean x equals the centre coordinate 1."
+      }
+    ]
+  },
+  "sci-M-paper-12-06": {
+    "sections": [
+      "M5"
+    ],
+    "check": "Each horizontal slice is a unit disc of area π. Stacking over height 5 gives volume 5π.",
+    "points": [
+      {
+        "marks": 1,
+        "text": "Accept 5π cubic units."
+      }
+    ]
+  },
+  "sci-M-paper-12-07": {
+    "sections": [
+      "M2"
+    ],
+    "check": "At y = 2 both endpoints are on the same horizontal line. Subtract their x-coordinates, 8 minus 2.",
+    "points": [
+      {
+        "marks": 1,
+        "text": "Give width 6."
+      }
+    ]
+  },
+  "sci-M-paper-12-12": {
+    "sections": [
+      "M2",
+      "M6"
+    ],
+    "check": "As a check, integrate in the original order. Each vertical strip contributes 3/2 − x² − x⁴/2, giving 3/2 − 1/3 − 1/10 = 16/15.",
+    "points": [
+      {
+        "marks": 1,
+        "text": "Give the outer range 0 ≤ y ≤ 1."
+      },
+      {
+        "marks": 1,
+        "text": "Give the reversed x limits 0 and √y."
+      },
+      {
+        "marks": 1,
+        "text": "Integrate the density to get (1 + y)√y."
+      },
+      {
+        "marks": 1,
+        "text": "Evaluate to 16/15 in the stated mass units."
+      },
+      {
+        "marks": 1,
+        "text": "Check using the original order or verify that the result lies between the area and twice the area."
+      }
+    ]
+  },
+  "sci-M-paper-12-15": {
+    "sections": [
+      "M4",
+      "M6"
+    ],
+    "check": "Halfway up, both side lengths halve so the area becomes a quarter of the base area. The wider slices near the base explain why the centroid lies below halfway.",
+    "points": [
+      {
+        "marks": 1,
+        "text": "Use 0 ≤ z ≤ 4."
+      },
+      {
+        "marks": 2,
+        "text": "Use similar triangles to obtain side 2(1 − z/4)."
+      },
+      {
+        "marks": 2,
+        "text": "Describe the square with one corner on the z-axis and area 4(1 − z/4)²."
+      },
+      {
+        "marks": 2,
+        "text": "Set up the integral of the slice area over z."
+      },
+      {
+        "marks": 2,
+        "text": "Integrate the quadratic correctly."
+      },
+      {
+        "marks": 1,
+        "text": "Give volume 16/3 cubic units."
+      },
+      {
+        "marks": 2,
+        "text": "Weight each area by z and use constant density."
+      },
+      {
+        "marks": 2,
+        "text": "Compute the moment per unit density 16/3 and divide by volume."
+      },
+      {
+        "marks": 1,
+        "text": "Give centroid height 1."
+      }
+    ]
+  }
+}

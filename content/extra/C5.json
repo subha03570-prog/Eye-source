@@ -1,0 +1,90 @@
+[
+  [
+    [
+      "An infrared band is labelled 2,000 cm⁻¹. How can a reciprocal length represent a wavelength, and what wavelength does it mean?",
+      "Wavenumber counts complete wavelengths per centimetre. Take its reciprocal to recover the wavelength, 1/2,000 cm = 0.00050 cm. Since 1 cm contains 10,000 micrometres, the wavelength is 5.0 μm. A higher wavenumber corresponds to a shorter wavelength, even if the displayed axis runs from high values to low values."
+    ],
+    [
+      "In a proton spectrum a line lies 600 Hz from the reference on a 300 MHz instrument. At the same chemical shift, what separation in hertz is expected on a 500 MHz instrument?",
+      "Chemical shift in parts per million is the frequency offset in Hz divided by the reference frequency in MHz. The original shift is 600/300 = 2.00 ppm. A 500 MHz instrument gives 2.00 × 500 = 1,000 Hz for this shift. The normalized position stays fixed while the separation in hertz changes."
+    ],
+    [
+      "An isolated group of equivalent protons has exactly two equivalent neighbouring spin-½ protons. Why can it produce three lines with intensities near 1:2:1?",
+      "In a simple first-order spectrum, the two neighbours have four equally likely spin combinations. Both up and both down each occur in one way. One up and one down occurs in two ways and gives the middle position. Thus there are three positions with weights 1, 2 and 1. Assume equal coupling to both neighbours and no other resolved couplings."
+    ],
+    [
+      "An unknown is either propanone or propanal. A strong carbonyl band appears in its infrared spectrum. How could a proton spectrum narrow these two candidates?",
+      "Both candidate structures contain C=O, so this feature is shared. Propanal, CH₃CH₂CHO, has a proton attached directly to the carbonyl carbon. It typically gives a distinctive downfield resonance near 9–10 ppm. Propanone, CH₃COCH₃, lacks that proton. Such a signal would support propanal if the sample is pure and the rest of the spectrum agrees."
+    ],
+    [
+      "One sample gives two absorption bands. Does that require two different compounds?",
+      "A single molecule can have several allowed electronic excitations. For example, from the same starting state two gaps of 3 and 4 eV would absorb at about 413 and 310 nm respectively, using λ = 1,240 eV nm divided by the gap. The first lies in the visible violet region and the second in the ultraviolet. Two gaps need not imply two chemical species."
+    ]
+  ],
+  [
+    [
+      "A detector reports sample intensity 102 and reference intensity 100 in the same units. Can the calculated absorbance be negative?",
+      "The ratio is 1.02. Applying the definition gives −log₁₀(1.02) ≈ −0.00860. A negative display is mathematically possible. For an ordinary passive absorber measured against a matched reference, this slight excess calls for a check of noise or baseline drift. It is not evidence of a negative amount of solute."
+    ],
+    [
+      "Two identical absorbing layers each transmit 40% of incident light. Does a beam crossing both layers in sequence give the same detected fraction as two equal beams crossing one layer each?",
+      "Use 100 units of total incident light and ignore reflection. In sequence 40 units pass the first layer, then 0.40 × 40 = 16 pass the second. With two separate beams of 50 units each, each layer passes 20 units. Adding their detected intensities gives 40 units. Thus the fractions are 16% and 40%. Sequential paths multiply transmissions, whereas a detector adding independent beams takes an intensity-weighted average of their transmitted fractions."
+    ],
+    [
+      "A dye gives blank-corrected absorbances of 0.60 and 0.30 at two wavelengths. Another record gives 0.36 and 0.27. Could a change of concentration alone explain both readings?",
+      "For the same path and a single unchanged absorber obeying Beer’s law, dividing A₁ by A₂ cancels concentration and path. The first ratio is 2.00. The second is 0.36/0.27 ≈ 1.33. They disagree. If measurement uncertainty is small, another change such as spectral interference or a change in chemical form is needed."
+    ],
+    [
+      "A simplified detector receives stray light equal to 1% of the intended reference beam even when a sample blocks the entire intended beam. What apparent absorbance ceiling results?",
+      "Choose 100 units of intended reference light and 1 unit of stray light. The measured reference is 101. The limiting measured sample signal is 1. Thus the smallest apparent transmission is 1/101 and the largest absorbance is log₁₀101 ≈ 2.004. Absorbance cannot keep rising linearly with concentration in this instrument model."
+    ],
+    [
+      "Two records show blank-corrected absorbance 0.30 for an unknown and 0.50 for the same unknown with an extra 2.0 mg/L of the analyte. What was the original analyte concentration if its contribution is undiluted and the response stays linear?",
+      "The extra 2.0 mg/L produces the increase 0.50 − 0.30 = 0.20, giving a sensitivity of 0.10 L/mg. Divide the original 0.30 by this sensitivity to get 3.0 mg/L. Checking the enriched sample gives 0.10 × (3.0 + 2.0) = 0.50. This calculation assumes zero remaining background and no change in matrix response."
+    ]
+  ],
+  [
+    [
+      "An unretained marker reaches a column detector in 1.5 min. A component peaks at 6.0 min. How long is its extra delay and what is the column retention factor k?",
+      "The marker gives the mobile-phase travel time t₀. Subtract it from the total retention time to get 6.0 − 1.5 = 4.5 min of extra delay. Divide by t₀ to obtain k = 4.5/1.5 = 3. This column time ratio can exceed one. It differs from the spot-to-front distance ratio on a thin-layer plate."
+    ],
+    [
+      "Two records for a column show a peak at 4.0 min with 1.5 mL/min flow and at 6.0 min with 1.0 mL/min flow. Is the volume delivered up to each peak different?",
+      "For constant flow, delivered volume is rate times time. The first record gives 1.5 × 4.0 = 6.0 mL and the second gives 1.0 × 6.0 = 6.0 mL. Comparing volumes removes this simple difference in flow. Matching volumes alone cannot establish that the substances are identical."
+    ],
+    [
+      "Two fully separated components give peak areas 600 and 400. Their calibrated responses are 300 and 100 area units per microgram respectively. Is the first component the more abundant one by mass?",
+      "Divide each area by its own response factor. The first mass is 600/300 = 2 μg and the second is 400/100 = 4 μg. The first accounts for 2/(2 + 4) = one third of the measured mass. Raw area percentages would be misleading because the detector responds more strongly to the first substance."
+    ],
+    [
+      "In two chromatograms an analyte peak changes from 300 to 450 area units while a fixed internal standard changes from 200 to 300. Is a change in analyte amount required to explain this?",
+      "An internal standard is a separate reference component tracked in the same record. Divide analyte area by reference area. The first ratio is 300/200 = 1.50 and the second is 450/300 = 1.50. A common multiplicative change in response can explain both. This comparison assumes a linear response, resolved peaks and an unchanged reference amount."
+    ],
+    [
+      "A thin-layer image has a solvent front tilted across the plate. Two spots each travel 3 cm from their own origins. The front travels 5 cm in one lane and 6 cm in the other. Is equal travel enough to infer equal retention?",
+      "Read the front along the same lane as each spot. The ratios are 3/5 = 0.60 and 3/6 = 0.50. Equal distances do not give equal fractions of local front travel. A visibly uneven front also warns that movement was not uniform. The difference alone cannot prove that the spots are chemically different."
+    ]
+  ],
+  [
+    [
+      "Two groups repeated the same measurement. Three readings had mean 8.0 mg, while seven had mean 9.0 mg. Why is the combined mean different from 8.5 mg?",
+      "Recover each group total before pooling the ten equally weighted readings. The totals are 3 × 8.0 = 24 mg and 7 × 9.0 = 63 mg. The combined mean is (24 + 63)/10 = 8.7 mg. Averaging the two means equally would give each of the first three readings more influence."
+    ],
+    [
+      "A balance displays mass only to the nearest 0.1 g. Three readings all show 4.2 g. Can a repeatability estimate of zero settle the uncertainty from rounding?",
+      "Values from just above 4.15 g to just below 4.25 g all give the same display. With a uniform rounding-error model on ±0.05 g, the standard uncertainty is the half-width divided by √3, or 0.0289 g. This component comes from the assumed resolution model. Identical displayed numbers cannot establish exact equality of the underlying masses."
+    ],
+    [
+      "Dataset A has mean 10 mg and standard deviation 0.20 mg. Dataset B has mean 50 mg and deviation 0.50 mg. Which has smaller relative scatter?",
+      "Divide standard deviation by the positive mean to obtain relative standard deviation. A gives 0.20/10 = 0.020 or 2%. B gives 0.50/50 = 0.010 or 1%. Although its spread in mg is larger, B has less scatter relative to the size of its signal. This comparison is meaningful for these positive mass measurements."
+    ],
+    [
+      "A report gives expanded uncertainty U = 0.18 mg with coverage factor k = 2. What uncertainty belongs in a calculation requiring the combined standard uncertainty?",
+      "Expanded uncertainty is formed by multiplying the combined standard uncertainty u by the stated factor. Invert U = ku to obtain u = 0.18/2 = 0.09 mg. Carry the unit through the division because k is dimensionless. A numerical coverage probability needs distributional information in addition to the factor."
+    ],
+    [
+      "Repeated readings could reduce random uncertainty, but an independent calibration contribution is 0.05 mg. Can repetition alone reach combined standard uncertainty 0.03 mg?",
+      "Let the repeatability contribution to the mean be s/√n. The combined variance is s²/n + (0.05 mg)² because the contributions are independent. Its first term can get small as n grows but cannot become negative. The standard uncertainty therefore stays at least 0.05 mg. Reaching 0.03 mg would require a smaller calibration contribution."
+    ]
+  ]
+]

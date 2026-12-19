@@ -1,0 +1,35 @@
+rules_version = '2';
+service cloud.firestore {
+ match /databases/{database}/documents {
+  function signed() { return request.auth != null && request.auth.token.email_verified == true; }
+  function owner(uid) { return signed() && request.auth.uid == uid; }
+  function editor() { return signed() && get(/databases/$(database)/documents/roles/$(request.auth.uid)).data.role in ['reviewer','admin']; }
+  match /roles/{uid} {
+   allow get: if owner(uid);
+  }
+  match /progress/{uid} {
+   allow get, delete: if owner(uid);
+   allow create, update: if owner(uid)
+    && request.resource.data.keys().hasOnly(['branch','group','day','done','read','scores','exams','lang','theme','updated'])
+    && request.resource.data.branch is string && request.resource.data.branch.size() <= 150
+    && request.resource.data.group in ['A','B'] && request.resource.data.day is int
+    && request.resource.data.day >= 1 && request.resource.data.day <= 20
+    && request.resource.data.lang in ['English','Hindi','Bengali'] && request.resource.data.theme is bool
+    && request.resource.data.done is map && request.resource.data.done.size() <= 500
+    && request.resource.data.read is map && request.resource.data.read.size() <= 200
+    && request.resource.data.scores is map && request.resource.data.scores.size() <= 5000
+    && request.resource.data.exams is map && request.resource.data.exams.size() <= 147
+    && request.resource.data.updated is int && request.resource.data.updated >= 0
+    && request.resource.data.updated <= request.time.toMillis() + 300000;
+  }
+  match /reviews/{rid} {
+   allow read: if editor();
+   allow create: if editor() && request.resource.data.keys().hasOnly(['uid','lesson','comment','created'])
+    && request.resource.data.uid == request.auth.uid && request.resource.data.lesson is string
+    && request.resource.data.lesson.matches('^[A-Z]{1,2}[1-9][0-9]?$') && request.resource.data.comment is string
+    && request.resource.data.comment.size() > 0 && request.resource.data.comment.size() <= 2000
+    && request.resource.data.created is int && request.resource.data.created >= 0
+    && request.resource.data.created <= request.time.toMillis() + 300000;
+  }
+ }
+}

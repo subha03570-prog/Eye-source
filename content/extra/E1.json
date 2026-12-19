@@ -1,0 +1,72 @@
+[
+  [
+    [
+      "A model current changes sign halfway through a second. Does zero net charge imply zero heating?",
+      "For the first 0.5 s let a 10 Ω model resistor carry +0.4 A and for the next 0.5 s let it carry −0.4 A. The charges +0.20 C and −0.20 C cancel. Power is I²R, so both halves produce 0.4² × 10 = 1.6 W. The resistor receives 1.6 J over the second. A signed average can conceal energy transfer. These numbers describe only the resistor."
+    ],
+    [
+      "Why can equal amounts of charge be associated with unequal energy transfers?",
+      "A simulation moves 3 C through a 2 V drop and then the same amount through a 5 V drop. A volt means one joule per coulomb. The energy transfers are 3 × 2 = 6 J and 3 × 5 = 15 J. The second is 2.5 times larger even though the charges agree. A charge count alone does not establish the energy transferred or the consequences of contact."
+    ],
+    [
+      "Two case symbols on a diagram have potentials +7 V and −2 V relative to the same reference. Would a 5 V difference be correct?",
+      "A potential difference subtracts signed values. Going from the second case to the first gives 7 − (−2) = 9 V. A hypothetical design that makes both potentials +7 V removes the difference between these cases. Each is still 7 V above the reference. This illustrates why bonding equalises particular points without proving an installation safe. These are diagram values only."
+    ],
+    [
+      "Two simulated faults produce identical power in a component. Which entry in the incident log explains the different energy totals?",
+      "The component absorbs 40 W in each simulation. One record lasts 25 ms and the other 150 ms. A millisecond is 0.001 s. Energy equals power times elapsed time, giving 40 × 0.025 = 1 J and 40 × 0.150 = 6 J. Duration matters. A component heating calculation cannot predict a human injury or specify a safe contact time."
+    ],
+    [
+      "An incident summary gives source voltage and contact duration. Can an examiner calculate a unique body current from these two numbers?",
+      "Ohm’s law for a fixed resistor would need a resistance as well as a voltage. The record gives no body path, contact conditions or waveform. Human tissues and contact surfaces cannot be assigned one dependable resistance. State what is unknown and why a numerical current would be speculative. Do not attempt to fill this gap by testing contact."
+    ],
+    [
+      "A student hears a colleague call for help beside possibly live equipment. Why does the order of the response matter?",
+      "Direct contact could expose a second person to the same hazard. Stay clear, warn others away and immediately alert emergency services and authorised staff. Give the exact location and say that electrical danger may still be present. An observer cannot confirm safety from silence, lack of visible sparks or an unlit indicator. Leave electrical intervention to qualified personnel."
+    ]
+  ],
+  [
+    [
+      "Why can the number stamped beside a cable’s outside diameter be a poor guide to conductor resistance?",
+      "The outside diameter includes insulation, filler and sheath. In R = ρL/A the area A is conducting metal. For two ideal cores of identical material and length with metal areas 1.5 and 2.5 mm², the narrower core has 2.5/1.5 = 5/3 times the resistance. This comparison gives no permissible load or installation specification."
+    ],
+    [
+      "A drawing shows seven separate equal strands, each with diameter d. Is the metal area equal to that of one solid wire with diameter 7d?",
+      "For each strand the area is πd²/4. Seven together give 7πd²/4. A single diameter of 7d would instead give 49πd²/4, seven times too much. Equating areas gives an equivalent solid diameter of √7 d. Gaps and twisting also affect real cable geometry. This calculation concerns metal area only."
+    ],
+    [
+      "An old equipment inventory says only “ELCB fitted”. Can that entry settle which protection principle is present?",
+      "The phrase earth-leakage circuit breaker has been used for older voltage-operated devices and, informally, for current-operated equipment. The wording does not identify the detection principle or confirm whether overcurrent protection is integrated. An adequate report cites the exact model, manufacturer’s specification and authorised inspection record. Mark the entry unresolved if those records are absent."
+    ],
+    [
+      "A historical report calls every breaker an MCB because each unit has a handle. What evidence could correct the classification?",
+      "A handle reveals that a device can be operated. It does not identify its internal protection. A documented fuse link and switching unit suggest an SFU. A manufacturer’s type designation can separate a miniature breaker from a moulded-case breaker. Adjustable settings may support an MCCB identification but are not a universal test. Use records, never an informal visual guess."
+    ],
+    [
+      "A campus design note cites the original Indian safety regulations but gives no revision date. How should a student assess that citation?",
+      "Identify the issuing authority, regulation title and year. The Central Electricity Authority lists the 2023 safety regulations alongside a 2026 amendment. A responsible review checks which provisions and dates apply, along with current applicable standards and approved project records. The old citation alone cannot show compliance. An authorised professional must decide installation matters."
+    ]
+  ],
+  [
+    [
+      "A discharge log reports 3.8 V for the first 2 Ah and 3.2 V for the next 1 Ah. What single voltage would reproduce the total energy?",
+      "Each voltage is an average over that amount of charge. The intervals deliver 3.8 × 2 = 7.6 Wh and 3.2 × 1 = 3.2 Wh. Divide the total 10.8 Wh by 3 Ah to obtain a charge-weighted mean of 3.6 V. The ordinary mean 3.5 V would give the shorter interval too much weight."
+    ],
+    [
+      "A pack returns most of the charge it receives. Must its energy efficiency be just as high?",
+      "A fictional cycle record lists 5 Ah received at an average 4 V and 4.5 Ah delivered at an average 3.6 V. Charge recovery is 4.5/5 = 90%. Energy received is 20 Wh and energy returned is 16.2 Wh. The energy efficiency is 16.2/20 = 81%. Both charge loss and different operating voltages matter. These are records, not charging instructions."
+    ],
+    [
+      "A pack once delivered 10 Ah under a reference test. It now delivers 8 Ah when full and has 6 Ah remaining. What do 80% and 75% mean here?",
+      "Capacity retention compares a full present test with the full original test, giving 8/10 = 80%. The fraction of the current usable capacity remaining is 6/8 = 75%. That fraction estimates state of charge for this simplified model. Using the original 10 Ah as the denominator would mix ageing with present discharge."
+    ],
+    [
+      "Two fictional battery records have the same mass. One stores more energy but the other can supply greater power. How is that possible?",
+      "At 2 kg each, pack A stores 120 Wh and has a stated 80 W output limit. Pack B stores 90 Wh with a stated 160 W limit. Their specific energies are 60 and 45 Wh/kg, while specific powers are 40 and 80 W/kg. Energy per mass and power per mass answer different questions. The record with more energy does not necessarily support the larger demand."
+    ],
+    [
+      "An ideal series string contains one initially full 2 Ah cell and one initially full 3 Ah cell. How much charge could remain in the larger cell when the smaller reaches its model limit?",
+      "One current flows through every series element. After 2 Ah has passed, both cells have each delivered 2 Ah. The smaller has exhausted its specified capacity while the larger retains 3 − 2 = 1 Ah. The model stops at the first limit. It illustrates a capacity mismatch and is not a recommendation to combine cells."
+    ]
+  ]
+]

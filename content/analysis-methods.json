@@ -1,0 +1,680 @@
+{
+  "original": "https://chem.libretexts.org/Bookshelves/Analytical_Chemistry/Analytical_Chemistry_2.1_by_David_Harvey/Analytical_Chemistry_2.1_%28Harvey%29/10%3A_Spectroscopic_Methods/10.03%3A_UV_Vis_and_IR_Spectroscopy",
+  "sections": [
+    [
+      "photons",
+      "spectrum",
+      "uv",
+      "colour",
+      "bands",
+      "dipole",
+      "stretch",
+      "ketone",
+      "nuclei",
+      "shift",
+      "same"
+    ],
+    [
+      "ratio",
+      "beer",
+      "limit",
+      "fit",
+      "peak",
+      "dilute",
+      "loss",
+      "mix",
+      "solve"
+    ],
+    [
+      "spot",
+      "plate",
+      "column",
+      "width",
+      "time",
+      "amount",
+      "liquid"
+    ],
+    [
+      "accuracy",
+      "bias",
+      "std",
+      "mean",
+      "combine",
+      "report",
+      "round",
+      "places"
+    ]
+  ],
+  "language": [
+    "beer",
+    "ratio"
+  ],
+  "items": {
+    "sci-C5-01": {
+      "sections": [
+        "uv",
+        "bands",
+        "nuclei"
+      ],
+      "feedback": []
+    },
+    "sci-C5-02": {
+      "sections": [
+        "photons"
+      ],
+      "feedback": []
+    },
+    "sci-C5-03": {
+      "sections": [
+        "dipole",
+        "bands"
+      ],
+      "feedback": []
+    },
+    "sci-C5-04": {
+      "sections": [
+        "stretch",
+        "ketone"
+      ],
+      "feedback": []
+    },
+    "sci-C5-05": {
+      "sections": [
+        "nuclei"
+      ],
+      "feedback": []
+    },
+    "sci-C5-06": {
+      "sections": [
+        "nuclei",
+        "shift"
+      ],
+      "feedback": []
+    },
+    "sci-C5-07": {
+      "sections": [
+        "same"
+      ],
+      "feedback": []
+    },
+    "sci-C5-08": {
+      "sections": [
+        "ratio"
+      ],
+      "feedback": []
+    },
+    "sci-C5-09": {
+      "sections": [
+        "ratio"
+      ],
+      "feedback": []
+    },
+    "sci-C5-10": {
+      "sections": [
+        "ratio",
+        "beer"
+      ],
+      "feedback": []
+    },
+    "sci-C5-11": {
+      "sections": [
+        "ratio"
+      ],
+      "feedback": []
+    },
+    "sci-C5-12": {
+      "sections": [
+        "beer",
+        "limit"
+      ],
+      "feedback": []
+    },
+    "sci-C5-13": {
+      "sections": [
+        "beer"
+      ],
+      "feedback": []
+    },
+    "sci-C5-14": {
+      "sections": [
+        "fit"
+      ],
+      "feedback": []
+    },
+    "sci-C5-15": {
+      "sections": [
+        "fit",
+        "dilute"
+      ],
+      "feedback": [
+        "Track the same solute through the dilution. The final 250 mL contains the solute from 10 mL, so the original is 25 times as concentrated. Reverse the operation to check that 50 mg/L gives 2 mg/L and a response of 0.30."
+      ]
+    },
+    "sci-C5-16": {
+      "sections": [
+        "loss",
+        "ratio"
+      ],
+      "feedback": []
+    },
+    "sci-C5-17": {
+      "sections": [
+        "limit",
+        "dilute"
+      ],
+      "feedback": [
+        "Treat 11 mg/L as a planning estimate. Dilution by three would give about 3.7 mg/L. Check the fresh reading against the calibration interval before multiplying the measured result by three."
+      ]
+    },
+    "sci-C5-18": {
+      "sections": [
+        "column"
+      ],
+      "feedback": []
+    },
+    "sci-C5-19": {
+      "sections": [
+        "spot"
+      ],
+      "feedback": []
+    },
+    "sci-C5-20": {
+      "sections": [
+        "spot"
+      ],
+      "feedback": []
+    },
+    "sci-C5-21": {
+      "sections": [
+        "time",
+        "plate"
+      ],
+      "feedback": []
+    },
+    "sci-C5-22": {
+      "sections": [
+        "amount",
+        "fit"
+      ],
+      "feedback": []
+    },
+    "sci-C5-23": {
+      "sections": [
+        "accuracy",
+        "bias"
+      ],
+      "feedback": []
+    },
+    "sci-C5-24": {
+      "sections": [
+        "mean"
+      ],
+      "feedback": []
+    },
+    "sci-C5-25": {
+      "sections": [
+        "std"
+      ],
+      "feedback": []
+    },
+    "sci-C5-26": {
+      "sections": [
+        "mean",
+        "std"
+      ],
+      "feedback": []
+    },
+    "sci-C5-27": {
+      "sections": [
+        "combine"
+      ],
+      "feedback": []
+    },
+    "sci-C5-28": {
+      "sections": [
+        "round",
+        "report"
+      ],
+      "feedback": [
+        "Start with 0.063. The first significant digit is six in the hundredths place. The following three leaves it unchanged. Round the measured value at that same place, using the seven in the thousandths position."
+      ]
+    },
+    "sci-C-paper-01-09": {
+      "sections": [
+        "ratio"
+      ],
+      "feedback": []
+    },
+    "sci-C-paper-01-10": {
+      "sections": [
+        "accuracy"
+      ],
+      "feedback": []
+    },
+    "sci-C-paper-01-13": {
+      "sections": [
+        "fit",
+        "limit"
+      ],
+      "feedback": [
+        "Put your answer back into the line. Multiplying 3.00 by 0.080 and adding 0.020 returns 0.260. This checks the arithmetic. A separate known reference checks whether the calibration works on another sample."
+      ]
+    },
+    "sci-C-paper-02-09": {
+      "sections": [
+        "column"
+      ],
+      "feedback": []
+    },
+    "sci-C-paper-02-10": {
+      "sections": [
+        "bands",
+        "stretch"
+      ],
+      "feedback": []
+    },
+    "sci-C-paper-02-13": {
+      "sections": [
+        "column",
+        "amount",
+        "time"
+      ],
+      "feedback": [
+        "Draw an axis for elapsed time. Moving a peak along it changes the retention time. Making it taller at fixed shape increases the area. An unresolved second component could contribute to the same area."
+      ]
+    },
+    "sci-C-paper-02-16": {
+      "sections": [
+        "fit",
+        "dilute",
+        "ratio"
+      ],
+      "feedback": [
+        "Subtract the fitted offset to recover concentration. Then undo the tenfold dilution. The answer for the original should be larger.",
+        "Use the measured absorbance of 0.330 in the inverse logarithm. Subtracting the intercept here would instead predict transmission from only the corrected signal.",
+        "An offset is a property of the fitted line. Test the blank and a separate check standard. Confirm the diluted sample lies between the calibration standards."
+      ]
+    },
+    "sci-C-paper-03-09": {
+      "sections": [
+        "ratio"
+      ],
+      "feedback": []
+    },
+    "sci-C-paper-03-10": {
+      "sections": [
+        "fit"
+      ],
+      "feedback": []
+    },
+    "sci-C-paper-04-09": {
+      "sections": [
+        "colour"
+      ],
+      "feedback": []
+    },
+    "sci-C-paper-04-10": {
+      "sections": [
+        "column",
+        "width"
+      ],
+      "feedback": []
+    },
+    "sci-C-paper-04-13": {
+      "sections": [
+        "peak",
+        "limit"
+      ],
+      "feedback": [
+        "Compare two wavelengths at the same concentration. A higher molar absorptivity gives a larger change in signal for a small change in concentration. A flat peak top also reduces the first-order effect of a small wavelength shift. An interfering absorber could nevertheless contribute at the peak."
+      ]
+    },
+    "sci-C-paper-04-16": {
+      "sections": [
+        "mean",
+        "std",
+        "combine",
+        "report"
+      ],
+      "feedback": [
+        "The readings are symmetric around 2.00. Two deviations of size 0.02 contribute to the sum of squares. Divide by two degrees of freedom and take the square root.",
+        "The spread describes individual observations. Dividing by the square root of three estimates the repeatability contribution to uncertainty in the mean.",
+        "Both contributions are standard uncertainties in mg/L. Add their variances and take the square root before rounding. The answer must exceed the larger input but stay below their sum."
+      ]
+    },
+    "sci-C-paper-05-09": {
+      "sections": [
+        "ratio"
+      ],
+      "feedback": []
+    },
+    "sci-C-paper-05-10": {
+      "sections": [
+        "spot"
+      ],
+      "feedback": []
+    },
+    "sci-C-paper-06-09": {
+      "sections": [
+        "ratio"
+      ],
+      "feedback": []
+    },
+    "sci-C-paper-06-10": {
+      "sections": [
+        "shift"
+      ],
+      "feedback": []
+    },
+    "sci-C-paper-06-13": {
+      "sections": [
+        "accuracy",
+        "bias",
+        "mean",
+        "report"
+      ],
+      "feedback": [
+        "If every displayed reading is 15.04 g, the observed scatter at this resolution is zero. The reference comparison still shows a positive offset of 0.04 g. Investigate its cause and account for uncertainty in any correction."
+      ]
+    },
+    "sci-C-paper-06-16": {
+      "sections": [
+        "spot",
+        "column",
+        "ratio",
+        "fit"
+      ],
+      "feedback": [
+        "Use the same solvent travel of 8.0 cm for both spots. The larger ratio must correspond to the spot farther from the starting line.",
+        "For this plate and solvent, the slower spot shows greater retention. A different solvent can change the relative movement.",
+        "A spot position alone supplies no concentration. Use a recovered fraction with known recovery, a blank and a calibration at the selected wavelength. Include dilution in the result."
+      ]
+    },
+    "sci-C-paper-07-09": {
+      "sections": [
+        "beer",
+        "limit"
+      ],
+      "feedback": []
+    },
+    "sci-C-paper-07-10": {
+      "sections": [
+        "shift"
+      ],
+      "feedback": []
+    },
+    "sci-C-paper-07-16": {
+      "sections": [
+        "beer",
+        "ratio",
+        "loss"
+      ],
+      "feedback": [
+        "Convert 20 percent to 0.200 before applying the logarithm. Since the transmitted fraction is between 0.1 and 1, the absorbance must lie between 0 and 1.",
+        "A second route avoids rounding. Two identical layers of half-strength solution transmit the same fraction as the original. Each therefore transmits the square root of 0.200.",
+        "Trace the direction of the error. Less light at the detector means lower apparent transmission, larger apparent absorbance and a concentration estimate biased upward."
+      ]
+    },
+    "sci-C-paper-08-09": {
+      "sections": [
+        "spot"
+      ],
+      "feedback": []
+    },
+    "sci-C-paper-08-10": {
+      "sections": [
+        "std"
+      ],
+      "feedback": []
+    },
+    "sci-C-paper-08-13": {
+      "sections": [
+        "ratio",
+        "beer"
+      ],
+      "feedback": [
+        "Test two cells that each transmit half. Out of 100 initial units the first passes 50 and the next passes 25. Adding percentages would give 100 percent. Taking a logarithm changes the product of fractions into a sum of absorbances."
+      ]
+    },
+    "sci-C-paper-09-09": {
+      "sections": [
+        "liquid"
+      ],
+      "feedback": []
+    },
+    "sci-C-paper-09-10": {
+      "sections": [
+        "dipole"
+      ],
+      "feedback": []
+    },
+    "sci-C-paper-09-13": {
+      "sections": [
+        "ratio",
+        "fit"
+      ],
+      "feedback": [
+        "Hold the sample reading fixed and use a smaller reference intensity. The measured ratio rises, so the inferred absorbance falls. A different mismatch can move the result the other way. Repeat with the correct solvent and reagents."
+      ]
+    },
+    "sci-C-paper-10-09": {
+      "sections": [
+        "std"
+      ],
+      "feedback": []
+    },
+    "sci-C-paper-10-10": {
+      "sections": [
+        "bias"
+      ],
+      "feedback": []
+    },
+    "sci-C-paper-10-16": {
+      "sections": [
+        "width",
+        "time"
+      ],
+      "feedback": [
+        "The difference of the two times is 1.0 min and the average baseline width is 0.50 min. Dividing gives a dimensionless ratio.",
+        "The gap stays at 1.0 min while the average width doubles. The resolution halves. Use the same width convention for both peaks.",
+        "Resolution measures separation between observed peaks. It cannot distinguish two compounds travelling together inside one peak. Compare with independent evidence."
+      ]
+    },
+    "sci-C-paper-11-09": {
+      "sections": [
+        "spectrum"
+      ],
+      "feedback": []
+    },
+    "sci-C-paper-11-10": {
+      "sections": [
+        "combine"
+      ],
+      "feedback": []
+    },
+    "sci-C-paper-11-13": {
+      "sections": [
+        "spot",
+        "plate"
+      ],
+      "feedback": [
+        "Mark two plausible centres of a stretched spot. For a fixed solvent distance, dividing each distance by that denominator gives a range of plausible ratios. A side-by-side reference reduces differences in conditions while leaving the identity question open."
+      ]
+    },
+    "sci-C-paper-11-16": {
+      "sections": [
+        "mix",
+        "solve"
+      ],
+      "feedback": [
+        "Eliminate y by subtracting the second scaled equation from three times the first. Solve for x, then use the first equation to recover y.",
+        "Multiply each concentration by its response coefficient at each wavelength. Both sums should recover the observed values. Include the concentration unit.",
+        "The determinant is 0.20 × 0.30 minus 0.10 × 0.10, which is 0.05 in squared coefficient units. Proportional rows give zero. Nearly proportional rows make small reading errors more important."
+      ]
+    },
+    "sci-C-paper-12-09": {
+      "sections": [
+        "nuclei",
+        "shift"
+      ],
+      "feedback": []
+    },
+    "sci-C-paper-12-10": {
+      "sections": [
+        "beer"
+      ],
+      "feedback": []
+    },
+    "sci-C-paper-12-13": {
+      "sections": [
+        "places",
+        "report"
+      ],
+      "feedback": [
+        "The last retained digit of 0.0032 is in the fourth decimal place. Round 0.123456 there as well. Identify this as a standard uncertainty. A coverage claim would require further assumptions."
+      ]
+    }
+  },
+  "refs": {
+    "uv": {
+      "url": "https://chem.libretexts.org/Bookshelves/Analytical_Chemistry/Analytical_Chemistry_2.1_by_David_Harvey/Analytical_Chemistry_2.1_%28Harvey%29/10%3A_Spectroscopic_Methods/10.02%3A_Spectroscopy_Based_on_Absorption#UV.2FVis_Spectra_for_Molecules_and_Ions",
+      "title": "Chemistry LibreTexts · Electronic transitions in UV and visible light"
+    },
+    "photons": {
+      "url": "https://chem.libretexts.org/Bookshelves/Analytical_Chemistry/Analytical_Chemistry_2.1_by_David_Harvey/Analytical_Chemistry_2.1_%28Harvey%29/10%3A_Spectroscopic_Methods/10.01%3A_Overview_of_Spectroscopy#Particle_Properties_of_Electromagnetic_Radiation",
+      "title": "Chemistry LibreTexts · Photon energy and wavelength"
+    },
+    "spectrum": {
+      "url": "https://chem.libretexts.org/Bookshelves/Analytical_Chemistry/Analytical_Chemistry_2.1_by_David_Harvey/Analytical_Chemistry_2.1_%28Harvey%29/10%3A_Spectroscopic_Methods/10.01%3A_Overview_of_Spectroscopy#The_Electromagnetic_Spectrum",
+      "title": "Chemistry LibreTexts · Order of the electromagnetic spectrum"
+    },
+    "bands": {
+      "url": "https://chem.libretexts.org/Bookshelves/Analytical_Chemistry/Analytical_Chemistry_2.1_by_David_Harvey/Analytical_Chemistry_2.1_%28Harvey%29/10%3A_Spectroscopic_Methods/10.02%3A_Spectroscopy_Based_on_Absorption#Infrared_Spectra_for_Molecules_and_Polyatomic_Ions",
+      "title": "Chemistry LibreTexts · IR vibrations and wavenumber"
+    },
+    "dipole": {
+      "url": "https://web.mit.edu/5.03/www/readings/molecular_vibrations/main.pdf#page=6",
+      "title": "MIT · IR selection rule · PDF 6"
+    },
+    "stretch": {
+      "url": "https://www.rose-hulman.edu/~brandt/OrganicLab/Lab_Manual_11_Infrared_Spectroscopy.pdf#page=5",
+      "title": "Rose-Hulman · Hydrogen-bonded O–H and ketone C=O ranges · PDF 5"
+    },
+    "ketone": {
+      "url": "https://openstax.org/books/organic-chemistry/pages/12-8-infrared-spectra-of-some-common-functional-groups",
+      "title": "OpenStax · IR bands and the effect of structure"
+    },
+    "colour": {
+      "url": "https://openstax.org/books/organic-chemistry/pages/14-9-conjugation-color-and-the-chemistry-of-vision",
+      "title": "OpenStax · Conjugation, absorption and colour"
+    },
+    "nuclei": {
+      "url": "https://openstax.org/books/organic-chemistry/pages/13-summary",
+      "title": "OpenStax · Radiofrequency excitation, shielding and integration"
+    },
+    "shift": {
+      "url": "https://openstax.org/books/organic-chemistry/pages/13-3-chemical-shifts",
+      "title": "OpenStax · Chemical shift and the ppm scale"
+    },
+    "same": {
+      "url": "https://openstax.org/books/organic-chemistry/pages/13-7-1h-nmr-spectroscopy-and-proton-equivalence",
+      "title": "OpenStax · Using symmetry to count proton groups"
+    },
+    "ratio": {
+      "url": "https://chem.libretexts.org/Bookshelves/Analytical_Chemistry/Analytical_Chemistry_2.1_by_David_Harvey/Analytical_Chemistry_2.1_%28Harvey%29/10%3A_Spectroscopic_Methods/10.02%3A_Spectroscopy_Based_on_Absorption#Transmittance_and_Absorbance",
+      "title": "Chemistry LibreTexts · Transmittance, method blank and absorbance"
+    },
+    "beer": {
+      "url": "https://chem.libretexts.org/Bookshelves/Analytical_Chemistry/Analytical_Chemistry_2.1_by_David_Harvey/Analytical_Chemistry_2.1_%28Harvey%29/10%3A_Spectroscopic_Methods/10.02%3A_Spectroscopy_Based_on_Absorption#Absorbance_and_Concentration:_Beer's_Law",
+      "title": "Chemistry LibreTexts · Beer–Lambert law and path length"
+    },
+    "limit": {
+      "url": "https://chem.libretexts.org/Bookshelves/Analytical_Chemistry/Analytical_Chemistry_2.1_by_David_Harvey/Analytical_Chemistry_2.1_%28Harvey%29/10%3A_Spectroscopic_Methods/10.02%3A_Spectroscopy_Based_on_Absorption#Limitations_to_Beer's_Law",
+      "title": "Chemistry LibreTexts · When a linear model fails"
+    },
+    "mix": {
+      "url": "https://chem.libretexts.org/Bookshelves/Analytical_Chemistry/Analytical_Chemistry_2.1_by_David_Harvey/Analytical_Chemistry_2.1_%28Harvey%29/10%3A_Spectroscopic_Methods/10.02%3A_Spectroscopy_Based_on_Absorption#Beer's_Law_and_Multicomponent_Samples",
+      "title": "Chemistry LibreTexts · Additive absorbance for independent species"
+    },
+    "solve": {
+      "url": "https://chem.libretexts.org/Bookshelves/Analytical_Chemistry/Analytical_Chemistry_2.1_by_David_Harvey/Analytical_Chemistry_2.1_%28Harvey%29/10%3A_Spectroscopic_Methods/10.03%3A_UV_Vis_and_IR_Spectroscopy#Quantitative_Analysis_of_Mixtures",
+      "title": "Chemistry LibreTexts · Two wavelengths for a mixture"
+    },
+    "peak": {
+      "url": "https://chem.libretexts.org/Bookshelves/Analytical_Chemistry/Analytical_Chemistry_2.1_by_David_Harvey/Analytical_Chemistry_2.1_%28Harvey%29/10%3A_Spectroscopic_Methods/10.03%3A_UV_Vis_and_IR_Spectroscopy#Developing_a_Quantitative_Method_for_a_Single_Component",
+      "title": "Chemistry LibreTexts · Choosing a wavelength and checking sensitivity"
+    },
+    "fit": {
+      "url": "https://chem.libretexts.org/Bookshelves/Analytical_Chemistry/Analytical_Chemistry_2.1_by_David_Harvey/Analytical_Chemistry_2.1_%28Harvey%29/05%3A_Standardizing_Analytical_Methods/5.04%3A_Linear_Regression_and_Calibration_Curves#Finding_the_Slope_and_y-Intercept",
+      "title": "Chemistry LibreTexts · Slope and intercept of the calibration line"
+    },
+    "dilute": {
+      "url": "https://openstax.org/books/chemistry-2e/pages/3-3-molarity",
+      "title": "OpenStax · Dilution with the same amount of solute"
+    },
+    "loss": {
+      "url": "https://chem.libretexts.org/Bookshelves/Analytical_Chemistry/Analytical_Chemistry_2.1_by_David_Harvey/Analytical_Chemistry_2.1_%28Harvey%29/10%3A_Spectroscopic_Methods/10.08%3A_Spectroscopy_Based_on_Scattering#Turbidimetry_and_Nephelometry",
+      "title": "Chemistry LibreTexts · Particle scattering and the transmitted beam"
+    },
+    "column": {
+      "url": "https://chem.libretexts.org/Bookshelves/Analytical_Chemistry/Analytical_Chemistry_2.1_by_David_Harvey/Analytical_Chemistry_2.1_%28Harvey%29/12%3A_Chromatographic_and_Electrophoretic_Methods/12.02%3A_General_Theory_of_Column_Chromatography#Solute_Retention_Factor",
+      "title": "Chemistry LibreTexts · Retention and the two phases"
+    },
+    "width": {
+      "url": "https://chem.libretexts.org/Bookshelves/Analytical_Chemistry/Analytical_Chemistry_2.1_by_David_Harvey/Analytical_Chemistry_2.1_%28Harvey%29/12%3A_Chromatographic_and_Electrophoretic_Methods/12.02%3A_General_Theory_of_Column_Chromatography#Chromatographic_Resolution",
+      "title": "Chemistry LibreTexts · Resolution from times and baseline widths"
+    },
+    "amount": {
+      "url": "https://chem.libretexts.org/Bookshelves/Analytical_Chemistry/Analytical_Chemistry_2.1_by_David_Harvey/Analytical_Chemistry_2.1_%28Harvey%29/12%3A_Chromatographic_and_Electrophoretic_Methods/12.04%3A_Gas_Chromatography#Quantitative_Calculations",
+      "title": "Chemistry LibreTexts · Peak area and quantitative calibration"
+    },
+    "time": {
+      "url": "https://chem.libretexts.org/Bookshelves/Analytical_Chemistry/Analytical_Chemistry_2.1_by_David_Harvey/Analytical_Chemistry_2.1_%28Harvey%29/12%3A_Chromatographic_and_Electrophoretic_Methods/12.04%3A_Gas_Chromatography#Qualitative_Applications",
+      "title": "Chemistry LibreTexts · Comparing a peak with a standard"
+    },
+    "liquid": {
+      "url": "https://chem.libretexts.org/Bookshelves/Analytical_Chemistry/Analytical_Chemistry_2.1_by_David_Harvey/Analytical_Chemistry_2.1_%28Harvey%29/12%3A_Chromatographic_and_Electrophoretic_Methods/12.05%3A_High-Performance_Liquid_Chromatography",
+      "title": "Chemistry LibreTexts · Liquid mobile phases"
+    },
+    "spot": {
+      "url": "https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Organic_Chemistry_Lab_Techniques_(Nichols)/02%3A_Chromatography/2.03%3A_Thin_Layer_Chromatography_(TLC)/2.3C%3A_The_Retention_Factor",
+      "title": "Chemistry LibreTexts · Measuring a spot and its solvent front"
+    },
+    "plate": {
+      "url": "https://www2.chem.wisc.edu/deptfiles/genchem/lab/labdocs/modules/tlc/tlcinterp.htm",
+      "title": "UW–Madison · When spots overlap and comparison is inconclusive"
+    },
+    "accuracy": {
+      "url": "https://openstax.org/books/chemistry-2e/pages/1-5-measurement-uncertainty-accuracy-and-precision",
+      "title": "OpenStax · Accuracy compared with precision"
+    },
+    "std": {
+      "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda356.htm",
+      "title": "NIST · Sample variance and standard deviation"
+    },
+    "mean": {
+      "url": "https://physics.nist.gov/cuu/Uncertainty/typea.html",
+      "title": "NIST · Mean and repeatability contribution"
+    },
+    "combine": {
+      "url": "https://physics.nist.gov/cuu/Uncertainty/combination.html",
+      "title": "NIST · Combining uncorrelated contributions in output units"
+    },
+    "bias": {
+      "url": "https://www.nist.gov/system/files/documents/2017/05/09/tn1297s.pdf#page=20",
+      "title": "NIST · Bias and measurement terminology · PDF 20"
+    },
+    "report": {
+      "url": "https://www.nist.gov/system/files/documents/2017/05/09/tn1297s.pdf#page=10",
+      "title": "NIST · Reporting the type of uncertainty · PDF 10"
+    },
+    "round": {
+      "url": "https://go.distance.ncsu.edu/labwrite/resources/significant-digits.html",
+      "title": "NC State · Convention for one significant uncertainty digit"
+    },
+    "places": {
+      "url": "https://www.nist.gov/system/files/documents/2019/05/14/glp-9-rounding-20190506.pdf#page=3",
+      "title": "NIST · Matching decimal places · expanded uncertainty example · PDF 3"
+    }
+  }
+}
